@@ -18,6 +18,11 @@
 - Häufigste Hundefragen DE (Hundeo-Report 2026): Leine 52,7 %, hört nicht 48 %, frisst vom Boden 40,6 %, bleibt nicht allein 32,8 %, springt Leute an 31,7 %. Google-Autocomplete: Gras/Kot fressen, Pfoten lecken, alleine bleiben, in die Wohnung machen.
 - Themen-Reserve: Schnüffeln lassen (F28 gemacht), Ablecken, Rückruf, Gras/Kot, Pfoten lecken, Wohnung, Begrüßen. Merkliste: „Golden Brown“ (Stranglers) für ruhiges Walzer-Video.
 
+## Weitere Merkpunkte
+- Länge: ab ca. 7-8k Followern auf 61-70 s umstellen (TikTok Creator Rewards brauchen > 1 min).
+- Spätere Rubrik-Idee „Nami testet“ (Hunde-Gadgets, TikTok Shop).
+- Ideenlisten (Artifacts): „Nami: 15 Videoideen“, „Faceless-Nischen für Nami“, „Nami: Hundewissen, das läuft“ https://claude.ai/artifact/GwVsTZrkgYGhzmDggxm24j.
+
 ## Historische Entscheidungen
 - 28.11.: bei Nami bleiben, massentaugliche Themen. 29.11.: Format „Unglaubliche wahre Hundegeschichten“ (Bobbie). Geschichten/Gefühl liefen später schwach (Bobbie 42 %, Freudentränen 45 % Ø).
 - 02.12.: Maurice mag Problem-Lösung für Hundebesitzer (F07 Leine = erster großer Erfolg).
