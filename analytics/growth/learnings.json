@@ -1,0 +1,79 @@
+[
+ {
+  "nr": 1,
+  "bereich": "Thema",
+  "erkenntnis": "Problem-Lösung bringt die Abos.",
+  "beleg": "YT-Abos je Video: F15 Alleinbleiben 140, F07 48, F08 41, F14 35, F23 25 (in 1 Tag); Fakten-Folgen F16-F22 je 3-20.",
+  "empfehlung": "4 von 5 Folgen als „Nami hilft“ (Problem + Lösung) planen."
+ },
+ {
+  "nr": 2,
+  "bereich": "YouTube",
+  "erkenntnis": "Die neuen Clickbait-Cover ziehen auf der Startseite besser.",
+  "beleg": "Thumbnail-Klickrate F19 7,9 %, F21 5,4 %, F16 5,2 %, F22 5,1 % gegenüber 0,8-2,8 % bei F03-F08 (kleine Mengen, Stand 15.12.).",
+  "empfehlung": "Cover-Stil mit 1-2 Wörtern groß gelb + Riesen-Gesicht beibehalten."
+ },
+ {
+  "nr": 3,
+  "bereich": "Schnitt",
+  "erkenntnis": "Der kurze Storytelling-Schnitt hält deutlich länger.",
+  "beleg": "YT „bleiben“ F21 74 %, F23 68 %, F22 66 % gegenüber 53-59 % bei F16-F20.",
+  "empfehlung": "32-40 s, Storytelling-Schnitt + Upgrade-Stil beibehalten."
+ },
+ {
+  "nr": 4,
+  "bereich": "Hook",
+  "erkenntnis": "Zahl oder Überraschung in Sekunde 0 mit Nami groß gewinnt, ein Vorwurf verliert.",
+  "beleg": "F11 „23 Mal“: IG 29.700, YT 69,6 %; F13 „du rufst zu spät“: YT 42,8 %.",
+  "empfehlung": "Erstes Bild = Action + Zahl, kein Vorwurf im Hook."
+ },
+ {
+  "nr": 5,
+  "bereich": "Retention",
+  "erkenntnis": "Aufrufe zum Folgen/Kommentieren früh im Video kosten Zuschauer.",
+  "beleg": "Zuschauerkurven F01-F18: größter Absprung bei „Schreib's mir“/„Folg mir“.",
+  "empfehlung": "Keinen Aufruf vor 75 % der Laufzeit, am Ende höchstens einen (≤ 2 s)."
+ },
+ {
+  "nr": 6,
+  "bereich": "Cross-Posting",
+  "erkenntnis": "Dasselbe Video zündet selten überall gleich: Instagram und YouTube tragen, TikTok bleibt klein.",
+  "beleg": "F23: YT 6.915, IG 19.800, TT 237. F11: IG 32.100, YT 4.957, TT 421.",
+  "empfehlung": "Pro Plattform eigenen Erfolg messen (Faktor), TikTok nicht als Maßstab fürs Thema nehmen."
+ },
+ {
+  "nr": 7,
+  "bereich": "Instagram",
+  "erkenntnis": "Instagram belohnt Weiterschick-Themen und läuft auch mittags.",
+  "beleg": "F23 19.400 in 10 h (Post 12:16), F11 29.700 mit 122 Sends; 95-99 % Nicht-Follower.",
+  "empfehlung": "Caption mit „Schick das …“, IG-Post mittags weiter testen, an Reel-Tagen keine Bilder."
+ },
+ {
+  "nr": 8,
+  "bereich": "TikTok",
+  "erkenntnis": "TikTok verliert die Leute in Sekunde 1, unabhängig vom Thema.",
+  "beleg": "Ø 7-12 s angesehen (YT 62 %), F22 260 und F23 229 Aufrufe trotz YT-Top; Werbung F02/F14 brachte 0-1 Follower.",
+  "empfehlung": "Eigenen TikTok-Einstieg testen (gesprochene Frage ab Frame 0), keine TikTok-Werbung."
+ },
+ {
+  "nr": 9,
+  "bereich": "YouTube",
+  "erkenntnis": "95 % der YT-Aufrufe kommen aus dem Shorts-Feed, Bindung entscheidet über die 2. Welle.",
+  "beleg": "Thumbnail-CTR 3,3 % bei nur 6.733 Impressionen; F14/F15 holten nach 12-48 h eine 2. Welle.",
+  "empfehlung": "Nie nach 2 h urteilen, frühestens nach 24 h; Cover nur für Startseite/Kanal optimieren."
+ },
+ {
+  "nr": 10,
+  "bereich": "Tempo",
+  "erkenntnis": "Nami darf nicht schneller sprechen.",
+  "beleg": "Maurice: F18 v2 (173 WpM) zu schnell, F18 v3 (≈153 WpM + Atempausen) „perfekt“.",
+  "empfehlung": "Kürzen nur über weniger Zeilen, Tempo ≤ 1,12 + Pausen-Standard."
+ },
+ {
+  "nr": 11,
+  "bereich": "Look",
+  "erkenntnis": "Das einzige dunkle Video (F11) führt überall, aber n = 1.",
+  "beleg": "F11 Helligkeit 100 vs. 132-186, beste Werte auf allen 4 Plattformen.",
+  "empfehlung": "Hell/Nacht-Test fortführen, nach 4-6 Folgen vergleichen."
+ }
+]

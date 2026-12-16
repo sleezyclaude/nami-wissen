@@ -1,6 +1,9 @@
 # Lehren aus den Zahlen
 Rohdaten: `messungen.csv`, `kanaele.csv`, `STATISTIK.md` (Kopie vom 16.12.; aktuell im Projektordner `analytics/`). Dashboard https://claude.ai/artifact/QfF8gpfX5sB27CBSVk1eLL, Cockpit https://claude.ai/artifact/AtSYfGYins9L2DvpRu8vpt.
 
+## Stand 17.12. 00:35 (Live-Abruf)
+YouTube 433 Abos, TikTok 71, IG 95, FB 4. Neues Dashboard „Nami: Analytics & Growth“ https://claude.ai/artifact/Ku4EBpRru55zKM7Z7hU8Gc mit Performance-Faktor (Aufrufe ÷ Plattform-Median), Status Winner/Solide/Underperformer, Cross-Platform-Radar, Agent Brain. Gesamtes Gedächtnis inkl. Video-Datenbank und Learning Log: `analytics_memory.md`, Rohdaten `growth/`. YT-Abos pro Video laut Studio: F15 140 (größte Abo-Quelle), F07 48, F08 41, F14 37. Neue Cover: Thumbnail-CTR F19 7,9 %, F21 5,4 %, F22 5,1 % (alte 0,8-2,8 %).
+
 ## Stand 16.12.
 YouTube 432 Abos, IG 94 Follower. Alle 4 Plattformen > 140.000 Aufrufe. Durchbruch F23 (Problem-Lösung + Storytelling-Schnitt): +25 Abos, IG 19.400 in 10 h (mittags gepostet). TikTok seit F22 schwach.
 
