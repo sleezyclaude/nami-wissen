@@ -136,7 +136,20 @@ Weitere feste Muster aus früheren Analysen:
 5. **Am Ende jeder Folge ein Serienversprechen (max. 2 s) + Playlist „Nami hilft“** – Wer bleibt, soll die nächste Folge sehen, ohne frühe Folgen-Aufrufe (kosten Zuschauer).
 6. **Facebook nur mit Minimalaufwand mitlaufen lassen, Ende Dezember bewerten** – 4 Follower, Reels meist 190-360 Aufrufe.
 
+## 4b. Vorab-Ratings & Soll-Ist (ab 17.12.2026)
+Regel: Jede fertige Folge bekommt vor dem Release ein Rating 1-10 mit Begründung (Datei growth/prognosen.json, Dashboard-Bereich „Anstehende Folgen & Vorab-Rating“). Skala: 1-3 Underperformer, 4-6 Solide, 7-8 Winner, 9-10 Hit.
+Ist-Note frühestens 24 h nach Release: Ø Faktor YT/TT/IG → <0,4 = 2 · 0,4-0,7 = 3 · 0,7-0,9 = 4 · 0,9-1,2 = 5 · 1,2-1,5 = 6 · 1,5-2 = 7 · 2-3 = 8 · 3-5 = 9 · ≥5 = 10. Getroffen = höchstens 1 Punkt daneben. Abweichungen ins Learning Log (was habe ich falsch eingeschätzt und warum).
+
+| Folge | Thema | Release | Soll | Begründung | Ist-Faktor | Ist-Note | Urteil |
+|---|---|---|---|---|---|---|---|
+| F24 | Silvester: Darf ich trösten? | 2026-12-17 10:00 | 8 | Problem-Lösung + Saison (Silvester-Angst sucht gerade jeder), Mythos-Konter „Trösten ist erlaubt“ lädt zum Teilen ein, Upgrade-Schnitt. Risiko: 39,6 s etwas lang. | – | – | anstehend |
+| F25 | Giftige Plätzchen | 2026-12-18 10:00 | 8 | Gift-Thema mit großer Nachfrage (Konkurrenz „Schokolade giftig“ 849.000), Weihnachtslook, Schreck-Hook. Risiko: Thema schon oft gesehen. | – | – | anstehend |
+| F26 | Knurren nicht bestrafen | 2026-12-19 10:00 | 7 | Starker Gegen-Intuitions-Hook („Schimpf mich nie fürs Knurren“), kurz (35,5 s). Aber weniger akuter Alltagsschmerz als Klingel/Leine, Samstag. | – | – | anstehend |
+| F27 | Betteln am Tisch | 2026-12-20 10:00 | 8 | Jeder kennt es, Partner-Pointe („Dein Partner muss auch mitmachen“) zum Weiterschicken, Upgrade-Stil 8,6, 34,5 s. Risiko: Sonntag. | – | – | anstehend |
+| F28 | Lass mich schnüffeln | 2026-12-21 10:00 | 7 | Gassi-Thema wie F07 Leine (Top-Abo-Video), klarer Konter „Nicht ziehen!“, 33,8 s. Risiko: wirkt wie Fortsetzung von F07, neue Welt noch unerprobt. | – | – | anstehend |
+
 ## 5. Update-Protokoll
 | Datum | Was | Quelle |
 |---|---|---|
 | 2026-12-17 00:35 | Live-Abruf YouTube (Aufrufe live, Detailwerte Analytics bis 15.12.), TikTok (F15–F23), Instagram (F08, F10–F23), Follower YT/TT/IG; Facebook vom 16.12. | Claude in Chrome |
+| 2026-12-17 00:50 | Vorab-Ratings F24-F28 (8, 8, 7, 8, 7), Soll-Ist-Bereich im Dashboard | Claude |
