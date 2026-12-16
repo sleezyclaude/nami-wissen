@@ -1,0 +1,39 @@
+key,datum,plattform,folge,titel,format,veroeffentlicht,laenge_s,stunden_seit_upload,aufrufe,likes,kommentare,shares,saves,neue_follower,avg_wiedergabe_s,avg_wiedergabe_pct,ganz_angesehen_pct,yt_angesehen_statt_weggewischt_pct,absprung_bei,fuer_dich_pct,notiz,fuer_vergleich
+tt-01-11-28,2026-11-28,TikTok,01,Zuckerfrei-Kaugummi,Tierfakt,,81.8,9,232,6,6,0,0,0,11.7,14,4.18,,,,Screenshot 28.11.,nein
+tt-02-11-29,2026-11-29,TikTok,02,Fast ausgestorben (Shiba),Geschichte,,77.5,32,3910,138,1,6,9,1,1.74,2,0.7,,0:01,97.6,Mit 5 Euro beworben,nein
+tt-03-11-29,2026-11-29,TikTok,03,Kopf schief,Wissen,,43.1,20,253,17,0,2,1,1,10.52,24,5.2,,0:01,91.7,Screenshot 29.11.,nein
+yt-01-11-29,2026-11-29,YouTube,01,Zuckerfrei-Kaugummi,Tierfakt,,81.8,1,351,9,,,,0,,,,44.6,,,Erste Stunde auf YouTube,nein
+yt-03-12-02,2026-12-02,YouTube,03,Kopf schief,Wissen,,43.1,,1875,,,,,,,,,,,,Summe 28 Tage (Kanal-Übersicht),nein
+yt-04-12-02,2026-12-02,YouTube,04,Bobbie der Wunderhund,Geschichte,,59.4,,1339,,,,,,,,,,,,Summe 28 Tage (Kanal-Übersicht),nein
+yt-02-12-02,2026-12-02,YouTube,02,Fast ausgestorben (Shiba),Geschichte,,77.5,,1322,,,,,,,,,,,,Summe 28 Tage (Kanal-Übersicht),nein
+yt-05-12-02,2026-12-02,YouTube,05,Freudentränen,Wissen,,55.8,,1325,,,,,,,,,,,,Summe 28 Tage (Kanal-Übersicht),nein
+yt-06-12-02,2026-12-02,YouTube,06,5 Dinge verheimlicht,Fakten-Liste,,50.8,,1084,,,,,,,,,,,,Summe 28 Tage; Maurice: lief mäßig,nein
+yt-07-12-02,2026-12-02,YouTube,07,Leine ziehen,Problem-Lösung,,41.0,9.4,1536,34,,,,,,71,,,,,Bester Start bisher,nein
+yt-10-12-04,2026-12-04,YouTube,10,Reaktiv an der Leine,Problem-Lösung,,53.3,6,1512,24,,,,,,,,,,,Screenshot YouTube-App,nein
+tt-11-12-04,2026-12-04,TikTok,11,Was dein Hund nachts macht,Wissen,,48.9,6,250,35,,,,1,15.08,31,5.1,,0:01,97.6,Dunkles ruhiges erstes Bild,nein
+yt-01-12-04b,2026-12-04,YouTube,01,Zuckerfrei-Kaugummi,Tierfakt,2026-11-29,81.8,,1033,23,,0,,1,41,50,,,,,"Direkt aus YouTube Studio, 04.12. ca. 22 Uhr",ja
+yt-02-12-04b,2026-12-04,YouTube,02,Fast ausgestorben (Shiba),Geschichte,2026-11-30,45.0,,1385,30,,0,,4,27,60,,,,,"Direkt aus YouTube Studio, 04.12. ca. 22 Uhr",ja
+yt-03-12-04b,2026-12-04,YouTube,03,Kopf schief,Wissen,2026-11-30,43.1,,1908,43,,1,,7,30,70,,,,,"Direkt aus YouTube Studio, 04.12. ca. 22 Uhr",ja
+yt-04-12-04b,2026-12-04,YouTube,04,Bobbie der Wunderhund,Geschichte,2026-11-30,59.4,,1377,46,,1,,6,25,42,,,,,"Direkt aus YouTube Studio, 04.12. ca. 22 Uhr",ja
+yt-05-12-04b,2026-12-04,YouTube,05,Freudentränen,Wissen,2026-12-01,55.8,,1386,27,,2,,6,25,45,,,,,"Direkt aus YouTube Studio, 04.12. ca. 22 Uhr",ja
+yt-06-12-04b,2026-12-04,YouTube,06,5 Dinge verheimlicht,Fakten-Liste,2026-12-01,50.8,,1345,44,,2,,7,35,69,,,,,"Direkt aus YouTube Studio, 04.12. ca. 22 Uhr",ja
+yt-07-12-04b,2026-12-04,YouTube,07,Leine ziehen,Problem-Lösung,2026-12-02,41.0,,6324,184,,36,,44,32,78,,69.8,,,"Direkt aus YouTube Studio, 04.12. ca. 22 Uhr",ja
+yt-08-12-04b,2026-12-04,YouTube,08,Besuch anspringen,Problem-Lösung,2026-12-03,44.6,,3991,116,,17,,25,37,83,,,,,"Direkt aus YouTube Studio, 04.12. ca. 22 Uhr",ja
+yt-10-12-04b,2026-12-04,YouTube,10,Reaktiv an der Leine,Problem-Lösung,2026-12-03,53.3,,2621,44,,2,,9,38,71,,,,,"Direkt aus YouTube Studio, 04.12. ca. 22 Uhr",ja
+yt-11-12-04b,2026-12-04,YouTube,11,Was dein Hund nachts macht,Wissen,2026-12-04,48.9,,1597,44,,1,,6,26,53,,65.2,,,"Direkt aus YouTube Studio, 04.12. ca. 22 Uhr",ja
+tt-01-12-04b,2026-12-04,TikTok,01,Zuckerfrei-Kaugummi,Tierfakt,2026-11-28,81.8,,279,8,8,,,,,,,,,,"Direkt aus TikTok Studio, 04.12. ca. 22 Uhr",ja
+tt-02-12-04b,2026-12-04,TikTok,02,Fast ausgestorben (Shiba),Geschichte,2026-11-28,45.0,,3944,138,2,,,,,,,,,,Mit 5 Euro beworben,nein
+tt-03-12-04b,2026-12-04,TikTok,03,Kopf schief,Wissen,2026-11-28,43.1,,285,18,1,3,2,1,10.17,24,5.0,,0:01,86.7,"Direkt aus TikTok Studio, 04.12. ca. 22 Uhr",ja
+tt-04-12-04b,2026-12-04,TikTok,04,Bobbie der Wunderhund,Geschichte,2026-11-30,59.4,,243,9,1,2,1,1,6.36,11,3.1,,0:01,92.8,"Direkt aus TikTok Studio, 04.12. ca. 22 Uhr",ja
+tt-05-12-04b,2026-12-04,TikTok,05,Freudentränen,Wissen,2026-12-01,55.8,,224,5,1,0,1,0,8.7,16,2.2,,0:01,95.2,"Direkt aus TikTok Studio, 04.12. ca. 22 Uhr",ja
+tt-06-12-04b,2026-12-04,TikTok,06,5 Dinge verheimlicht,Fakten-Liste,2026-12-01,50.8,,244,4,1,0,1,1,9.59,19,2.8,,0:01,96.4,"Direkt aus TikTok Studio, 04.12. ca. 22 Uhr",ja
+tt-07-12-04b,2026-12-04,TikTok,07,Leine ziehen,Problem-Lösung,2026-12-02,41.0,,249,9,0,0,1,0,6.74,16,2.0,,0:01,97.2,"Direkt aus TikTok Studio, 04.12. ca. 22 Uhr",ja
+tt-08-12-04b,2026-12-04,TikTok,08,Besuch anspringen,Problem-Lösung,2026-12-03,44.6,,283,9,0,1,3,1,7.06,16,2.1,,0:01,95.9,"Direkt aus TikTok Studio, 04.12. ca. 22 Uhr",ja
+tt-10-12-04b,2026-12-04,TikTok,10,Reaktiv an der Leine,Problem-Lösung,2026-12-03,53.3,,1208,43,0,6,6,6,12.18,23,2.9,,0:01,98.9,"Direkt aus TikTok Studio, 04.12. ca. 22 Uhr",ja
+tt-11-12-04b,2026-12-04,TikTok,11,Was dein Hund nachts macht,Wissen,2026-12-04,48.9,,265,37,0,6,3,1,15.38,31,5.5,,0:01,97.0,"Direkt aus TikTok Studio, 04.12. ca. 22 Uhr",ja
+ig-01-12-04b,2026-12-04,Instagram,01,Zuckerfrei-Kaugummi,Tierfakt,,81.8,,134,2,0,,,,,,,,,,"Reel-Aufrufe vom Profil, 04.12. ca. 22 Uhr (1 Follower)",ja
+ig-02-12-04b,2026-12-04,Instagram,02,Fast ausgestorben (Shiba),Geschichte,,45.0,,451,9,0,,,,,,,,,,"Reel-Aufrufe vom Profil, 04.12. ca. 22 Uhr (1 Follower)",ja
+ig-03-12-04b,2026-12-04,Instagram,03,Kopf schief,Wissen,,43.1,,1302,47,1,,,,,,,,,,"Reel-Aufrufe vom Profil, 04.12. ca. 22 Uhr (1 Follower)",ja
+ig-04-12-04b,2026-12-04,Instagram,04,Bobbie der Wunderhund,Geschichte,,59.4,,123,0,0,,,,,,,,,,"Reel-Aufrufe vom Profil, 04.12. ca. 22 Uhr (1 Follower)",ja
+ig-05-12-04b,2026-12-04,Instagram,05,Freudentränen,Wissen,,55.8,,320,8,0,,,,,,,,,,"Reel-Aufrufe vom Profil, 04.12. ca. 22 Uhr (1 Follower)",ja
+ig-06-12-04b,2026-12-04,Instagram,06,5 Dinge verheimlicht,Fakten-Liste,,50.8,,124,2,0,,,,,,,,,,"Reel-Aufrufe vom Profil, 04.12. ca. 22 Uhr (1 Follower)",ja

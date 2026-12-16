@@ -1,0 +1,71 @@
+# Virale-Video-Datenbank (Phase 8)
+Abrufdatum 13.12.2026, Plattform YouTube Shorts, URL https://www.youtube.com/shorts/<id>. Aufrufe öffentlich (keine Retention).
+Gemessene 66 Videos: data/messung_stichprobe_v2.md (Spalten dort). Kandidaten (1.056) mit Kanal/Abos/Datum: data/kandidaten_runde1+2.psv. Kopfzeile Kandidaten: `# Runde 1, 13.12.2026 ~13:45 MEZ, YouTube-Suche (24 Suchbegriffe, 575 Shorts gefunden, hier alle >=100k Aufrufe)`
+
+## Gemessene Videos (Kandidaten-Zeile, falls vorhanden)
+- https://www.youtube.com/shorts/mZ5NaDqTDs0 | mZ5NaDqTDs0|62|vor 9 Monaten||Zack D. Films||Was passiert, wenn sich ein Militärhund einen Zahn ausbricht?
+- https://www.youtube.com/shorts/UYyz0DQV598 | UYyz0DQV598|41.23|25-08-09|41|Zack D. Films|30 Mio.|Die Legende vom treuen Hund
+- https://www.youtube.com/shorts/HAK9tTOQi2I | HAK9tTOQi2I|22.43|25-11-22|58|Zack D. Films|30 Mio.|Der Hund, der nicht bellte
+- https://www.youtube.com/shorts/KZ3jnVo_6cE | KZ3jnVo_6cE|13|vor 9 Tagen||Zack D. Films (dt. Titel)||Hunde-Verletzung lässt ihn aufrecht laufen
+- https://www.youtube.com/shorts/VS1Z_Q-Klt8 | VS1Z_Q-Klt8|36.28|26-10-19|65|Ricks Clips|241.000|Das antike Gefäß, das ein...
+- https://www.youtube.com/shorts/7xS87iActkU | 7xS87iActkU|34.06|26-11-01|65|Ricks Clips|241.000|Warum perfekte Eisenbahnen...
+- https://www.youtube.com/shorts/aD73kaL_PtY | aD73kaL_PtY|14.06|26-11-15|59|Ricks Clips|241.000|Der Instinkt, der dich zum...
+- https://www.youtube.com/shorts/pb9g6osg2aY | pb9g6osg2aY|8.98|23-05-04|60|Kurzgesagt|1,04 Mio.|Why Is the Ocean Salty and Rivers Not
+- https://www.youtube.com/shorts/2cK8l5Yg5w8 | 2cK8l5Yg5w8|5.43|26-07-23|67|Kurzgesagt|1,04 Mio.|The Deadliest Thing in Your Kitchen
+- https://www.youtube.com/shorts/_ak28Nr7JAU | _ak28Nr7JAU|1.21|26-12-07|74|Kurzgesagt|1,04 Mio.|Could You Have Two Hearts?
+- https://www.youtube.com/shorts/NKiqQP4FUrI | NKiqQP4FUrI|5.26|21-08-21|51|The Infographics Show|2,37 Mio.|Countries Impossible To Invade
+- https://www.youtube.com/shorts/yuvciczbrR0 | yuvciczbrR0|0.26|25-08-28|36|The Infographics Show|2,37 Mio.|THIS Is The Deadliest Substance
+- https://www.youtube.com/shorts/FT5Zl7zuZYo | FT5Zl7zuZYo|0.21|26-01-27|16|The Infographics Show|2,37 Mio.|Why Do You Have Pain Here When You...
+- https://www.youtube.com/shorts/OvD30K-KN3k | OvD30K-KN3k|128.19|24-04-25|45|Natural Habitat Shorts|285.000|Axolotls are able to regrow their limbs
+- https://www.youtube.com/shorts/9IZ410VrikQ | 9IZ410VrikQ|54.61|24-05-23|27|Natural Habitat Shorts|285.000|Die Nahrung der Koalas besteht hauptsächlich aus Eukalyptus
+- https://www.youtube.com/shorts/KccN6AnX3sI | KccN6AnX3sI|12.18|25-01-27|58|FactPaw|580.000|Faszinierende Fakten über Tiere
+- https://www.youtube.com/shorts/SByVG9mlGvE | SByVG9mlGvE|63.58|24-06-11|20|Master Mind|525.000|Slicing A Bullet In Half? 3D animation fact
+- https://www.youtube.com/shorts/KW6r3s7OzqU | KW6r3s7OzqU|32.79|25-07-24|41|Health Manager|764.000|Warum Ihr Magen vor einer Operation leer sein muss
+- https://www.youtube.com/shorts/1UcWRZyjDPE | 1UcWRZyjDPE|16.42|26-08-14|40|The Biology Brain|88.200|Wie wird aus einer Zelle ein Mensch
+- https://www.youtube.com/shorts/b5F715xN1gI | b5F715xN1gI|9.95|26-07-16|19|Health Unlocked|25.600|What Happens Inside You...|x389
+- https://www.youtube.com/shorts/nOiaaf60W0U | nOiaaf60W0U|11.32|26-10-12|26|Tyler|327.000|Jedes Kind, das er mit nach Hause...
+- https://www.youtube.com/shorts/5nXnpIZF0iY | 5nXnpIZF0iY|0.85|26-09-14|43|Tyler|327.000|Eine Frau lebte ein Jahr lang in ...
+- https://www.youtube.com/shorts/8NjpB8CnxU4 | 8NjpB8CnxU4|2.91|26-08-25|24|Dude Dans|1.930|True Story: Am I a Real Li...|x1510
+- https://www.youtube.com/shorts/6167i8trppM | 6167i8trppM|34.15|22-05-13|15|Rico Animations|41.900|wir alle haben diesen einen Freund (4k Memes)
+- https://www.youtube.com/shorts/ipxkqTZj6P8 | ipxkqTZj6P8|55.58|24-10-05|14|Avenu Animations||failed strategies of predator mosquito (animation meme)
+- https://www.youtube.com/shorts/WeHBfd8hMzw | WeHBfd8hMzw|8.75|24-06-19|14|Bangbang Animation|193.000|Pooped the Bed (Animation Meme)
+- https://www.youtube.com/shorts/pCpI3K4P7NU | pCpI3K4P7NU|66.59|24-08-09|57|Glitch|338.000|SAVE POU (Animation)
+- https://www.youtube.com/shorts/RssW4w3edS8 | RssW4w3edS8|14.43|25-10-16|59|Cat.meww01|89.900|The lost white cat princess
+- https://www.youtube.com/shorts/W7e1Xlw2954 | W7e1Xlw2954|15.44|25-06-05|43|Storys Meow||Nobody believed in them
+- https://www.youtube.com/shorts/5NzVMtYmcH8 | 5NzVMtYmcH8|0.24|26-12-12|10|ZyborToons|100|Emotional Story: A Loyal Puppy
+- https://www.youtube.com/shorts/stK7Y2ZrYZA | stK7Y2ZrYZA|1.19|26-09-25|33|Terra X History|1,44 Mio.|Was hat die Schweiz gegen Liechtenstein
+- https://www.youtube.com/shorts/bDW65Lj_dj8 | bDW65Lj_dj8|0.14|26-11-27|55|Terra X History|1,44 Mio.|Die falsche Zarentochter Anastasia
+- https://www.youtube.com/shorts/9GpMTWfnWZA | 9GpMTWfnWZA|1.70|26-11-22|48|ARD|956.000|Darum bellt dein Hund, wenn es klingelt
+- https://www.youtube.com/shorts/15Dc9rB5xRg | 15Dc9rB5xRg|0.11|26-12-11|37|ARD|956.000|Haben Hunde Gefühle? Martin Rütter
+- https://www.youtube.com/shorts/w58roqyLiDs | w58roqyLiDs|2.03|24-07-14|10|Hund alleine lassen|5.850|So solltest du deinen Hund...|x347
+- https://www.youtube.com/shorts/mUvmZ5EJGKE | mUvmZ5EJGKE|6.52|24-11-30|21|Fabi und Sam|61.200|Wenn sich dein HUND an dir...|x107
+- https://www.youtube.com/shorts/-_32WIaoESg | -_32WIaoESg|0.11|26-10-09|26|LaLeLu|210.000|5 Traurige Fakten über Hunde
+- https://www.youtube.com/shorts/hKb5e6SIMp4 | hKb5e6SIMp4|0.27|26-12-12|18|PolyPets3D|252|Why Your Dog Licks Your Face
+- https://www.youtube.com/shorts/R7QsKbALUBQ | R7QsKbALUBQ|0.35|26-12-10|40|Speed Nova|607|Where Would You Weigh the MOST?
+- https://www.youtube.com/shorts/hCmnTFY4loM | hCmnTFY4loM|0.32|26-12-12|30|PlanetaOops|695|When the Moon Came Closer, but...
+- https://www.youtube.com/shorts/DKzNhQhGj6s | DKzNhQhGj6s|9.47|24-01-20|40|El Margo|23.600|99,97% aller Menschen müssen...|x401
+- https://www.youtube.com/shorts/NFnu-08Ttng | NFnu-08Ttng|0.21|26-12-10|42|Der Mindgamer|588|Wenn dein Crush dich nach...|x349
+- https://www.youtube.com/shorts/KWbuAjx95-k | KWbuAjx95-k|0.57|23-01-27|30|TED-Ed|23 Mio.|Would you take the road less traveled
+- https://www.youtube.com/shorts/S8pW-7zN2RI | S8pW-7zN2RI|0.26|26-10-22|54|What If Animator|31.800|If nuclear war starts while you're...
+- https://www.youtube.com/shorts/DoGNxAZl12k | DoGNxAZl12k|0.86|26-11-16|94|Tooniq 3D|9.930|Why Can't She Take Off Her Helmet
+- https://www.youtube.com/shorts/VVwZSoCcDwg | VVwZSoCcDwg|0.63|23-03-24|22|simpleclub|823.000|5Klässler früher vs. heute
+- https://www.youtube.com/shorts/LW0wEghWOgM | LW0wEghWOgM|0.39|26-10-14|82|Planetenalltag|18.700|Wie groß ist die Sonne WIRKLICH?
+- https://www.youtube.com/shorts/zyR2bfJOs34 | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/6tz1nK7cmlk | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/qJJjpYsZwNQ | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/qaf5r06BA9c | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/1y0IAWR-m5c | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/YhymEPfVu_U | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/9JdluYJRpLA | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/wDugViXTWOo | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/Pe1_4r0h0ko | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/YjsTt442Isc | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/X8q4jxbBbaM | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/ruELgwPMRIs | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/udhq07P7Do4 | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/f5OBzGqNivs | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/Rhfc5sN5SHE | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/WMTFo2DSriA | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/AbS3grapdIQ | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/rqNEzuLVpTo | siehe Messtabelle (Nami oder Nachtrag)
+- https://www.youtube.com/shorts/SNe6N1gHN8I | siehe Messtabelle (Nami oder Nachtrag)

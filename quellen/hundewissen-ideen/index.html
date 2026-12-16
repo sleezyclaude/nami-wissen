@@ -1,0 +1,197 @@
+<title>Nami: Hundewissen, das läuft</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: schmale Lesespalte oben (Erkenntnisse), darunter Ideen-Raster mit Filter-Chips; Nami-Farben Orange/Türkis */
+:root{
+  --bg:#fffaf3; --surface:#ffffff; --ink:#2b2118; --muted:#76665a; --line:#eedfcd;
+  --orange:#e8812c; --orange-soft:#fde9d4; --teal:#16928a; --teal-soft:#d9f2ef; --pink:#d9467a;
+  --display:"Fredoka","Trebuchet MS",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1b1612; --surface:#251f1a; --ink:#f6ece2; --muted:#bba897; --line:#3b3129;
+  --orange:#f59a45; --orange-soft:#3d2a19; --teal:#3cc2b6; --teal-soft:#173431; --pink:#f07aa3; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1b1612; --surface:#251f1a; --ink:#f6ece2; --muted:#bba897; --line:#3b3129;
+  --orange:#f59a45; --orange-soft:#3d2a19; --teal:#3cc2b6; --teal-soft:#173431; --pink:#f07aa3; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px;display:flex;flex-direction:column;gap:44px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(30px,5vw,46px);font-weight:700}
+h1 span{color:var(--orange)}
+h2{font-size:24px;font-weight:600}
+.lede{max-width:66ch;color:var(--muted);margin:10px 0 0}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);font-weight:600;margin-bottom:8px}
+section{display:flex;flex-direction:column;gap:16px}
+.insights{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.insight{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;min-width:0}
+.insight b{font-family:var(--display);font-weight:600;font-size:17px;display:block;margin-bottom:4px}
+.insight p{margin:0;color:var(--muted)}
+.top{background:var(--orange-soft);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.top ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.chip:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card header{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.card h3{font-size:19px;font-weight:600}
+.num{font-family:var(--display);color:var(--orange);font-weight:700;font-size:15px;flex:none}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11.5px;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:6px;background:var(--teal-soft);color:var(--teal)}
+.tag.hot{background:var(--orange-soft);color:var(--orange)}
+.tag.warn{background:transparent;border:1px solid var(--pink);color:var(--pink)}
+.hook{background:var(--orange-soft);border-radius:10px;padding:10px 12px}
+.hook .lbl,.row .lbl{font-size:11px;letter-spacing:.07em;text-transform:uppercase;font-weight:600;color:var(--muted);display:block;margin-bottom:2px}
+.hook q{font-family:var(--display);font-weight:600;font-size:17px;quotes:"„" "“"}
+.hook .bild{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.row p{margin:0}
+.src{font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:auto}
+.src a{color:var(--teal)}
+.note{font-size:13px;color:var(--muted);max-width:75ch}
+.note a{color:var(--teal)}
+@media (prefers-reduced-motion:no-preference){.chip{transition:background .15s,color .15s}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Recherche · 30. November 2026</div>
+    <h1>Hundewissen, das <span>läuft</span></h1>
+    <p class="lede">Was bei Hundefakten-Shorts auf TikTok und YouTube die meisten Aufrufe und die längste Watchtime holt, und 15 neue Ideen für Nami mit Hook für die erste Sekunde. Jeder Fakt ist mit der Original-Studie belegt. Bereits abgelehnte Themen sind raus.</p>
+  </header>
+
+  <section>
+    <h2>Was gut läuft, und warum</h2>
+    <div class="insights">
+      <div class="insight"><b>„Dein Hund …“ statt „Hunde …“</b><p>Direkte Ansprache macht den Fakt persönlich. Besitzer schauen bis zum Ende, weil es um ihr eigenes Tier geht, und schicken es weiter („das macht Bella auch!“). Genau das hat bei „Kopf schief“ funktioniert.</p></div>
+      <div class="insight"><b>Mythos brechen: „Du machst es falsch“</b><p>Eine der meistgenannten Hook-Arten in allen Format-Analysen. Erst die Annahme angreifen, dann die richtige Antwort. Ruhiger, erklärender Ton wirkt besser als Belehrung.</p></div>
+      <div class="insight"><b>Eine Studie als Beweis</b><p>„Forscher haben …“ plus eine konkrete Zahl (93,75 %, 1.893 Kothaufen) macht aus Trivia etwas Glaubwürdiges. Die Quelle unten links einzublenden verstärkt das.</p></div>
+      <div class="insight"><b>Ein Fakt, eine offene Frage</b><p>Pro Short genau eine Überraschung. Die Frage kommt in Sekunde 0, die Auflösung erst kurz vor Schluss, damit die Leute dranbleiben. Ein Fakt-Sammelvideo hält schlechter.</p></div>
+      <div class="insight"><b>Emotion oder Lachen gewinnt</b><p>Rührung (Tränen, Treue) und Absurdes (Kompass im Po) werden am häufigsten geteilt und kommentiert. Neutrale Fakten werden nur geschaut, aber nicht geteilt.</p></div>
+      <div class="insight"><b>Mitmachen = Kommentare</b><p>„Probier das heute Abend aus“ funktioniert, wenn der Zuschauer etwas testen kann. Ergebnis-Kommentare („meiner hat gegähnt!“) pushen das Video zusätzlich.</p></div>
+    </div>
+    <p class="note">Zahlen von Plattformen gibt es kaum öffentlich, und TikTok blockt automatisches Auslesen. Die einzige tierspezifische Zahl, die ich gefunden habe: In einem Index von 2,38 Mio. TikToks hatten Tier-Videos den höchsten Median (273.000 Aufrufe gegenüber 199.000 bei Faceless und 105.000 bei Personen-Videos), laut <a href="https://www.revid.ai/blog/youtube-short-video-viral" target="_blank" rel="noopener">Revid</a>. Die übrigen Muster stammen aus Format-Analysen (<a href="https://air.io/en/youtube-hacks/13-types-of-shorts-that-always-go-viral-with-examples" target="_blank" rel="noopener">AIR</a>, <a href="https://virvid.ai/blog/viral-hook-psychology-2026-short-videos" target="_blank" rel="noopener">Virvid</a>) und decken sich mit euren eigenen Zahlen: Folge 03 hatte Studie plus Überraschung, verlor aber Zuschauer bei 0:01 wegen eines ruhigen ersten Bildes.</p>
+  </section>
+
+  <section class="top">
+    <h2>Meine Top 3 für die nächste Folge</h2>
+    <ol>
+      <li><b>Freudentränen (Nr. 2):</b> stärkste Emotion, passt zum ernsten Ton von Bobbie und hat eine eindeutige Studie.</li>
+      <li><b>Kompass im Po (Nr. 3):</b> der witzigste Fakt der Liste mit absurder Zahl, gut zum Teilen.</li>
+      <li><b>Gähn-Test (Nr. 12):</b> Zuschauer probieren es sofort aus und schreiben das Ergebnis in die Kommentare.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>15 Ideen mit Hook</h2>
+    <div class="chips" role="group" aria-label="Ideen filtern">
+      <button class="chip" id="f-all" data-f="all" aria-pressed="true">Alle</button>
+      <button class="chip" id="f-emo" data-f="emo" aria-pressed="false">Emotional</button>
+      <button class="chip" id="f-fun" data-f="fun" aria-pressed="false">Lustig</button>
+      <button class="chip" id="f-myth" data-f="myth" aria-pressed="false">Mythos-Bruch</button>
+      <button class="chip" id="f-test" data-f="test" aria-pressed="false">Zum Mitmachen</button>
+      <button class="chip" id="f-new" data-f="new" aria-pressed="false">Neue Studie 2025</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <p class="note">Hinweis zur Faktenlage: Bei Nr. 13 (Träume) ist nur der REM-Schlaf belegt. Dass Hunde von ihren Menschen träumen, ist eine Expertenmeinung und müsste im Skript auch so formuliert werden („Forscher vermuten …“). Alle anderen Ideen beruhen auf veröffentlichten Studien. Kleine Stichproben (z. B. 4 Hunde bei Nr. 4) sollte Nami nicht als „alle Hunde“ verkaufen.</p>
+</div>
+
+<script>
+const ideas=[
+{n:1,t:"Der Hundeblick ist ein Trick",f:["emo","myth"],hot:true,
+ hook:"Diesen Blick können Wölfe nicht.",bild:"Extreme Nahaufnahme: Nami zieht die inneren Augenbrauen hoch, Hundeblick.",
+ fakt:"Hunde haben einen Gesichtsmuskel (LAOM), mit dem sie die innere Augenbraue anheben. Bei Wölfen ist er kaum ausgebildet. Die Forscher vermuten, dass Menschen Hunde mit diesem Blick bevorzugt haben und er sich so seit der Domestizierung entwickelt hat.",
+ twist:"Du wurdest von der Evolution manipuliert. Loop: Nami macht am Ende wieder den Blick.",
+ src:"Kaminski et al. 2019, PNAS",url:"https://discovermagazine.com/planet-earth/humans-are-probably-behind-the-evolution-of-puppy-dog-eyes"},
+{n:2,t:"Hunde weinen vor Freude",f:["emo"],hot:true,
+ hook:"Dein Hund weint, wenn du nach Hause kommst.",bild:"Tür geht auf, Nami rennt los, Zoom auf ein glänzendes Auge.",
+ fakt:"Japanische Forscher maßen die Tränenmenge von Hunden. Beim Wiedersehen mit ihrem Menschen stieg sie deutlich an, bei bekannten Fremden nicht. Auslöser ist das Bindungshormon Oxytocin: Tropfen mit Oxytocin ins Auge erhöhten die Tränenmenge ebenfalls.",
+ twist:"Es sind keine Trauer-, sondern Freudentränen. Schwarz-Weiß-Warten, Farbe beim Wiedersehen.",
+ src:"Murata et al. 2022, Current Biology",url:"https://pubmed.ncbi.nlm.nih.gov/35998592/"},
+{n:3,t:"Der Kompass im Po",f:["fun"],hot:true,
+ hook:"Dein Hund macht nie zufällig sein Geschäft.",bild:"Nami dreht sich suchend im Gras, eine Kompassnadel erscheint über ihr.",
+ fakt:"Forscher beobachteten 70 Hunde aus 37 Rassen zwei Jahre lang bei 1.893 Häufchen. Bei ruhigem Erdmagnetfeld richteten sie sich bevorzugt in Nord-Süd-Richtung aus und mieden Ost-West.",
+ twist:"Zwei Jahre lang Hunde beim Kacken beobachtet. Das ist Wissenschaft. Gut als Lach-Folge zwischen den ernsten Geschichten.",
+ src:"Hart et al. 2013, Frontiers in Zoology",url:"https://www.pbs.org/newshour/science/dogs-poop-in-alignment-with-earths-magnetic-field-study-finds"},
+{n:4,t:"Dein Hund riecht deinen Stress",f:["emo","myth"],hot:false,
+ hook:"Du kannst deinem Hund nichts vormachen.",bild:"Mensch lächelt gestellt, Nami schnuppert, eine Duftwolke färbt sich rot.",
+ fakt:"Menschen lösten eine schwere Rechenaufgabe, vorher und nachher wurden Atem und Schweiß gesammelt. Trainierte Hunde fanden die Stress-Probe in 675 von 720 Durchgängen, also zu 93,75 %, schon beim ersten Mal.",
+ twist:"Getestet wurden 4 Hunde. Formulierung: „Hunde können es riechen“, nicht „alle Hunde tun es“.",
+ src:"Wilson et al. 2022, PLOS ONE",url:"https://www.eurekalert.org/news-releases/965480"},
+{n:5,t:"Ist dein Hund ballsüchtig?",f:["new","fun","test"],hot:true,
+ hook:"Ein Drittel dieser Hunde war süchtig.",bild:"Nami starrt mit zitternden Pupillen auf einen Ball hoch oben im Regal.",
+ fakt:"Forscher in Wien und Bern testeten 105 besonders spielverrückte Hunde. 33 davon zeigten suchtähnliches Verhalten: Fixierung auf das Spielzeug, kein Interesse an Futter oder Besitzer, und sie konnten sich 15 Minuten nach dem Wegnehmen nicht beruhigen.",
+ twist:"Checkliste zum Mitmachen: „Erkennst du deinen Hund?“ Gute Kommentar-Frage.",
+ src:"Riemer, Mazzini et al. 2025, Scientific Reports",url:"https://www.eurekalert.org/news-releases/1100898"},
+{n:6,t:"Die Nase sieht Wärme",f:["myth"],hot:false,
+ hook:"Die Nase deines Hundes ist eine Wärmebildkamera.",bild:"Ansicht im Wärmebild-Look, Nami schnuppert Richtung einer warmen Fläche.",
+ fakt:"Ungarische und schwedische Forscher trainierten Hunde, zwischen einem warmen und einem raumtemperierten Objekt aus der Entfernung zu wählen. Sie fanden das warme Objekt zuverlässig. Im Hirnscan reagierte ein Bereich auf Wärme-Reize. Die kalte, feuchte Nasenspitze hilft dabei vermutlich.",
+ twist:"Deshalb ist die Hundenase kalt. Beantwortet nebenbei eine Frage, die viele haben.",
+ src:"Bálint et al. 2020, Scientific Reports",url:"https://www.countryfile.com/animals/dog-facts"},
+{n:7,t:"Fake-Lob funktioniert nicht",f:["myth","test"],hot:true,
+ hook:"Sag „Feiner Hund“ in diesem Ton, und er merkt, dass du lügst.",bild:"Mensch sagt „Feiner Hund“ monoton, Nami zieht eine Augenbraue hoch.",
+ fakt:"13 Hunde lagen wach im Hirnscanner. Das Belohnungszentrum reagierte nur, wenn ein Lobwort auch in lobendem Ton kam. Lobwort in neutralem Ton oder ein neutrales Wort in lobendem Ton reichten nicht. Wörter verarbeiteten Hunde links, den Tonfall rechts, ähnlich wie Menschen.",
+ twist:"Mitmach-Test für zu Hause. Nami: „Und jetzt sag es richtig.“",
+ src:"Andics et al. 2016, Science",url:"https://www.pbs.org/newshour/science/yes-dog-understand-youre-saying"},
+{n:8,t:"Hunde merken, wenn es unfair ist",f:["myth","test","fun"],hot:false,
+ hook:"Gib nie nur einem deiner Hunde ein Leckerli.",bild:"Zwei Hunde nebeneinander, nur der andere bekommt Wurst, Nami guckt empört.",
+ fakt:"Hunde sollten Pfote geben. Bekam der Nachbarhund dafür Futter und sie selbst nichts, hörten sie viel früher auf mitzumachen als allein ohne Belohnung. Sie zeigten auch mehr Stress-Signale.",
+ twist:"Hunde kennen Neid. Gut für Mehrhunde-Haushalte, die sich wiedererkennen.",
+ src:"Range et al. 2009, PNAS",url:"https://www.nationalgeographic.com/science/article/dogs-frown-on-unfair-rewards"},
+{n:9,t:"Dein Chihuahua ist ein bisschen Wolf",f:["new","fun"],hot:true,
+ hook:"Auch in diesem Hund steckt ein Wolf.",bild:"Ein Chihuahua, dahinter wächst der Schatten eines heulenden Wolfs.",
+ fakt:"Forscher werteten über 2.700 Hunde-Genome aus. Fast zwei Drittel der Rassehunde tragen Wolf-DNA aus Kreuzungen vor etwa 1.000 Generationen. Beim Saarloos-Wolfhund sind es 23 bis 40 %, beim Chihuahua etwa 0,2 %.",
+ twist:"Ganz frische Studie (Ende November 2025). Ranking „Wie viel Wolf steckt in deiner Rasse?“ erzeugt Kommentare.",
+ src:"Lin et al. 2025, PNAS",url:"https://www.sciencedaily.com/releases/2025/11/251129053351.htm"},
+{n:10,t:"Dein Hund trinkt rückwärts",f:["myth","fun"],hot:false,
+ hook:"Dein Hund trinkt ganz anders, als du denkst.",bild:"Super-Zeitlupe: Namis Zunge rollt sich nach hinten und zieht eine Wassersäule hoch.",
+ fakt:"Hunde schöpfen kein Wasser mit der Zunge. Sie rollen die Zungenspitze nach hinten, tauchen sie ein und ziehen sie blitzschnell zurück. Dabei reißt eine Wassersäule mit nach oben, die sie mit dem Maul abbeißen. Darum spritzt es so.",
+ twist:"Ideal für 3D-Animation in Zeitlupe, ein Bild, das man so noch nie gesehen hat.",
+ src:"Gart et al. 2015, PNAS",url:"https://news.vt.edu/articles/2015/12/121515-engineering-dogresearch.html"},
+{n:11,t:"Du liest deinen Hund falsch",f:["new","myth"],hot:false,
+ hook:"Du denkst, dein Hund freut sich? Falsch.",bild:"Splitscreen: dieselbe Nami einmal vor einer Leine, einmal vor einem Staubsauger.",
+ fakt:"Forscher der Arizona State University zeigten Videos desselben Hundes. Die Leute beurteilten seine Stimmung nach der Situation, nicht nach seinem Verhalten: vor der Leine „glücklich“, vor dem Staubsauger „gestresst“. Wurden die Hintergründe getauscht, kippte auch das Urteil.",
+ twist:"Nami gibt Tipps, worauf man wirklich achten soll (Ohren, Rute, Körperspannung).",
+ src:"Molinaro & Wynne 2025, Anthrozoös",url:"https://news.asu.edu/20250311-science-and-technology-think-you-understand-your-dog-dont-be-so-sure"},
+{n:12,t:"Der Gähn-Test",f:["test","emo"],hot:true,
+ hook:"Gähn jetzt deinen Hund an.",bild:"Nami gähnt riesig direkt in die Kamera.",
+ fakt:"Hunde lassen sich von menschlichem Gähnen anstecken. In einer japanischen Studie gähnten sie häufiger, wenn ihr eigener Mensch gähnte, als bei Fremden. Das spricht für eine Verbindung zu Empathie.",
+ twist:"„Schreib in die Kommentare, ob es geklappt hat.“ Zuschauer gähnen beim Schauen selbst mit.",
+ src:"Romero et al. 2013, PLOS ONE",url:""},
+{n:13,t:"Wovon träumt dein Hund?",f:["emo"],hot:false,warn:true,
+ hook:"Wenn dein Hund im Schlaf zuckt, passiert gerade das.",bild:"Nami schläft, Pfoten zucken, eine Traumblase öffnet sich.",
+ fakt:"Hunde haben wie wir REM-Schlaf, die Traumphase, in der Pfoten und Lefzen zucken. Was sie träumen, kann niemand messen. Die Harvard-Psychologin Deirdre Barrett vermutet, dass sie von ihrem Alltag und damit von ihren Menschen träumen.",
+ twist:"Nur als Vermutung erzählen. Emotional stark, aber die Kernaussage ist nicht bewiesen.",
+ src:"REM belegt; Traum-Inhalt: Expertenmeinung (Barrett)",url:"https://www.discovermagazine.com/dogs-do-dream-and-its-most-likely-about-their-toys-food-and-you-47645"},
+{n:14,t:"Der Hund, der 1.022 Wörter kannte",f:["emo"],hot:false,
+ hook:"Dieser Hund kannte mehr Wörter als ein Kleinkind.",bild:"Ein Berg aus über tausend Stofftieren, oben drauf ein Border Collie.",
+ fakt:"Border Collie Chaser lernte in drei Jahren die Namen von 1.022 Spielzeugen und konnte sie auf Zuruf holen. Unbekannte Wörter ordnete sie per Ausschlussprinzip dem neuen Spielzeug zu.",
+ twist:"Passt auch ins Format „Unglaubliche wahre Hundegeschichten“, mit Hundewissen als Kern.",
+ src:"Pilley & Reid 2011, Behavioural Processes",url:""},
+{n:15,t:"Adventskalender-Alarm",f:["myth"],hot:false,
+ hook:"Dieses Türchen kann deinen Hund umbringen.",bild:"Ein Adventskalender, ein Türchen springt auf, Nami schnüffelt daran.",
+ fakt:"Schokolade enthält Theobromin, das Hunde viel langsamer abbauen als Menschen. Je dunkler die Schokolade, desto mehr steckt drin: Zartbitter ist für kleine Hunde schon in kleinen Mengen gefährlich, Milchschokolade weniger, weiße kaum.",
+ twist:"Saisonal nur bis Weihnachten nutzbar. Das Thema war schon einmal geplant und liegt noch bereit.",
+ src:"MSD Veterinary Manual (Schokoladenvergiftung)",url:""}
+];
+const grid=document.getElementById('grid');
+const tagName={emo:"Emotional",fun:"Lustig",myth:"Mythos-Bruch",test:"Zum Mitmachen",new:"Neu 2025"};
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+grid.innerHTML=ideas.map(i=>`<article class="card" data-f="${i.f.join(' ')}">
+<header><h3>${esc(i.t)}</h3><span class="num">Nr. ${i.n}</span></header>
+<div class="tags">${i.hot?'<span class="tag hot">Top-Potenzial</span>':''}${i.warn?'<span class="tag warn">Nur Vermutung</span>':''}${i.f.map(x=>`<span class="tag">${tagName[x]}</span>`).join('')}</div>
+<div class="hook"><span class="lbl">Hook, Sekunde 0</span><q>${esc(i.hook)}</q><span class="bild">Erstes Bild: ${esc(i.bild)}</span></div>
+<div class="row"><span class="lbl">Der Fakt</span><p>${esc(i.fakt)}</p></div>
+<div class="row"><span class="lbl">Dreh &amp; Hinweis</span><p>${esc(i.twist)}</p></div>
+<div class="src">Quelle: ${esc(i.src)}${i.url?` · <a href="${i.url}" target="_blank" rel="noopener">Bericht lesen</a>`:""}</div>
+</article>`).join('');
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;
+  grid.querySelectorAll('.card').forEach(c=>{c.hidden=!(f==='all'||c.dataset.f.split(' ').includes(f))});
+}));
+</script>

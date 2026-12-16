@@ -1,0 +1,25 @@
+# Kanal, Zielgruppe, Themen, Formate
+
+## Kanal
+- Name „Nami | Alles über Hunde“. TikTok @itsnamitheshiba, Instagram **itsnamitheshibaa** (zwei a), YouTube-Kanal UCfzsZx703LRhQbsCjiEtA7Q, Facebook-Seite „Itsnamitheshiba“. Deutsch.
+- Maskottchen Nami (bis 27.11. „Mochi“; Code/Dateien heißen teils noch mochi). Bio-Idee: „🐕 Wahre Hundegeschichten & Hundewissen, das du nicht kanntest.“ Namis Emoji 🌸.
+- Zweiter Kanal „Wie tickst du“ (Psychologie) seit 08.12. pausiert. Englischer Nami-Kanal nur als Idee.
+
+## Zielgruppe (04.12. / 07.12.)
+- **Frauen 20-44** (YouTube: Frauen 35-44 größte Gruppe). Sprache zeitgemäß, warm, nahbar, einfach; keine abgedroschenen Floskeln („als gäb's kein Morgen“ abgelehnt). Gilt auch für Anleitungen an Maurice.
+- Auch frauenbezogene Themen, die man Partner/Freundin schickt: Reaktion „omg guck mal“ / „ich hab's dir doch gesagt“ (Liste `quellen/frauen-themen/THEMEN.md`).
+
+## Formate (nach Daten, Stand 16.12.)
+1. **Problem-Lösung „Nami hilft Teil x“ = Hauptformat** (4 von 5 Folgen). Abos pro Folge 20-93 vs. Fakten 2-9. Durchbruch F23 Klingel (+25 Abos, IG 19.400 in 10 h).
+2. Mythos-Check (kurz), Krimi „Wer ist schuld?“, Sketch Nami + Mensch, Countdown/Rettung für Saison-Gefahren (siehe `quellen/storytelling/storytelling_formats.md`).
+3. Nicht mehr: Faktenlisten ohne Rahmen, Geschichten über Dritte, traurige Geschichten (kein Sterben/Altern).
+- Themen-Muster der Konkurrenz (13.12.): 1 Alltagsverhalten, Titel „Darum…“/„Wenn dein Hund…“, „Mach das nicht“-Konter, 3 Schritte zum Mitmachen, Saison.
+- Wow-Effekt nötig: „Warum dein Hund dir aufs Klo folgt“ abgelehnt (langweilig). Maurice sucht Themen gern selbst aus.
+- Häufigste Hundefragen DE (Hundeo-Report 2026): Leine 52,7 %, hört nicht 48 %, frisst vom Boden 40,6 %, bleibt nicht allein 32,8 %, springt Leute an 31,7 %. Google-Autocomplete: Gras/Kot fressen, Pfoten lecken, alleine bleiben, in die Wohnung machen.
+- Themen-Reserve: Schnüffeln lassen (F28 gemacht), Ablecken, Rückruf, Gras/Kot, Pfoten lecken, Wohnung, Begrüßen. Merkliste: „Golden Brown“ (Stranglers) für ruhiges Walzer-Video.
+
+## Historische Entscheidungen
+- 28.11.: bei Nami bleiben, massentaugliche Themen. 29.11.: Format „Unglaubliche wahre Hundegeschichten“ (Bobbie). Geschichten/Gefühl liefen später schwach (Bobbie 42 %, Freudentränen 45 % Ø).
+- 02.12.: Maurice mag Problem-Lösung für Hundebesitzer (F07 Leine = erster großer Erfolg).
+- 13.12.: Rückkehr zum Kern: 4 von 5 Folgen Problem-Lösung, Serie „Nami hilft“ mit Playlist.
+- Monetarisierung: siehe `10_posting-plattformen-monetarisierung.md`.

@@ -1,0 +1,25 @@
+# Posting, Plattformen, Monetarisierung
+
+## Mitliefern zu jeder Folge (YOUTUBE.md)
+- YouTube-Titel, Beschreibung, 3-5 Hashtags (inkl. #shorts); Instagram-Caption (Suchbegriff + Hook in den ersten ~125 Zeichen, „Schick das deiner Freundin, die …“ + Frage) + **max. 5 Hashtags**; TikTok-Caption; **angepinnter Kommentar immer kurz** (eine Info + Frage, keine Rätsel-Emojis; 11.12.).
+- YouTube-Datei ohne TikTok-Wasserzeichen. Nie identische Datei zweimal auf TikTok/gleiche Plattform; **nie dasselbe Video doppelt posten** (12.12.).
+
+## Zeiten (Stand)
+- YouTube: werktags 16:30, Wochenende 11:00 (10.12.; früher 10 Uhr). TikTok 18 Uhr. Instagram 19 Uhr – Test: IG mittags (F23 um 12:16 = 19.400 in 10 h). Facebook 19 Uhr parallel + morgens ~8 Uhr eine ältere Folge.
+- Maurice postet täglich. An Reel-Tagen keine Doodle-Bilder direkt danach.
+
+## KI-Label
+- TikTok: Schalter „KI-generierter Inhalt“ an (KI-Stimme).
+- Instagram: KI-Label **beim Posten** an (11.12.). Über WoopSocial: `isAiGeneratedContent: true` (geht nur beim Erstellen).
+- YouTube: Label „Nein“ (Cartoon ausgenommen, 09.12.).
+
+## Selbst posten (WoopSocial-Connector)
+- Instagram itsnamitheshibaa verbunden (socialAccountId 205339946876141568, projectId 205339683171860480). REEL, PUBLISH_NOW, isAiGeneratedContent true, Cover setzen. Upload in Chunks, Teil-Dateien als Datei. Klappt zuverlässig (F22 15.12., F23 16.12.). **Nur mit Maurices OK im Chat.**
+- YouTube/TikTok/Facebook über WoopSocial nur mit Pro-Plan (19 $/Monat) – Maurice: „erstmal abwarten“ (14.12.). Sonst Einplanen per Browser (Abläufe in `technik/werkzeuge-zugaenge.md`).
+
+## Monetarisierung
+- Doc https://claude.ai/artifact/BJpddR8JoGT9hErAPZ2BQw. Shorts-Werbung lohnt kaum (0,03-0,08 €/1.000); Weg: Affiliate (Fressnapf/Awin 4-8 %, zooplus, Amazon), eigener Guide, Kooperationen ab ~5k.
+- YouTube Stufe 1: 500 Abos + 3 Mio. Shorts-Aufrufe/90 T. Werbeumsatz ab 01.02.2027: 1.000 Abos + 20 Mio./90 T. TikTok Creator Rewards: 10k Follower, Videos > 1 min.
+- Freigegeben 12.12.: kein Verkauf im Video, Links nur Bio + kurzer angepinnter Kommentar. Gratis-PDF „Dein 7-Tage-Leinenplan“ (Zauberwort „Super!/Fein!“) in `monetarisierung/`, Linktree linktr.ee/itsnamitheshiba. Konten legt Maurice selbst an.
+- Werbung (bezahlt) nur bei organisch gutem Video; TikTok-Werbung lohnt nicht (F02, F14).
+- Achtung: großer IG-Account @nami.and.tommy (352k) mit ähnlichem Namen.

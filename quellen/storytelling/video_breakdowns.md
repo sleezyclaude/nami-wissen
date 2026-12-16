@@ -1,0 +1,2 @@
+# Video-Breakdowns (Index)
+16 Bild-für-Bild-Analysen in zwei Teilen: video_breakdowns_teil1.md (1-8: Zack mZ5NaDqTDs0, Rick VS1Z_Q-Klt8, Kurzgesagt pb9g6osg2aY, True Story nOiaaf60W0U, ARD 9GpMTWfnWZA, Nami F07, F11, F16) und video_breakdowns_teil2.md (9-16 + Querschnitt). Satz-Zeitachsen: data/segmente_6videos.md. Vollständige Breakdowns (472 Zeilen) und ELAN-Dateien auf dem PC: Nami-Storytelling\runs\_breakdowns.md, runs\<id>\analyse.eaf.
