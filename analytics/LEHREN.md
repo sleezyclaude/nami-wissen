@@ -21,5 +21,7 @@ YouTube 432 Abos, IG 94 Follower. Alle 4 Plattformen > 140.000 Aufrufe. Durchbru
 11. IG: 95-99 % Nicht-Follower erreicht; KI-Label an scheint nicht zu schaden.
 12. Facebook spielt alte Reels nach (F11 plötzlich 1.201).
 
+13. **TikTok-Deckel (Diagnose 17.12.):** F13-F20 landen alle bei 644-713 Aufrufen = nur der Test-Pool, keine 2. Welle. Ursache: Ø-Wiedergabe 7-18 s bei 40-58 s (ganz gesehen 1-8 %), Absprung 0:01. Likes zählen wenig (wer bleibt, liked); TikTok wertet Wiedergabezeit, Rewatch, Shares, Saves. Alter Kanal ist nicht die Ursache (kein Bann, sonst ~0 Aufrufe). Kein neuer Kanal; erst TikTok-eigene Schnitte (20-30 s, Payoff in Sek. 1) testen.
+
 ## Pflege
 Bei „Statistiken aktualisieren“: Chrome „Browser 1“ = Nami-Profil (YT Studio, TikTok Studio, IG); IG-Kontowerte über WoopSocial `social_accounts_get_analytics`. Neue Zeile in messungen.csv, Cockpit `stats/nami` + `kanaele/nami` setzen, Abo-Zahl vom Kanal-Dashboard. Täglicher Abend-Check ~20:45 mit kurzem Fazit, Maurice braucht Motivation.
