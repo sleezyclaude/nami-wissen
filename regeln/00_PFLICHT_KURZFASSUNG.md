@@ -40,4 +40,4 @@ Stand 16.12.2026. Details und Herkunft in den Themen-Dateien.
 
 ## Abgabe
 24. Mind. 3 QA-Runden mit 10-Punkte-Note (kein Punkt < 7), `studio_qa.py`, `identity_check.sh`, **`watch.sh` (Pflicht vor jeder Präsentation)**, IG-Skill-Check, Zonen-Overlay. Fehler selbst beheben, dann zeigen.
-25. Mitliefern: Cover nach **regeln/09_cover-thumbnails.md (COVER-MASTER)**: vorher ganz lesen, Prüfliste abhaken, Cover-Log eintragen. Formate rotieren (Zahl/Vergleich/Situation/Gesicht/Nah), max. 3 Wörter, Motiv aus dem Video. Dazu YOUTUBE.md (YT-Titel/Beschreibung/3-5 Hashtags, IG-Caption + max. 5 Hashtags, TikTok-Caption, kurzer angepinnter Kommentar).
+25. Mitliefern: Cover nach **regeln/09_cover-thumbnails.md (COVER-MASTER)**: vorher ganz lesen, Prüfliste abhaken, Cover-Log eintragen. Formate rotieren (Zahl/Vergleich/Situation/Gesicht/Nah), max. 3 Wörter, Motiv aus dem Video. Dazu YOUTUBE.md + TEXTE_OPTIMIERT.md nach content-intelligence/MASTER_CONTENT_RULES.md (YT-Titel/Beschreibung/3-4 Hashtags, IG-Caption + max. 5 Hashtags, TikTok-Caption, kurzer angepinnter Kommentar).

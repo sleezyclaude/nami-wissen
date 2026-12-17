@@ -23,3 +23,8 @@
 - Freigegeben 12.12.: kein Verkauf im Video, Links nur Bio + kurzer angepinnter Kommentar. Gratis-PDF „Dein 7-Tage-Leinenplan“ (Zauberwort „Super!/Fein!“) in `monetarisierung/`, Linktree linktr.ee/itsnamitheshiba. Konten legt Maurice selbst an.
 - Werbung (bezahlt) nur bei organisch gutem Video; TikTok-Werbung lohnt nicht (F02, F14).
 - Achtung: großer IG-Account @nami.and.tommy (352k) mit ähnlichem Namen.
+
+## Content-Intelligence (17.12.2026, Maurice: Master-Prompt „Viral Shorts Intelligence“)
+- Titel/Beschreibungen/Hashtags nach `content-intelligence/MASTER_CONTENT_RULES.md` (Mac: `Desktop/Nami/CONTENT_INTELLIGENCE/`). Optimierte Texte je Folge in `Folgen/NN-thema/TEXTE_OPTIMIERT.md`, TEXTE.md nie überschreiben.
+- Kurz: Suchbegriff zuerst + Konter (T1), YT-Titel 35–60 (max. 65) Zeichen, TikTok ohne #fyp (3–4 Hashtags), IG max. 5 Hashtags, YT 3–4 Hashtags inkl. #shorts zuletzt, #namihilft für die Serie.
+- Upload-Agent (START UPLOAD) nutzt zuerst TEXTE_OPTIMIERT.md. Titel bereits veröffentlichter Videos nur mit Maurices Freigabe ändern.
