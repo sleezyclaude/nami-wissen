@@ -22,7 +22,8 @@ Spalten: Abos = neue Abos (YT) bzw. neue Follower (IG). Ø Sek. = durchschnittli
 
 | Folge | Titel | Format | Plattform | Datum | Aufrufe | Faktor | Status | Abos | Likes | Komm. | Shares | Saves | Ø Sek. | Watch h | bleiben % | CTR % | Stand |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-17 15:45 | F24 TikTok-Zwischenstand (Welle 2, Rekord-Bindung) in Abschnitt 6 | Claude in Chrome |
+| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-17 22:50 | Abend-Abruf: F24 TikTok 15K/952 Likes/99 Shares/197 Saves/+23 Follower (bestes TikTok aller Zeiten, 3. Welle ab ~16 Uhr), YT 5.509/73,9 %/+5, IG 7.976/72 Shares; F23 IG 24.802, TT 1.527. Follower YT 440, TT 92, IG 96 | Claude in Chrome |
+| 2026-12-17 15:45 | F24 TikTok-Zwischenstand (Welle 2, Rekord-Bindung) in Abschnitt 6 | Claude in Chrome |
 | 2026-12-17 02:10 |
 | F01 | Kaugummi | Fakt | TikTok | 2026-11-28 | 287 | 0,45 | Underperformer | 0 | 8 | 8 | – | – | 10.52 | – | – | – | 2026-12-17 02:10 |
 | F01 | Kaugummi | Fakt | Instagram | 2026-12-03 | 167 | 0,13 | Underperformer | 0 | 3 | 0 | 0 | 2 | 9 | – | – | – | 2026-12-17 02:10 |
@@ -166,10 +167,11 @@ Ist-Note frühestens 24 h nach Release: Ø Faktor YT/TT/IG → <0,4 = 2 · 0,4-0
 Bisher fast alles um 18:00 (Median F13-F20: 680 Aufrufe). Jetzt wechselnde Zeiten, Instagram fest 12:00:
 | Folge | Tag | TT-Zeit | Aufrufe nach 24 h | Ø Sek. | Faktor vs. 680 |
 |---|---|---|---|---|---|
-| F24 | Do 17.12. | 09:00 | (6,5 h: 1.596) | 19,5 | (2,3× nach 6,5 h) |
+| F24 | Do 17.12. | 09:00 | (13,8 h: 15.000) | 18,4 | 22× (nach 13,8 h) |
 | F25 | Fr 18.12. | 12:00 | | | |
 | F26 | Sa 19.12. | 07:00 | | | |
 | F27 | So 20.12. | 11:00 | | | |
 | F28 | Mo 21.12. | 13:00 | | | |
 Zwischenstand F24 17.12. 15:40 (TikTok Studio): 1.596 Aufrufe, 165 Likes, 4 Komm., 7 Shares, 20 Saves, Ø 19,53 s (Rekord, alt F11 17,7), 33 % ganz gesehen (alt max 7,9 %), 85 % bei 0:01, 71 % bei 0:03, 38 % bei 0:20, 1 Follower, 99,6 % For You. Verlauf: Std. 1 ~430, Std. 2-5 ~120-170/h (Delle), Std. 6-7 ~330/h = 2. Welle. Bremse: Shares 0,4 %, Einstieg. 24-h-Wert am 18.12. 09:00 nachtragen.
+Update 22:50: F24 TikTok 15K, 952 Likes, 13 Komm., 99 Shares (0,66 %), 197 Saves, 23 neue Follower, Ø 18,4 s, 31 % ganz; nach der Delle kam ab Std. 7 eine 3. große Welle. Lehre: nicht nach 6 h urteilen; Saison-Problem-Lösung + Saves trägt. Ein Datenpunkt, Zeit allein nicht beweisbar.
 Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst nach mind. 2 Folgen pro Zeitfenster benennen (Thema verzerrt einzelne Werte).
