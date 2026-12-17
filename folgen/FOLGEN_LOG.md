@@ -35,8 +35,8 @@ Ordner jeweils `/mnt/project-files/videos/NN-name/` (Hauptdatei = mp4 ohne Versi
 ## TikTok-Fassungen (eigene Schnitte nur für TikTok, Regeln T1-T11, 17.12.)
 | Folge | Länge | Note | Ablage | Rest |
 |---|---|---|---|---|
-| 25 Plätzchen | 51,7 s | 8,0 | videos/25-nami-plaetzchen/tiktok/ | Anfangseinstellung 8,7 s |
-| 26 Knurren | 48,4 s | 8,1 | videos/26-nami-knurren/tiktok/ | Warnleiter Stufe für Stufe neu; Menschen steif |
+| 25 Plätzchen | 53,1 s (v2) | 8,2 | videos/25-nami-plaetzchen/tiktok/ (v1 in v1/) | v2 17.12.: Hook "Eins dieser Plätzchen … in die Notaufnahme bringen." |
+| 26 Knurren | 51,8 s (v2) | 8,2 | videos/26-nami-knurren/tiktok/ (v1 in v1/) | v2 17.12.: Hook "… rettet er dir gerade die Hand."; Menschen steif |
 | 27 Betteln | 33,0 s | 8,2 | videos/27-nami-betteln/tiktok/ | lila Kopf-Welt 2x |
 | 28 Schnüffeln | 32,7 s | 7,8 | videos/28-nami-schnueffeln/tiktok/ | Schlussbild 6,8 s ruhig |
 Technik: v1-Einstellungen über OSH/OW (alte Schnitt-/Wortbezüge → neue Stimme) wiederverwendet; Stimme mit tt_voice.py (Pausen nur in Lücken), ruhiges Klavier sound/tiktok/klavier_ruhig_A.mp3 ~21 dB unter Stimme. Untertitel-Fix: kurze Wörter werden nicht mehr ausgelassen (Blinken).

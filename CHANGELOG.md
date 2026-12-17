@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 17.12.2026 · F25/F26 TikTok v2 mit härterem ersten Satz (Maurice: nur F25+F26), F27/F28 bleiben · Maurice · FOLGEN_LOG
 - 17.12.2026 · TikTok-Fassungen F25-F28 gebaut (T1-T11), Ablage videos/NN-*/tiktok/ · Claude · TikTok
 - 17.12.2026 · TikTok-Fassungen T1-T11 (eigenes Skript, „Wenn dein Hund“-Hook, Gefühl vor Tipp, ruhiges Bild, Loop/Frage, 35-60 s) als Test ab F25, nur TikTok; Recherche 240 TikToks · Maurice OK 12:07 · regeln/12_tiktok-fassungen.md, 00
 - 17.12.2026 · Neue Cover F24-F28 nach Cover-Master v2, ohne Logo-Blume unten links; alte Clickbait-Cover gesichert · Maurice · regeln/09_cover-thumbnails.md
