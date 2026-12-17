@@ -28,12 +28,12 @@ Quellen: Duranton & Horowitz 2019 (Applied Animal Behaviour Science 211), PBS NO
 #schnüffeln #hundetraining #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund schnüffelt ewig? 👃 Bitte nicht wegziehen, er liest gerade Zeitung 📰 Wie lange darf deiner schnüffeln? #schnüffeln #nasenarbeit #hundeverhalten #namihilft
+Hund schnüffelt ewig? 👃 Bitte nicht wegziehen, er liest gerade Zeitung 📰 Wie lange darf deiner schnüffeln? #schnüffeln #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Dein Hund schnüffelt ewig an einem Grashalm? Er liest gerade die Nasen-Zeitung 📰👃 Wer war hier, wann, und wie geht's ihm.
 Schick das der Freundin, die beim Gassi immer weiterzieht. Ich sag ja nur. 😏🌸
-#schnüffeln #nasenarbeit #hundetraining #hundeverhalten #shibainu
+#schnüffeln #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

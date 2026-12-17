@@ -26,12 +26,12 @@ Quellen: Oregon Encyclopedia, Oregon Humane Society.
 #hundegeschichten #bobbiederwunderhund #hundewissen #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Dieser Hund lief 4.000 km allein nach Hause 🐕 Würde deiner auch zurückfinden? #hundegeschichten #hundewissen #hundeliebe
+Dieser Hund lief 4.000 km allein nach Hause 🐕 Würde deiner auch zurückfinden? #hundegeschichten #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 4.000 Kilometer, sechs Monate, ganz allein: Bobbie wollte nur nach Hause 🐕
-Schick das der Person, deren Hund nicht mal den Weg vom Sofa zum Napf findet 🌸 Würde deiner zurückfinden?
-#hundegeschichten #hundewissen #hundeliebe #collie #shibainu
+Schick das der Person, deren Hund nicht mal den Weg vom Sofa zum Napf findet 🌸
+#hundegeschichten #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

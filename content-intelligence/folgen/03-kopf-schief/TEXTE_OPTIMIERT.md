@@ -26,12 +26,12 @@ Quelle: Sommese et al. 2022, Animal Cognition (Eötvös-Loránd-Universität Bud
 #hundewissen #hundeverhalten #hundesprache #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Warum legt dein Hund den Kopf schief? 🤔 Er denkt gerade nach. Auf welche Seite kippt deiner? #hundewissen #hundeverhalten #hundesprache
+Warum legt dein Hund den Kopf schief? 🤔 Er denkt gerade nach. Auf welche Seite kippt deiner? #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Dein Hund legt den Kopf schief? 🤔 Forscher wissen jetzt, warum: Er hat gerade ein Wort erkannt und denkt nach. Und jeder Hund hat seine Lieblingsseite.
-Schick das der Person, die ihren Hund extra „Spazieren?“ fragt, nur für den Blick 🌸 Links oder rechts?
-#hundewissen #hundeverhalten #hundesprache #hundeliebe #shibainu
+Dein Hund legt den Kopf schief? 🤔 Forscher wissen jetzt, warum: Er hat gerade ein Wort erkannt und denkt nach.
+Schick das der Person, die ihren Hund extra „Spazieren?“ fragt, nur für den Blick 🌸
+#hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

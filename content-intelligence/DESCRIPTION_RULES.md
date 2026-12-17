@@ -25,7 +25,8 @@ Aufbau (max. ~600 Zeichen + Quellen):
 2. 1–2 Sätze Mehrwert.
 3. **„Schick das …“-Satz** mit konkreter Person (Partner, Freundin, die …) → Sends sind Namis stärkstes IG-Signal (F11: 122 Sends, F23 19.800 Aufrufe).
 4. Eine Frage.
-5. **Genau 3–5 Hashtags** (seit 19.12.2025 hartes Limit 5). Keywords in Caption und Bildtext zählen inzwischen mehr als Hashtags.
+5. **3–4 Hashtags** (Limit 5; 17.12. gemessen: 0–2 Tags Median 52k vs. 3–5 Tags 14k). Keywords in Caption und Bildtext zählen mehr als Hashtags.
+- **Kurz halten: Ziel unter 200 Zeichen ohne Hashtags** (17.12. gemessen: Captions unter 150 Zeichen Median 124k vs. 13k). Hook-Zeile + „Schick das“-Satz reichen; Erklärung gehört ins Video und auf YouTube.
 - Handle richtig schreiben: **@itsnamitheshibaa** (zwei a).
 
 ## Facebook (optional)

@@ -28,12 +28,12 @@ Quellen: Herron et al. 2009 (University of Pennsylvania), Clinician's Brief, AKC
 #knurren #hundetraining #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund knurrt? 🐶 Bitte nicht schimpfen, sonst kommt beim nächsten Mal keine Warnung mehr. Tauschen statt wegnehmen! #knurren #hundetraining #hundeverhalten #namihilft
+Hund knurrt? 🐶 Bitte nicht schimpfen, sonst kommt beim nächsten Mal keine Warnung mehr. Tauschen statt wegnehmen! #knurren #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Dein Hund knurrt? Das ist die höfliche Stufe 🐶 Wer dafür schimpft, nimmt ihm nur die Warnung weg. Besser: Schritt zurück und tauschen statt wegnehmen.
+Dein Hund knurrt? Das ist die höfliche Stufe 🐶 Wer dafür schimpft, nimmt ihm nur die Warnung weg.
 Schick das der Person, die bei „Passt schon“ auch immer weitermacht 🌸
-#knurren #hundetraining #hundeverhalten #hundeliebe #shibainu
+#knurren #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

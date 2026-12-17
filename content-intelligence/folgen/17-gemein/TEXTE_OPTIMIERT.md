@@ -28,12 +28,12 @@ Quellen: Chijiiwa et al. 2015 (Animal Behaviour), Takaoka et al. 2015 (Animal Co
 #hundewissen #hundeverhalten #hundeliebe #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Dein Hund merkt, wer gemein zu dir ist 🥺 Das Krasseste kommt am Ende. Wen mochte deiner sofort nicht? #hundewissen #hundeverhalten #hundeliebe
+Dein Hund merkt, wer gemein zu dir ist 🥺 Das Krasseste kommt am Ende. Wen mochte deiner sofort nicht? #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Dein Hund merkt, wer gemein zu dir ist 🥺 Und er vergisst es nicht. Das Krasseste kommt ganz am Ende.
-Schick das deiner Freundin, deren Hund jemanden von Anfang an nicht leiden konnte (und recht hatte) 🌸 Wen mochte deiner sofort nicht?
-#hundewissen #hundeverhalten #hundeliebe #hundemama #shibainu
+Dein Hund merkt, wer gemein zu dir ist 🥺 Und er vergisst es nicht.
+Schick das deiner Freundin, deren Hund jemanden von Anfang an nicht leiden konnte (und recht hatte) 🌸
+#hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

@@ -26,12 +26,12 @@ Quellen: Murata et al. (2022), Current Biology · Nagasawa et al. (2015), Scienc
 #hundewissen #hundeliebe #hundeverhalten #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Dein Hund weint, wenn du nach Hause kommst 🥹 Forscher haben es gemessen. Schau heute Abend mal genau hin! #hundewissen #hundeliebe #hundeverhalten
+Dein Hund weint, wenn du nach Hause kommst 🥹 Forscher haben es gemessen. Schau heute Abend mal genau hin! #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Dein Hund weint, wenn du nach Hause kommst 🥹 Forscher haben gemessen: Nur bei DIR füllen sich seine Augen mit Tränen.
-Schick das der Person, die du als Erstes anrufst, wenn du heimkommst 🌸 Schau heute Abend mal hin!
-#hundewissen #hundeliebe #hundeverhalten #hundemama #shibainu
+Schick das der Person, die du als Erstes anrufst, wenn du heimkommst 🌸
+#hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

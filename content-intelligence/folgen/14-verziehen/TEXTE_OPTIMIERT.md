@@ -29,12 +29,12 @@ Quellen: Walters et al. 2020 (Applied Animal Behaviour Science), Horowitz 2009 (
 #hundeliebe #hundeverhalten #hundewissen #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Der „schuldige Blick“ heißt nur: Bitte sei nicht sauer 🥺 Er hat dir längst verziehen. Wofür musste deiner dir schon verzeihen? #hundeliebe #hundeverhalten #hundewissen
+Der „schuldige Blick“ heißt nur: Bitte sei nicht sauer 🥺 Er hat dir längst verziehen. Wofür musste deiner dir schon verzeihen? #hundeliebe #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Du hast geschimpft, und er freut sich trotzdem, wenn du heimkommst 🥺 Sein „schuldiger Blick“ heißt nur „bitte sei nicht sauer“, und deinen Stress trägt er sogar im Fell.
-Schick das an jemanden, dessen Hund ein riesengroßes Herz hat 🌸 Wofür musste deiner dir schon verzeihen?
-#hundeliebe #hundeverhalten #hundewissen #hundemama #shibainu
+Du hast geschimpft, und er freut sich trotzdem, wenn du heimkommst 🥺 Er hat dir längst verziehen.
+Schick das an jemanden, dessen Hund ein riesengroßes Herz hat 🌸
+#hundeliebe #hundewissen #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

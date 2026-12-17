@@ -28,12 +28,12 @@ Quellen: AKC (Schedules of Reinforcement, Begging at the Table), dvm360.
 #betteln #hundetraining #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund bettelt am Tisch? 🎰 „Nur ganz selten“ ist genau das Problem. Für ihn ist euer Tisch ein Spielautomat. #betteln #hundetraining #hundeverhalten #namihilft
+Hund bettelt am Tisch? 🎰 „Nur ganz selten“ ist genau das Problem. Für ihn ist euer Tisch ein Spielautomat. #betteln #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Dein Hund bettelt am Tisch? Für ihn ist euer Tisch ein Spielautomat 🎰 Meistens nichts, aber manchmal Jackpot. Genau deshalb hört er nie auf.
+Dein Hund bettelt am Tisch? Für ihn ist euer Tisch ein Spielautomat 🎰 Meistens nichts, aber manchmal Jackpot.
 Schick das deinem Partner. Du weißt, warum. 😏🌸
-#betteln #hundetraining #hundeverhalten #hundeliebe #shibainu
+#betteln #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

@@ -27,12 +27,12 @@ Quellen: MSD/Merck Veterinary Manual (Xylitol Toxicosis in Dogs), ASPCA Animal P
 #xylit #hundegesundheit #hundewissen #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund hat zuckerfreien Kaugummi gefressen? 🍬 Genau das „zuckerfrei“ ist das Problem. Steht Xylit, Birkenzucker oder E 967 drauf: ganz nach oben damit. #xylit #hundegesundheit #hundewissen
+Hund hat zuckerfreien Kaugummi gefressen? 🍬 Genau das „zuckerfrei“ ist das Problem. Steht Xylit, Birkenzucker oder E 967 drauf: ganz nach oben damit. #xylit #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Zuckerfreier Kaugummi und dein Hund? 🍬 Genau das „zuckerfrei“ ist gefährlich: Xylit (Birkenzucker) lässt seinen Blutzucker abstürzen.
-Schick das der Person, die überall Kaugummis in den Jackentaschen hat 🌸 Wusstest du das?
-#xylit #hundegesundheit #hundewissen #hundeliebe #shibainu
+Zuckerfreier Kaugummi und dein Hund? 🍬 Genau das „zuckerfrei“ ist gefährlich: Xylit.
+Schick das der Person, die überall Kaugummis in den Jackentaschen hat 🌸
+#xylit #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

@@ -26,12 +26,12 @@ Quellen: Guinness World Records, Destatis 2024, TASSO 2025.
 #hundewissen #hundefakten #rekord #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Der älteste Hund der Welt hat länger gelebt als die meisten Ehen 🎂 Und es war kein Chihuahua. Wie alt ist deiner? #hundewissen #hundefakten #rekord
+Der älteste Hund der Welt hat länger gelebt als die meisten Ehen 🎂 Und es war kein Chihuahua. Wie alt ist deiner? #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Dieser Hund hat länger gelebt als die meisten Ehen 🎂 Und wer es war, kommt ganz am Ende (kleiner Tipp: kein Chihuahua).
-Schick das deiner Freundin, deren Hund mindestens 30 werden soll 🌸 Wie alt ist deiner?
-#hundewissen #hundefakten #hundeliebe #hundemama #shibainu
+Schick das deiner Freundin, deren Hund mindestens 30 werden soll 🌸
+#hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

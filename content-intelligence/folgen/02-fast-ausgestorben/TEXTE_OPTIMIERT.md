@@ -26,12 +26,12 @@ Hast du auch einen Shiba?
 #shibainu #hundewissen #staupe #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Jeder Shiba Inu stammt von nur 3 Familien ab 🐕 Fast hätte es keinen einzigen mehr gegeben. Hast du auch einen Shiba? #shibainu #hundewissen #staupe
+Jeder Shiba Inu stammt von nur 3 Familien ab 🐕 Fast hätte es keinen einzigen mehr gegeben. Hast du auch einen Shiba? #shibainu #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Fast hätte es keinen einzigen Shiba Inu mehr gegeben 🐕 Jeder Shiba von heute stammt von nur drei Familien ab. Und das Virus von damals gibt es immer noch.
-Schick das jemandem mit Shiba 🌸 Ist deiner geimpft?
-#shibainu #hundewissen #staupe #hundeliebe #shiba
+Fast hätte es keinen einzigen Shiba Inu mehr gegeben 🐕 Jeder Shiba von heute stammt von nur drei Familien ab.
+Schick das jemandem mit Shiba 🌸
+#shibainu #hundewissen #hundeliebe
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

@@ -28,12 +28,12 @@ Quellen: MSD Veterinary Manual, Cornell University College of Veterinary Medicin
 #hundegesundheit #weihnachten #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-3 Plätzchen sind Gift für deinen Hund 🍪 Platz 1 hätte ich nie gedacht. Teller nach oben! #hundegesundheit #weihnachten #hundewissen #namihilft
+3 Plätzchen sind Gift für deinen Hund 🍪 Platz 1 hätte ich nie gedacht. Teller nach oben! #hundegesundheit #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Drei Plätzchen sind Gift für deinen Hund, und das gefährlichste sieht total harmlos aus 🍪 Hat er was erwischt: sofort zum Tierarzt, Packung mitnehmen.
+Drei Plätzchen sind Gift für deinen Hund, und das gefährlichste sieht total harmlos aus 🍪
 Schick das der Person, die an Weihnachten immer heimlich was vom Teller abgibt 🌸
-#hundegesundheit #weihnachten #hundewissen #hundeliebe #shibainu
+#hundegesundheit #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 3 Plätzchen sind Gift für deinen Hund 🍪 Platz 1 sieht total harmlos aus. (Tipp aus TEXTE.md: am 23.12. morgens noch einmal auf Facebook.)

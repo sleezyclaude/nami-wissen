@@ -29,12 +29,12 @@ Quellen: ASPCA (Territorial/Alarm Barking), Oregon Humane Society (Doorbell Trai
 #hundebellt #hundetraining #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund bellt, wenn es klingelt? 🔔 „Pssst!“ ist für ihn Mitbellen 🙈 So wird's leiser, in 3 Schritten. #hundebellt #hundetraining #hundeverhalten #namihilft
+Hund bellt, wenn es klingelt? 🔔 „Pssst!“ ist für ihn Mitbellen 🙈 So wird's leiser, in 3 Schritten. #hundebellt #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Du rufst „Pssst!“, wenn's klingelt? Für deinen Hund heißt das: Wir bellen jetzt zusammen 🙈🔔
-3 Schritte, damit er zur Decke rennt statt zur Tür. Schick das der Person, die bei euch am lautesten „Ruhe!“ brüllt 🌸
-#hundebellt #hundetraining #hundeverhalten #hundeliebe #shibainu
+Schick das der Person, die bei euch am lautesten „Ruhe!“ brüllt 🌸
+#hundebellt #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

@@ -27,12 +27,12 @@ Quellen (Hintergrund): Martin Rütter „Hilfe, mein Hund jagt“, AKC / Simone 
 #jagdtrieb #antijagdtraining #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund jagt Hasen? 🐇 Ruf ihn schon beim Fixieren, nicht erst beim Rennen. Was jagt deiner am liebsten? #jagdtrieb #antijagdtraining #hundetraining
+Hund jagt Hasen? 🐇 Ruf ihn schon beim Fixieren, nicht erst beim Rennen. Was jagt deiner am liebsten? #jagdtrieb #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Ein Hase, und dein Hund hört dich nicht mehr? 🐇 Das liegt am Timing: Jagen läuft immer in derselben Kette ab, und wer schon beim Fixieren ruft, hat die besten Chancen.
-Schick das allen, deren Hund beim Gassi plötzlich weg ist 🌸 Hasen, Katzen oder Jogger?
-#jagdtrieb #antijagdtraining #hundetraining #hundeverhalten #shibainu
+Ein Hase, und dein Hund hört dich nicht mehr? 🐇 Ruf ihn schon beim Fixieren, nicht erst beim Rennen.
+Schick das allen, deren Hund beim Gassi plötzlich weg ist 🌸
+#jagdtrieb #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

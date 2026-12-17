@@ -25,12 +25,12 @@ Popcorn oder Chips: Wonach riecht deiner?
 #hundefakten #hundewissen #hundeverhalten #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Die Pfoten deines Hundes riechen nach Popcorn 🍿 Teste es sofort! Popcorn oder Chips? #hundefakten #hundewissen #hundeliebe
+Die Pfoten deines Hundes riechen nach Popcorn 🍿 Teste es sofort! Popcorn oder Chips? #hundefakten #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Riech mal an den Pfoten deines Hundes 🍿 Kein Witz: Viele riechen nach Popcorn. Und seine Nase ist einzigartig wie ein Fingerabdruck.
-Schick das der Person, die gleich an ihrem Hund schnüffelt 😂🌸 Popcorn oder Chips?
-#hundefakten #hundewissen #hundeliebe #hundeverhalten #shibainu
+Riech mal an den Pfoten deines Hundes 🍿 Kein Witz: Viele riechen nach Popcorn.
+Schick das der Person, die gleich an ihrem Hund schnüffelt 😂🌸
+#hundefakten #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

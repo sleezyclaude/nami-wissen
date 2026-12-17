@@ -29,12 +29,12 @@ Quellen: RSPCA / Universität Bristol, Feuerbacher & Muir 2020 (Animals), Rehn &
 #alleinebleiben #trennungsangst #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund alleine lassen? 🚪 8 von 10 Hunden fällt es schwer, und viele zeigen es nie. Hast du deinen schon mal per Kamera beobachtet? #alleinebleiben #trennungsangst #hundetraining
+Hund alleine lassen? 🚪 8 von 10 Hunden fällt es schwer, und viele zeigen es nie. Hast du deinen schon mal per Kamera beobachtet? #alleinebleiben #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Du gehst, und sie sitzt an der Tür und wartet 🥺 Acht von zehn Hunden fällt das Alleinbleiben schwer, und viele zeigen es nie, solange du da bist. So übt ihr in Mini-Schritten.
-Schick das an jemanden, der gerade mit seinem Hund das Alleinbleiben übt 🌸 Schon mal per Kamera geschaut?
-#alleinebleiben #trennungsangst #hundetraining #hundeliebe #shibainu
+Du gehst, und sie sitzt an der Tür und wartet 🥺 Acht von zehn Hunden fällt das Alleinbleiben schwer.
+Schick das an jemanden, der gerade mit seinem Hund das Alleinbleiben übt 🌸
+#alleinebleiben #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

@@ -25,12 +25,12 @@ Probier es beim nächsten Spaziergang aus. Hat's geklappt?
 #leinenführigkeit #hundetraining #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund zieht an der Leine? 🌳 Ja, du ziehst zurück. Und genau das macht es schlimmer. Werd zum Baum! #leinenführigkeit #hundetraining #hundeverhalten
+Hund zieht an der Leine? 🌳 Ja, du ziehst zurück. Und genau das macht es schlimmer. Werd zum Baum! #leinenführigkeit #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Dein Hund zieht an der Leine? Dann ziehst du wahrscheinlich zurück, und genau das macht es schlimmer 🌳
-Der Trick: Werd zum Baum. Schick das der Person, die beim Gassi immer hinterhergeschleift wird 🌸 Probierst du's morgen?
-#leinenführigkeit #hundetraining #hundeverhalten #hundeliebe #shibainu
+Schick das der Person, die beim Gassi immer hinterhergeschleift wird 🌸
+#leinenführigkeit #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

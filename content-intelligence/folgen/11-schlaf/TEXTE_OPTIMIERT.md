@@ -28,12 +28,12 @@ Quellen: Adams & Johnson 1993 (Applied Animal Behaviour Science), Eleőd et al. 
 #hundeschlaf #hundewissen #hundeverhalten #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Dein Hund wacht jede Nacht 23 Mal auf 🌙 Und der letzte Fakt ist für alle, die ihn mit ins Bett lassen. #hundeschlaf #hundewissen #hundeverhalten
+Dein Hund wacht jede Nacht 23 Mal auf 🌙 Und der letzte Fakt ist für alle, die ihn mit ins Bett lassen. #hundeschlaf #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Während du schläfst, hat dein Hund Nachtschicht 🌙 Er wacht im Schnitt 23 Mal auf und hört sogar im Tiefschlaf mit. Der letzte Fakt ist für alle, die ihren Hund mit ins Bett lassen.
+Während du schläfst, hat dein Hund Nachtschicht 🌙 Er wacht im Schnitt 23 Mal auf und hört sogar im Tiefschlaf mit.
 Schick das deiner Freundin, die das eh schon wusste 🌸
-#hundeschlaf #hundewissen #hundeverhalten #hundeliebe #shibainu
+#hundeschlaf #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.
