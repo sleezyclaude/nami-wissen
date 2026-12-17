@@ -47,9 +47,9 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
    - **N Nah/Innen**: extreme Nähe (Nase, Pfote, Auge) oder Blick in Namis Kopf (Kopf-Welt aus dem Upgrade-Stil).
 4. **Text**: max. 3 Wörter, Fredoka 700 gelb `#ffd23f` mit dunkler Kontur `#261724` (Marke). Lieber Frage/Ansprache („WER RIECHT MEHR?“, „DEIN FEHLER!“) oder Zahl statt Thema-Beschreibung. Nie den Videotitel wiederholen.
 5. **Grund**: hell bis mittelhell, kühl (blau/türkis/lila) hinter warmer Nami. Dunkles Kopfband nur, wenn der Hintergrund dort unruhig ist. Pro Folge andere Grundfarbe als die 2 Cover davor.
-6. **Marke**: Nami (immer aus dog.ts, nie KI-Bild), Blume am Ohr sichtbar, Logo-Blume unten links, gleiche Schrift. Knick-Ohr im Standbild fold 0.
+6. **Marke**: Nami (immer aus dog.ts, nie KI-Bild), Blume am Ohr sichtbar, gleiche Schrift. **Keine Logo-Blume unten links (Maurice 17.12.: „muss nicht sein“).** Knick-Ohr im Standbild fold 0.
 7. **Emotion**: nur Freude/Staunen/Schreck/Angst/Traurig (bei 108 px lesbar). Bei Angst/Schreck kein lächelnder Mund.
-8. **Zonen**: Text und Hauptmotiv in y 285-1635 (IG 3:4 / 4:5), Text-Box x 150-930, nichts Wichtiges unter y 1700 (YT-Leiste). 2160×3840 + 1080×1920 JPG.
+8. **Zonen**: Text und Hauptmotiv in y 285-1635 (IG 3:4 / 4:5), Text bevorzugt oben (y 330-600), darf aber tiefer stehen, wenn oben das Motiv ist; Text-Box x 150-930, nichts Wichtiges unter y 1700 (YT-Leiste). 2160×3840 + 1080×1920 JPG.
 9. **Lesbarkeit**: Bei 108 px Handygröße muss man Text UND Motiv erkennen; in Graustufen muss Text vom Grund abheben. Kontrast-RMS > 0,22.
 10. **Immer 2 Varianten** in verschiedenen Formaten bauen, im Raster neben den letzten 2-3 Covern prüfen, die bessere liefern, die andere als `_alt` daneben legen.
 11. Alte Cover nie ungefragt ersetzen; neue Dateien daneben. Nichts posten/hochladen ohne Maurices OK.
@@ -70,22 +70,25 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 
 ## 6. Werkzeug
 - Prüfen: `python3 -I research/thumbnails/tools/thumb_check.py bogen.jpg A.jpg B.jpg --labels "A,B" --grid letzte1.jpg,letzte2.jpg` (Zonen, 210/108 px, Graustufen, Salienz, Kontrast/Unruhe, Raster).
-- Bauen: Szene der Folge bündeln (`cat sceneNN.ts thumbkit.ts coverNN.ts`, esbuild), Standbild aus dem Video mit `FR(t, S, zoom, cx, cy)` aus `shorts_studie_2026-12-17/test_F28/source/coverV.ts`, Text/Ring/Logo aus `research/thumbnails/clickbait_2026-12-16/thumbkit.ts` (TK_title, TK_ring, TK_arrow, TK_brand). Render: `peek.cjs bundle.js outdir '["V1"]' 2`.
+- Bauen: Szene der Folge bündeln (`cat sceneNN.ts thumbkit.ts coverNN.ts`, esbuild), Standbild aus dem Video mit `FR(t, S, zoom, cx, cy)` aus `shorts_studie_2026-12-17/test_F28/source/coverV.ts`, Text/Ring aus `research/thumbnails/clickbait_2026-12-16/thumbkit.ts` (TK_title, TK_ring, TK_arrow; TK_brand nicht mehr benutzen). Fertige Beispiele je Folge: `videos/NN/thumbnails/source_cover_v2/` (cNN.ts + covlib.ts mit FR/PUT/topShade). Ablage: `nami_NN_cover.jpg` (1080×1920) + `thumbnails/nami_NN_cover_2160x3840.jpg` + `thumbnails/nami_NN_cover_alternative_1080x1920.jpg`, alte Cover vorher nach `thumbnails/alt_<datum>/`; Mac-Ordner genauso (alte nach `Nami/_alte_cover_<datum>/`). Render: `peek.cjs bundle.js outdir '["V1"]' 2`.
 - Neuer Container: `~/tools` (npm playwright esbuild @fontsource/fredoka @fontsource/inter), im Arbeitsordner `npm i three flubber bezier-easing simplex-noise`.
 - CTR nachschauen: YT Studio → Analytics Erweitert, `dimension=VIDEO`, Metriken `VIDEO_THUMBNAIL_IMPRESSIONS` + `VIDEO_THUMBNAIL_IMPRESSIONS_VTR` (nur im eingeloggten Nami-Chrome-Profil, Browser 1 bekam am 17.12. „Fehler“).
 
 ## 7. Cover-Log (neueste oben; CTR erst ab ≥ 500 Impressionen)
 | Folge | Datum | Format | Text | Grund | Kontrast/Unruhe | CTR (Impr.) |
 |---|---|---|---|---|---|---|
-| F28 Test A | 17.12. | Z Zahl + N Nah | 89 MIO. RIECHZELLEN | hell-lila Schnee | 0,26 / 0,18 | – (nicht hochgeladen) |
-| F28 Test B | 17.12. | V Vergleich | WER RIECHT MEHR? + 6/89 MIO. | lila Verlauf | 0,22 / 0,13 | – (nicht hochgeladen) |
-| F28 | 16.12. | G Gesicht | NICHT ZIEHEN! | Nacht-Straße | 0,33 / 0,21 | offen |
-| F27 | 16.12. | G Gesicht | NIE VOM TISCH! | Nacht/Wohnzimmer | – | offen |
-| F23-F26 | 16.12. | G Gesicht | DEIN FEHLER! · NICHT TRÖSTEN? · HARMLOS? · NIE SCHIMPFEN! | dunkel | 0,27-0,29 / 0,15-0,23 | offen |
+| F28 | 17.12. | Z Zahl + N Nah | 89 MIO. RIECHZELLEN (Alt.: WER RIECHT MEHR? Nasen-Vergleich) | hell-lila Schnee | 0,26 / 0,18 | offen |
+| F27 | 17.12. | Objekt-Metapher | DEIN HUND ZOCKT! (Spielautomat; Alt.: NIE VOM TISCH!) | lila Verlauf | – | offen |
+| F26 | 17.12. | S Situation | NIE SCHIMPFEN! (Mensch schimpft, Nami knurrt; Alt.: Warn-Treppe) | Küche warm | – | offen |
+| F25 | 17.12. | E Rätselobjekt | WELCHES IST GIFT? (Nami hinter Plätzchenteller; Alt.: HARMLOS?) | Küche, rot kariert | – | offen |
+| F24 | 17.12. | N Kopf-Welt | DARF ICH TRÖSTEN? (Angst-Barometer + ängstliche Nami; Alt.: TRÖSTEN? Riesengesicht) | lila | – | offen |
+| *alte Clickbait-Fassungen F24-F28 (16.12., G Gesicht) nicht benutzt, gesichert in thumbnails/alt_2026-12-16/* | | | | | | |
+| F23 | 16.12. | G Gesicht | DEIN FEHLER! | dunkel | 0,27-0,29 / 0,15-0,23 | offen (gepostet 16.12.) |
 | F16-F22 | bis 15.12. | S Situation / Zahl | 2-Zeilen-Titel | hell | – | 4,0-7,9 % |
 | F02-F06 | bis 03.12. | Porträt + Serien-Tag | 2-Zeilen-Titel | Strahlen | – | 0,8-2,1 % |
 
 ## 8. Historie
+- 17.12. Maurice: neue Cover schon ab der heutigen Folge (F24), Logo-Blume weg, auch im Mac-Ordner ersetzen → F24-F28 neu (Abschnitt 7).
 - 16.12. Clickbait-Stil (Maurice: Cover F23-F26 „sehen garnicht nach clickbait aus“): Code `research/thumbnails/clickbait_2026-12-16/`.
 - 13.12. Thumbnail-Revolution: Pilot F07/08/10/11/15 (`*_NEU_2026-12-13.jpg`, nur Lernmaterial). **Folgen 1-20 werden nicht geändert** (Maurice 13.12.).
 - 03.12. Farbfläche mit Strahlen + Serien-Tag + 2-Zeilen-Headline (`thumbnails/source/thumbs.ts`). Profilbild/Banner: `profilbild/`, `banner/`.
