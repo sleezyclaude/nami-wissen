@@ -20,6 +20,7 @@ YouTube 432 Abos, IG 94 Follower. Alle 4 Plattformen > 140.000 Aufrufe. Durchbru
 10. Werbung (TikTok, F02/F14) brachte 0 Follower → nicht empfehlen.
 11. IG: 95-99 % Nicht-Follower erreicht; KI-Label an scheint nicht zu schaden.
 12. Facebook spielt alte Reels nach (F11 plötzlich 1.201).
+13. **TikTok (17.12., 240 TikToks verglichen):** virale Hunde-Videos sind nicht kürzer (Median 57 s, animiert 78 s), sondern ruhige Gefühls-Geschichten mit „Wenn dein Hund …“-Hook, 1 Ort, Loop/Frage am Ende. Nami-Like-Rate 10-17 % > viral 6 %. Kürzeste Nami-Folgen F22/F23 auf TikTok am schwächsten. → Eigene TikTok-Fassungen nach regeln/12_tiktok-fassungen.md.
 
 ## Pflege
 Bei „Statistiken aktualisieren“: Chrome „Browser 1“ = Nami-Profil (YT Studio, TikTok Studio, IG); IG-Kontowerte über WoopSocial `social_accounts_get_analytics`. Neue Zeile in messungen.csv, Cockpit `stats/nami` + `kanaele/nami` setzen, Abo-Zahl vom Kanal-Dashboard. Täglicher Abend-Check ~20:45 mit kurzem Fazit, Maurice braucht Motivation.
