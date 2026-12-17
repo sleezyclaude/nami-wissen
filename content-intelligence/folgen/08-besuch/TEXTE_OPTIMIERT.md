@@ -29,12 +29,12 @@ Quellen (Hintergrund): AKC, RSPCA, Dogs Trust.
 #hundeerziehung #hundetraining #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund springt Besuch an? 🐕🚪 Wegschieben ist für ihn ein Ja. So hört das Anspringen auf. #hundeerziehung #hundetraining #hundeverhalten
+Hund springt Besuch an? 🐕🚪 Wegschieben ist für ihn ein Ja. So hört das Anspringen auf. #hundeerziehung #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Dein Hund springt jeden Besuch an? Wegschieben ist für ihn genau die Aufmerksamkeit, die er wollte 🐕🚪
-Besser: langweilig sein, wegdrehen, loben bei vier Pfoten am Boden. Schick das deinem Besuch, bevor er kommt 🌸 Wer wird bei euch am meisten angesprungen?
-#hundeerziehung #hundetraining #hundeverhalten #hundeliebe #shibainu
+Schick das deinem Besuch, bevor er kommt 🌸
+#hundeerziehung #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

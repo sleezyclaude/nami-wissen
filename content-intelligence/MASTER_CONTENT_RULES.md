@@ -19,7 +19,7 @@ Details: TITLE_RULES.md · DESCRIPTION_RULES.md · HASHTAG_DATABASE.md · CREATO
 4. **Kurz:** YouTube-Titel 35–60 Zeichen (max. 65), 0–1 Emoji, max. 1 Wort in Großbuchstaben.
 5. **Kein Vorwurf, keine Fakten-Listen, keine „wahre Geschichte/Studie“-Etiketten** im Titel (eigene Flops F04–F06, F13).
 6. **Problem-Lösung zuerst:** Bei „Nami hilft“ stehen die 3 Schritte aus dem Video in der YouTube-Beschreibung („So hilfst du: 1. 2. 3.“).
-7. **Hashtags: wenige und passend.** YT 3–4 (Thema zuerst, #shorts zuletzt), TikTok 3–4 ohne #fyp, Instagram 3–5 (Limit 5). Kombi-Vorlagen in HASHTAG_DATABASE.md.
+7. **Hashtags: wenige und passend.** YT 3–4 (Thema zuerst, #shorts zuletzt), TikTok 3–4 ohne #fyp (mit #hundemama), Instagram 3–4 (#thema #hundewissen #hundeliebe #shibainu), IG-Caption kurz (< 200 Zeichen). Kombi-Vorlagen in HASHTAG_DATABASE.md.
 8. **Plattform anpassen:** YouTube = Suche + Erklärung + Quellen; TikTok = Hook-Satz + Nutzen + Frage; Instagram = Hook in 125 Zeichen + „Schick das …“ + Frage.
 9. **Eine Handlungsaufforderung:** eine Frage (+ IG „Schick das“). Kein Abo-Block. Im Video kein Aufruf vor 75 %.
 10. **Eigenständig:** Muster übernehmen, nie fremde Titel/Beschreibungen. Titel vor dem Upload in der YouTube-Suche gegenprüfen.
@@ -42,6 +42,7 @@ Details: TITLE_RULES.md · DESCRIPTION_RULES.md · HASHTAG_DATABASE.md · CREATO
 | 17.12.2026 | #fyp/#viral aus TikTok-Captions entfernt | keine belegte Wirkung, Fachquellen raten ab | neu |
 | 17.12.2026 | Suchbegriff zuerst + Konter (T1) als Standard für „Nami hilft“ | Konkurrenz-Gewinner + F07/F08/F23 | neu |
 | 17.12.2026 | IG max. 5 Hashtags | Instagram-Limit seit 19.12.2025 | bestätigt |
+| 17.12.2026 01:40 | TikTok-Kombi mit #hundemama statt #hundeverhalten; IG nur 3–4 Tags ohne #hundetraining/#hundeverhalten, Captions kurz | TikTok n=190 / IG n=75 eingeloggt gemessen (Korrelation) | neu, Test 2 Wochen |
 | 17.12.2026 | F24-Titel geändert, weil fast gleicher Titel schon existiert | Eigenständigkeit | neu |
 
 ## F. Übersicht: optimierte Metadaten je Folge (Stand 17.12.2026)

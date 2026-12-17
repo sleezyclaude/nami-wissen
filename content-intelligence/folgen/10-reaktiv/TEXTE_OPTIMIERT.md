@@ -27,12 +27,12 @@ Quellen (Hintergrund): AKC „Leash Aggression“, Hundeo „Hundebegegnung“, 
 #leinenaggression #hundetraining #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund pöbelt an der Leine? 🐕 Es liegt nicht an seinem Charakter. 3 Schritte für entspanntere Begegnungen. #leinenaggression #reaktiverhund #hundetraining
+Hund pöbelt an der Leine? 🐕 Es liegt nicht an seinem Charakter. 3 Schritte für entspanntere Begegnungen. #leinenaggression #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Ohne Leine lieb, mit Leine laut? 🐕 Das liegt nicht an deinem Hund, sondern daran, dass er an der Leine weder hin noch weg kann.
-3 Schritte für entspanntere Begegnungen. Schick das allen, deren Hund an der Leine pöbelt 🌸 Wie ist deiner?
-#leinenaggression #reaktiverhund #hundetraining #hundeverhalten #shibainu
+Schick das allen, deren Hund an der Leine pöbelt 🌸
+#leinenaggression #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

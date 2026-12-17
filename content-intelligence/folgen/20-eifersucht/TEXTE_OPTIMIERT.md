@@ -26,12 +26,12 @@ Quellen: Harris & Prouvost 2014 (PLOS ONE), Bastos et al. 2021 (Psychological Sc
 #eifersucht #hundewissen #hundeverhalten #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund eifersüchtig? 😅 Kein Zufall, dass er sich immer dazwischen quetscht. Auf wen ist deiner eifersüchtig? #eifersucht #hundewissen #hundeverhalten
+Hund eifersüchtig? 😅 Kein Zufall, dass er sich immer dazwischen quetscht. Auf wen ist deiner eifersüchtig? #eifersucht #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Hund eifersüchtig? 😅 Darum quetscht sich dein Hund zwischen euch. Forscher haben's mit einem Stoffhund getestet.
-Schick das deinem Freund, auf den dein Hund eifersüchtig ist 🌸 Auf wen ist deiner eifersüchtig?
-#eifersucht #hundewissen #hundeverhalten #hundeliebe #shibainu
+Schick das deinem Freund, auf den dein Hund eifersüchtig ist 🌸
+#eifersucht #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

@@ -27,12 +27,12 @@ Wo war dein Hund noch nie?
 #hundeleben #hundeliebe #hundemama #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Sag ehrlich: Wo war dein Hund noch nie? 👇🐾 Handy weg, Leine dran. #hundeleben #hundeliebe #hundemama
+Sag ehrlich: Wo war dein Hund noch nie? 👇🐾 Handy weg, Leine dran. #hundeleben #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Du nimmst dein Handy überallhin mit. Und mich? 🥺📱 Für dich ist es ein normaler Tag, für deinen Hund ein Abenteuer: Schnee, Meer, Kühe, Café.
-Schick das der Person, mit der du den nächsten Ausflug machst 🌸 Wo war deiner noch nie?
-#hundeleben #hundeliebe #hundemama #mithundunterwegs #shibainu
+Du nimmst dein Handy überallhin mit. Und mich? 🥺📱 Für deinen Hund ist jeder Ausflug ein Abenteuer.
+Schick das der Person, mit der du den nächsten Ausflug machst 🌸
+#hundeleben #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

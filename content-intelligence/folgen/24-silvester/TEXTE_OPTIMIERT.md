@@ -28,12 +28,12 @@ Quellen: Blackwell et al. 2013 (Universität Bristol), Cornell University Colleg
 #silvester #hundeangst #namihilft #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Silvester-Angst beim Hund? 🎆 Trösten ist erlaubt, ja, wirklich. 3 Dinge, die deinem Hund an Silvester helfen. #silvester #hundeangst #hundeverhalten #namihilft
+Silvester-Angst beim Hund? 🎆 Trösten ist erlaubt, ja, wirklich. 3 Dinge, die deinem Hund an Silvester helfen. #silvester #hundetraining #hundemama #namihilft
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
-Silvester-Angst beim Hund: „Nicht trösten, sonst wird's schlimmer“? Stimmt nicht 🎆 Deine Nähe beruhigt ihn. Und nur jeder vierte Mensch merkt überhaupt, dass sein Hund Angst hat.
-3 Dinge für die Knallnacht. Schick das der Person, die um Mitternacht unbedingt auf den Balkon will 🌸
-#silvester #hundeangst #hundeverhalten #hundeliebe #shibainu
+Silvester-Angst beim Hund: „Nicht trösten, sonst wird's schlimmer“? Stimmt nicht 🎆 Deine Nähe beruhigt ihn.
+Schick das der Person, die um Mitternacht unbedingt auf den Balkon will 🌸
+#silvester #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 Silvester-Angst beim Hund? Trösten ist erlaubt 🎆 Deine Nähe beruhigt ihn. 3 Dinge, die in der Knallnacht wirklich helfen. (Tipp aus TEXTE.md: am 30.12. morgens noch einmal auf Facebook.)

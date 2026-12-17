@@ -1,7 +1,7 @@
 # HASHTAG_DATABASE – Nami (Hunde, deutsch)
 
 Stand 17.12.2026. Spalte „Beleg“: **G** = gemessen/gesehen bei erfolgreichen Videos (Quelle in CREATOR_ANALYSIS.md) · **N** = Namis eigene Daten · **A** = allgemeine Quelle/ältere Daten · **?** = nicht belegt, Test.
-Wichtig: TikTok und Instagram zeigen Hashtag-Volumen nicht mehr öffentlich (TikTok ohne Login blockiert, IG-Zahlen nur alt). Darum gibt es hier **keine erfundenen Volumenzahlen**. Bewertet wird nach Relevanz, Nischenbezug, beobachtetem Einsatz bei Gewinnern und Aktualität.
+Wichtig: TikTok und Instagram zeigen kein Hashtag-Volumen. **Nachtrag 17.12.:** Statt Volumen gibt es jetzt Median-Aufrufe der Videos, die einen Tag nutzen (TikTok n=190, IG n=75, CREATOR_ANALYSIS Abschnitt 5/6). Das ist Korrelation, kein Beweis. Keine erfundenen Zahlen. Bewertet wird nach Relevanz, Nischenbezug, beobachtetem Einsatz bei Gewinnern und Aktualität.
 
 ## 1. Kern (fast immer, je nach Format)
 | Hashtag | Typ | YT | TT | IG | Beleg | Einsatz |
@@ -47,13 +47,26 @@ Wichtig: TikTok und Instagram zeigen Hashtag-Volumen nicht mehr öffentlich (Tik
 - ~~#hund als Pflicht-Hashtag~~ (17.12.: zu breit; nur noch, wenn ein Platz frei bleibt).
 - ~~#hundemama~~ als Standard (nur bei Gefühls-/Alltagsthemen für Frauen).
 
+## 4b. Gemessene Hashtag-Leistung 17.12. (Videos / Median-Aufrufe)
+| Hashtag | TikTok | Instagram | Folgerung |
+|---|---|---|---|
+| #hundemama | 28 / 112k | – | TikTok: als breiter Tag rein |
+| #hundeleben | 42 / 65k | 8 / 191k | gut auf beiden, für Alltag/Gefühl |
+| #hundeliebe | 35 / 10k | 18 / 115k | IG ja, TikTok eher nein |
+| #hundewissen | 23 / 6k | 22 / 55k | IG Fakten-Standard |
+| #hundetraining | 41 / 11k | 7 / 2k | TikTok ok, **IG raus** |
+| #hundeverhalten | 27 / 5k | 11 / 23k | nur noch YouTube |
+| #hundeerziehung | 18 / 2k | 7 / 2k | meiden |
+| #leinenführigkeit | 5 / 42k | – | Thema Leine |
+| #fyp/#viral | 11 / 15k | – | bleibt gestrichen |
+
 ## 5. Kombi-Vorlagen
 - **Problem-Lösung YT:** `#<thema> #hundetraining #namihilft #shorts`
-- **Problem-Lösung TT:** `#<thema> #hundetraining #hundeverhalten #namihilft`
-- **Problem-Lösung IG (5):** `#<thema> #hundetraining #hundeverhalten #hundeliebe #shibainu`
+- **Problem-Lösung TT:** `#<thema> #hundetraining #hundemama #namihilft` (ab 17.12. 01:40, vorher ~~#hundeverhalten~~)
+- **Problem-Lösung IG (3–4):** `#<thema> #hundewissen #hundeliebe #shibainu` (ab 17.12. 01:40; vorher ~~5 Tags mit #hundetraining #hundeverhalten~~, IG-Daten: weniger Tags und #hundetraining schwach)
 - **Fakten YT:** `#<thema> #hundewissen #hundeverhalten #shorts`
-- **Fakten TT:** `#<thema> #hundewissen #hundeverhalten`
-- **Fakten IG (5):** `#<thema> #hundewissen #hundeverhalten #hundeliebe #shibainu`
+- **Fakten TT:** `#<thema> #hundewissen #hundemama`
+- **Fakten IG (3–4):** `#<thema> #hundewissen #hundeliebe #shibainu`
 
 ## 6. Test-Liste (in Analytics beobachten)
 - #hundepsychologie statt #hundeverhalten bei Verhaltens-Folgen (Pfotencode-Muster). Auswertung nach 4 Folgen.

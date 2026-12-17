@@ -26,5 +26,5 @@
 
 ## Content-Intelligence (17.12.2026, Maurice: Master-Prompt „Viral Shorts Intelligence“)
 - Titel/Beschreibungen/Hashtags nach `content-intelligence/MASTER_CONTENT_RULES.md` (Mac: `Desktop/Nami/CONTENT_INTELLIGENCE/`). Optimierte Texte je Folge in `Folgen/NN-thema/TEXTE_OPTIMIERT.md`, TEXTE.md nie überschreiben.
-- Kurz: Suchbegriff zuerst + Konter (T1), YT-Titel 35–60 (max. 65) Zeichen, TikTok ohne #fyp (3–4 Hashtags), IG max. 5 Hashtags, YT 3–4 Hashtags inkl. #shorts zuletzt, #namihilft für die Serie.
+- Kurz: Suchbegriff zuerst + Konter (T1), YT-Titel 35–60 (max. 65) Zeichen, TikTok ohne #fyp (3–4 Hashtags, mit #hundemama), IG 3–4 Hashtags ohne #hundetraining + Caption < 200 Zeichen (17.12. 01:40, TikTok/IG eingeloggt gemessen), YT 3–4 Hashtags inkl. #shorts zuletzt, #namihilft für die Serie.
 - Upload-Agent (START UPLOAD) nutzt zuerst TEXTE_OPTIMIERT.md. Titel bereits veröffentlichter Videos nur mit Maurices Freigabe ändern.

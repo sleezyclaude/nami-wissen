@@ -26,12 +26,12 @@ Quellen: Reeve & Jacques 2021 (Dalhousie University), Andics et al. 2016 (Scienc
 #hundewissen #hundesprache #hundeverhalten #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Dein Hund versteht 89 Wörter 🤯 Das Verrückteste kommt am Ende. Wie viele kennt deiner? #hundewissen #hundesprache #hundeverhalten
+Dein Hund versteht 89 Wörter 🤯 Das Verrückteste kommt am Ende. Wie viele kennt deiner? #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Dein Hund versteht im Schnitt 89 Wörter 🤯 Und das Verrückteste kommt ganz am Ende.
-Schick das deiner Freundin, die mit ihrem Hund in Babysprache redet 🌸 Wie viele Wörter kennt deiner?
-#hundewissen #hundesprache #hundeverhalten #hundeliebe #shibainu
+Schick das deiner Freundin, die mit ihrem Hund in Babysprache redet 🌸
+#hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

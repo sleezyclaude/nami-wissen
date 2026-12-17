@@ -26,12 +26,12 @@ Quellen: Byosiere, Espinosa & Smuts 2016 (Behavioural Processes), Bertolucci 201
 #hundesprache #hundewissen #hundeverhalten #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Dein Hund streckt sich vor dir? 🥹 Der Stretch heißt mehr, als du denkst. Macht deiner das auch? #hundesprache #hundewissen #hundeverhalten
+Dein Hund streckt sich vor dir? 🥹 Der Stretch heißt mehr, als du denkst. Macht deiner das auch? #hundesprache #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Dein Hund streckt sich vor dir? Dieser Stretch heißt mehr, als du denkst 🥹 Probier morgen früh mal den „Guten Morgen“-Trick.
-Schick das deinem Partner 🌸 Macht deiner das auch?
-#hundesprache #hundewissen #hundeverhalten #hundeliebe #shibainu
+Schick das deinem Partner 🌸
+#hundesprache #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

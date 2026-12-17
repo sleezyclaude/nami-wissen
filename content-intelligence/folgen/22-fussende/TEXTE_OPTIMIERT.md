@@ -28,12 +28,12 @@ Quellen: IISER Kolkata 2023, Adams & Johnson 1993, Eleőd et al. 2023 (Scientifi
 #hundeimbett #hundewissen #hundeverhalten #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Hund schläft am Fußende? 👀 Nicht wegen dem Platz. Er hält Wache. Schick's dem, der neben dir schnarcht 🌸 #hundeimbett #hundewissen #hundeverhalten
+Hund schläft am Fußende? 👀 Nicht wegen dem Platz. Er hält Wache. Schick's dem, der neben dir schnarcht 🌸 #hundeimbett #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Dein Hund liegt am Fußende? Nicht wegen dem Platz 👀🛏️
-Er hält Wache, dreiundzwanzig Mal pro Nacht. Und laut einer Studie mit fast tausend Frauen fühlst du dich mit ihm sicherer als mit deinem Partner. Schick's ihm 🌸
-#hundeimbett #hundewissen #hundeverhalten #hundeliebe #shibainu
+Schick's ihm 🌸
+#hundeimbett #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.

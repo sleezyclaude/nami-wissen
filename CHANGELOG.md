@@ -2,6 +2,7 @@
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
 - 17.12.2026 · Neue Cover F24-F28 nach Cover-Master v2, ohne Logo-Blume unten links; alte Clickbait-Cover gesichert · Maurice · regeln/09_cover-thumbnails.md
+- 17.12.2026 01:40 · Content-Intelligence Nachtrag: TikTok (190 DE-Videos) + Instagram (75 Reels) über Maurices Chrome gemessen → TikTok-Kombi mit #hundemama, IG 3–4 Hashtags + kurze Captions; alle TEXTE_OPTIMIERT.md angepasst · Daten · content-intelligence/
 - 17.12.2026 · Content-Intelligence v1: Creator-Analyse (Pfotencode, Hundekopfkino u. a., YT live gemessen), Titel-/Beschreibungs-/Hashtag-Regeln, MASTER_CONTENT_RULES für START UPLOAD, TEXTE_OPTIMIERT.md für F01-F28 (ohne F09); #fyp gestrichen, F24-Titel geändert · Maurice-Master-Prompt · content-intelligence/, regeln/10
 - 17.12.2026 · COVER-MASTER v2: Cover-Regeln + Daten + Prüfliste + Cover-Log in einer Datei; Formate rotieren statt immer Riesen-Gesicht, max. 3 Wörter, Motiv aus dem Video, heller kühler Grund (Studie 9 Top-Shorts-Kanäle + eigene CTR F01-F22) · Maurice-Auftrag/Daten · regeln/09_cover-thumbnails.md
 - 17.12.2026 · Multi-Channel Analytics & Growth System: neues Dashboard, analytics_memory.md (Video-DB + Learning Log), Faktor = Aufrufe ÷ Plattform-Median, Status-Schwellen 1,5/0,7 · Maurice · analytics/

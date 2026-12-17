@@ -5,8 +5,8 @@ Kennzeichnung: **GEMESSEN** = Zahl live von der Plattform gelesen · **ÜBERNOMM
 
 ## Quellen dieser Runde
 - YouTube-Suche (eingebauter Browser, Region DE, 20 Suchbegriffe wie „hund bettelt“, „hund silvester angst“, „hund knurrt“, „hund zieht an der leine“, „hund alleine lassen“, „hund schnüffeln lassen“, „hund springt besuch an“, „hundewissen“, „hundeverhalten“), dazu Kanal-Shorts-Listen und Beschreibungen einzelner Shorts. GEMESSEN 17.12. ~00:40.
-- TikTok: Tag-Seite #hundetraining einmal gelesen (Captions + Hashtag-Kombinationen); weitere Abrufe wurden von TikTok blockiert (Access Denied), Hashtag-Volumen zeigt TikTok ohne Login nicht mehr öffentlich. → TikTok-Aussagen hier nur aus Captions, eigenen Zahlen und Fachquellen.
-- Instagram: Hashtag-Limit 5 seit 19.12.2025 (businesstoday.in, Meldung über @Creators). Hashtag-Daten #hundetraining von best-hashtags.com (Stand der Seite 15.10.2024, also alt).
+- TikTok: ~~nur ohne Login~~ → **Nachtrag 17.12. ~01:30: eingeloggt über Maurices Chrome (nur lesend)**, TikTok-Suche für 14 Suchbegriffe, je 20 Videos mit Aufrufen/Likes/Shares/Hashtags (280 Videos, davon 190 deutschsprachig ab 06/2025). Siehe Abschnitt 5.
+- Instagram: **Nachtrag 17.12.: eingeloggt über Maurices Chrome**, Keyword-Suche „hund bettelt“, „hund knurrt“, „silvester hund angst“, „hundewissen“ (96 Beiträge, 75 mit Aufrufzahl). Siehe Abschnitt 6. Hashtag-Limit 5 seit 19.12.2025 (businesstoday.in).
 - Plattform-Regeln: searchengineland.com/guide/youtube-hashtags (YouTube zeigt bis zu 3 Hashtags, >15 → alle ignoriert), metricool.com/tiktok-seo (Keyword in Zeile 1, im Bild und gesprochen; 1–2 Hashtags reichen, kein #fyp).
 - Frühere Nami-Recherchen (nicht wiederholt): Wettbewerb 13.12. (Memory wochenplan, ÜBERNOMMEN), 1.056 Kandidaten-Shorts 13.12. (`research/storytelling/data/`), Thumbnail-Creator 13.12. (`research/thumbnails/creator_examples.md`), IG-Audit 12.12.
 
@@ -67,7 +67,36 @@ GEMESSEN 17.12.: „Warum der Leinenruck das Ziehen schlimmer macht“ **436.213
 5. **Hashtags**: 2–3 Stück, Thema + Nische (#hundetraining, #hundewissen, #hundeverhalten, #hundepsychologie), dazu #shorts. Nie 6+ Hashtags im Titel bei Neuen Videos (alte Larissa-Dubau-Ausnahme stammt aus 2024).
 6. **Serie/Marke**: Hundekopfkino verspricht „jeden Tag eine Sache“ → Nami hat dafür #namihilft und „Nami hilft“.
 
+## 5. TikTok (GEMESSEN 17.12. ~01:30, Suche eingeloggt)
+Top deutschsprachig (Aufrufe · Konto mit Followern):
+| Aufrufe | Konto | Caption-Anfang |
+|---|---|---|
+| 2,6 Mio. | @hundeglueck.de (14k) | „Hunde lecken nicht einfach nur aus Spaß …“ |
+| 989k | @farid.kendi (23k) | „Leinenführung Teil 2 – Viele korrigieren zu viel und führen zu wenig.“ |
+| 987k | @hundeglueck.de | „Wusstest du, dass sich dein Hund aus Liebe zu dir streckt?“ (= F19-Thema) |
+| 838k | @_simonalbers_ (308k) | „Probiert es AUF JEDEN FALL aus!“ (Silvester) |
+| 763k / 564k / 561k | @unterdemfell (64k) | „So bringst du deinem Hund bei, nicht mehr an der Leine zu ziehen.“ / „Wenn dein Hund an der Leine zieht, dann bleib dran!“ / „Wenn du schläfst, gibt es etwas, was du wissen solltest“ |
+| 696k | @ardmediathek | „Darum bellen Hunde WIRKLICH, wenn es klingelt“ (Rütter) |
+| 425k / 388k | @pfotenwelt01 (8k) | „Wenn du schlafen gehst und dein Hund sich an deinen Füßen zusammenrollt …“ / Leine |
+| 422k | @komm_hundeschule (4k) | „Warum zieht dein Hund so sehr an der Leine? Hier kommt die Antwort“ |
+| 396k | @dailywarum (1k) | „Warum trägt dein Hund sein Futter zum Teppich? Grund 3 steckt seit …“ |
+| 5,3 Mio. (englisch) | @pawkoapp | „Your dog sleeps at your feet for a reason … night watch“ (= exakt F22-Winkel) |
+Befunde:
+- **Kleine Konten (1k–8k Follower) holen 400k+** → TikTok verteilt nach Video, nicht nach Größe. Namis TikTok-Schwäche ist ein Einstiegs-/Video-Problem, kein Reichweitenlimit.
+- Caption-Muster der Gewinner: „Wenn dein Hund …“, „Warum … ? Hier kommt die Antwort / Grund 3 …“, „So bringst du deinem Hund bei …“, „Wusstest du, dass …“. Alles Du-Ansprache + Alltagssituation.
+- **#fyp bringt nichts:** Median mit #fyp/#viral 15k (n=11) vs. ohne 17k (n=179).
+- Hashtag-Anzahl: 4–6 Tags Median 24k (n=136), 0–3 Tags 12k (n=46) → 4 Tags sind auf TikTok ok.
+- Hashtag-Mediane (Anzahl Videos / Median-Aufrufe): #hundemama 28/112k · #hundewelt 23/112k · #haustier 22/133k · #hundeleben 42/65k · #leinenführigkeit 5/42k · #hund 54/22k · #hundetipps 17/15k · #hundetraining 41/11k · #hundeliebe 35/10k · #hundewissen 23/6k · #hundeverhalten 27/5k · #hundeerziehung 18/2k. GEDEUTET: Breite Lifestyle-Tags (#hundemama, #hundeleben) stehen öfter unter großen Videos; die Fach-Tags eher bei Trainer-Konten mit kleiner Reichweite. Korrelation, kein Beweis.
+
+## 6. Instagram (GEMESSEN 17.12. ~01:35, Keyword-Suche eingeloggt)
+Top: „Wie alt ist dein Hund in Menschenjahren?“ 2,48 Mio. (@steffi_zotti) · „So schläft dein Hund – und das könnte es bedeuten!“ 1,27 Mio. · „Wie viel Auslauf braucht ein Hund wirklich?“ 1,24 Mio. (@hundetippz) · „Vielleicht fällt ja versehentlich noch etwas runter? 😂“ 1,48 Mio. (Betteln, Humor) · Silvester-Reels 3,5–10 Mio. (Feuerwerk-Kritik, emotional).
+Befunde (n=75):
+- **Kurze Captions gewinnen:** unter 150 Zeichen Median 124k (n=19), ab 150 Zeichen 13k (n=56).
+- **Weniger Hashtags:** 0–2 Tags Median 52k (n=18), 3–5 Tags 14k (n=55).
+- Hashtag-Mediane: #hundeleben 8/191k · #hundeliebe 18/115k · #hund 11/114k · #hundegesundheit 11/69k · #hundewissen 22/55k · #hundeverhalten 11/23k · #hundetipps 7/12k · #hundetraining 7/2k · #hundeerziehung 7/2k · #silvestermithund 8/5k.
+- Titel-Muster: Frage mit „dein Hund“ + „wirklich“/„bedeuten“ (Neugier, Selbsttest) und Humor-Situationen.
+- Namis eigener IG-Beleg bleibt: „Schick das …“ bringt Sends (F11, F23). Darum bleibt der Satz, aber die Caption wird kurz.
+
 ## 4. Offene Recherche (nächste Runde)
-- Instagram-Reels der Nische mit Zahlen (braucht eingeloggten Browser; nur lesend).
-- TikTok-Suche eingeloggt (Nami-Profil) für Caption-Muster und Aufrufe.
+- ~~Instagram-Reels mit Zahlen~~ und ~~TikTok-Suche eingeloggt~~ erledigt 17.12. (Abschnitt 5/6). Nächste Runde: mehr Suchbegriffe (Alleinbleiben, Anspringen, Jagd) auf IG.
 - Pfotencode und Hundekopfkino wöchentlich verfolgen: Welche neuen Themen, welche Titel.

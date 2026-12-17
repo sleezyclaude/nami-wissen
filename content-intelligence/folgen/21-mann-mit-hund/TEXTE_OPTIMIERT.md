@@ -28,12 +28,12 @@ Quellen: Guéguen & Ciccotti 2008 (Anthrozoös), Wells 2004 (British Journal of 
 #dating #hundewissen #hundeliebe #shorts
 
 ## TikTok (18 Uhr, KI-Label an)
-Du gibst ihm deine Nummer nicht wegen ihm 😏 Mit Hund klappt's dreimal so oft. Schick das deiner Single-Freundin 🌸 #dating #hundewissen #hundeliebe
+Du gibst ihm deine Nummer nicht wegen ihm 😏 Mit Hund klappt's dreimal so oft. Schick das deiner Single-Freundin 🌸 #dating #hundewissen #hundemama
 
 ## Instagram Reel (19 Uhr bzw. Mittags-Test, KI-Label an)
 Du gibst ihm deine Nummer nicht wegen ihm 😏 Ein Forscher hat's mit 240 Frauen getestet: Mit Hund klappt's dreimal so oft.
-Schick das deiner Single-Freundin 🌸 Mann mit Hund: Bonus oder Pflicht?
-#dating #hundewissen #hundeliebe #single #shibainu
+Schick das deiner Single-Freundin 🌸
+#dating #hundewissen #hundeliebe #shibainu
 
 ## Facebook (optional)
 IG-Caption ohne den „Schick das …“-Satz, ohne Hashtags oder mit den ersten zwei.
