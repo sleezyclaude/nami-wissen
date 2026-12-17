@@ -14,7 +14,7 @@ Das pausierte 3D-/Blender-Projekt liegt bewusst NICHT hier, sondern im eigenen R
 ## Inhalt
 | Ordner | Was |
 |---|---|
-| `regeln/` | Alle Regeln nach Thema (Kanal, Themen, Skript, Stimme, Nami, Bild/Animation, Untertitel/Zonen, Sound, QA, Cover, Posting, Extras) |
+| `regeln/` | Alle Regeln nach Thema (Kanal, Themen, Skript, Stimme, Nami, Bild/Animation, Untertitel/Zonen, Sound, QA, Cover, Posting, Extras, TikTok-Fassungen) |
 | `folgen/FOLGEN_LOG.md` | Jede Folge F01-F28: Thema, Hook, Stand, Ordner, Lehren |
 | `analytics/` | Lehren aus den Zahlen + Rohdaten (CSV, STATISTIK.md) |
 | `technik/` | 2D-Pipeline, Werkzeuge, Zugänge, Fallstricke |
