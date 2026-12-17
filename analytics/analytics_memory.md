@@ -153,3 +153,14 @@ Ist-Note frühestens 24 h nach Release: Ø Faktor YT/TT/IG → <0,4 = 2 · 0,4-0
 |---|---|---|
 | 2026-12-17 00:35 | Live-Abruf YouTube (Aufrufe live, Detailwerte Analytics bis 15.12.), TikTok (F15–F23), Instagram (F08, F10–F23), Follower YT/TT/IG; Facebook vom 16.12. | Claude in Chrome |
 | 2026-12-17 00:50 | Vorab-Ratings F24-F28 (8, 8, 7, 8, 7), Soll-Ist-Bereich im Dashboard | Claude |
+
+## 6. TikTok-Uhrzeit-Test (ab 17.12.2026, Maurice)
+Bisher fast alles um 18:00 (Median F13-F20: 680 Aufrufe). Jetzt wechselnde Zeiten, Instagram fest 12:00:
+| Folge | Tag | TT-Zeit | Aufrufe nach 24 h | Ø Sek. | Faktor vs. 680 |
+|---|---|---|---|---|---|
+| F24 | Do 17.12. | 09:00 | | | |
+| F25 | Fr 18.12. | 12:00 | | | |
+| F26 | Sa 19.12. | 07:00 | | | |
+| F27 | So 20.12. | 11:00 | | | |
+| F28 | Mo 21.12. | 13:00 | | | |
+Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst nach mind. 2 Folgen pro Zeitfenster benennen (Thema verzerrt einzelne Werte).
