@@ -22,7 +22,8 @@ Spalten: Abos = neue Abos (YT) bzw. neue Follower (IG). Ø Sek. = durchschnittli
 
 | Folge | Titel | Format | Plattform | Datum | Aufrufe | Faktor | Status | Abos | Likes | Komm. | Shares | Saves | Ø Sek. | Watch h | bleiben % | CTR % | Stand |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-17 02:10 |
+| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-17 15:45 | F24 TikTok-Zwischenstand (Welle 2, Rekord-Bindung) in Abschnitt 6 | Claude in Chrome |
+| 2026-12-17 02:10 |
 | F01 | Kaugummi | Fakt | TikTok | 2026-11-28 | 287 | 0,45 | Underperformer | 0 | 8 | 8 | – | – | 10.52 | – | – | – | 2026-12-17 02:10 |
 | F01 | Kaugummi | Fakt | Instagram | 2026-12-03 | 167 | 0,13 | Underperformer | 0 | 3 | 0 | 0 | 2 | 9 | – | – | – | 2026-12-17 02:10 |
 | F02 | Shiba fast ausgestorben | Geschichte | YouTube | 2026-11-30 | 1458 | 0,45 | Underperformer | 4 | 34 | 1 | 1 | – | 27 | 6.0 | 47.7 | 1.1 | 2026-12-17 02:10 |
@@ -131,6 +132,7 @@ Weitere feste Muster aus früheren Analysen:
 - Cross-Posting: Instagram ist der Viral-Kanal (F11 32.100, F23 19.800, F21 4.808), YouTube der Abo-Kanal, TikTok bisher nur Reichweite ohne Follower, Facebook Mitläufer.
 - Werbung: TikTok-Promotion (F02, F14) brachte 0–1 Follower → nicht wiederholen.
 - Hell/Nacht-Look-Test läuft (F11 einzige Nacht-Folge, beste Werte, n = 1).
+- TikTok-Deckel (17.12.): F13-F20 alle 644-713 Aufrufe = Test-Pool ohne 2. Welle. Ø-Wiedergabe 7-18 s bei 40-58 s, ganz gesehen 1-8 %. Like-Rate (F21 9,5 %) zählt wenig gegen Wiedergabezeit/Shares/Saves. Alter Kanal nicht die Ursache. Plan: TikTok-eigene 20-30-s-Schnitte mit Payoff in Sek. 1 testen, neuer Kanal erst wenn 5 solche Tests auch bei ~700 hängen.
 
 ## 4. Next Moves (Stand 17.12.2026)
 1. **F24 Silvester und F25 Plätzchen als „Nami hilft“ posten wie geplant** – Problem-Lösung bringt 5-10× mehr Abos als Fakten-Folgen.
@@ -164,9 +166,10 @@ Ist-Note frühestens 24 h nach Release: Ø Faktor YT/TT/IG → <0,4 = 2 · 0,4-0
 Bisher fast alles um 18:00 (Median F13-F20: 680 Aufrufe). Jetzt wechselnde Zeiten, Instagram fest 12:00:
 | Folge | Tag | TT-Zeit | Aufrufe nach 24 h | Ø Sek. | Faktor vs. 680 |
 |---|---|---|---|---|---|
-| F24 | Do 17.12. | 09:00 | | | |
+| F24 | Do 17.12. | 09:00 | (6,5 h: 1.596) | 19,5 | (2,3× nach 6,5 h) |
 | F25 | Fr 18.12. | 12:00 | | | |
 | F26 | Sa 19.12. | 07:00 | | | |
 | F27 | So 20.12. | 11:00 | | | |
 | F28 | Mo 21.12. | 13:00 | | | |
+Zwischenstand F24 17.12. 15:40 (TikTok Studio): 1.596 Aufrufe, 165 Likes, 4 Komm., 7 Shares, 20 Saves, Ø 19,53 s (Rekord, alt F11 17,7), 33 % ganz gesehen (alt max 7,9 %), 85 % bei 0:01, 71 % bei 0:03, 38 % bei 0:20, 1 Follower, 99,6 % For You. Verlauf: Std. 1 ~430, Std. 2-5 ~120-170/h (Delle), Std. 6-7 ~330/h = 2. Welle. Bremse: Shares 0,4 %, Einstieg. 24-h-Wert am 18.12. 09:00 nachtragen.
 Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst nach mind. 2 Folgen pro Zeitfenster benennen (Thema verzerrt einzelne Werte).
