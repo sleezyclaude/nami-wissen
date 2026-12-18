@@ -22,7 +22,8 @@ Spalten: Abos = neue Abos (YT) bzw. neue Follower (IG). Ø Sek. = durchschnittli
 
 | Folge | Titel | Format | Plattform | Datum | Aufrufe | Faktor | Status | Abos | Likes | Komm. | Shares | Saves | Ø Sek. | Watch h | bleiben % | CTR % | Stand |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-17 22:50 | Abend-Abruf: F24 TikTok 15K/952 Likes/99 Shares/197 Saves/+23 Follower (bestes TikTok aller Zeiten, 3. Welle ab ~16 Uhr), YT 5.509/73,9 %/+5, IG 7.976/72 Shares; F23 IG 24.802, TT 1.527. Follower YT 440, TT 92, IG 96 | Claude in Chrome |
+| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-18 14:10 | F24 viral: TT 53K (+64 Follower, 614 Saves, 347 Shares), YT 47.423 (+48 Abos, 77,9 %), IG 16.282; F23 TT von F24 mitgezogen 239→13K; YT 492 Abos; F25 Start YT 3.380/4 h, IG 1.975/2 h, TT 466/2 h | Claude in Chrome |
+| 2026-12-17 22:50 | Abend-Abruf: F24 TikTok 15K/952 Likes/99 Shares/197 Saves/+23 Follower (bestes TikTok aller Zeiten, 3. Welle ab ~16 Uhr), YT 5.509/73,9 %/+5, IG 7.976/72 Shares; F23 IG 24.802, TT 1.527. Follower YT 440, TT 92, IG 96 | Claude in Chrome |
 | 2026-12-17 15:45 | F24 TikTok-Zwischenstand (Welle 2, Rekord-Bindung) in Abschnitt 6 | Claude in Chrome |
 | 2026-12-17 02:10 |
 | F01 | Kaugummi | Fakt | TikTok | 2026-11-28 | 287 | 0,45 | Underperformer | 0 | 8 | 8 | – | – | 10.52 | – | – | – | 2026-12-17 02:10 |
@@ -167,7 +168,7 @@ Ist-Note frühestens 24 h nach Release: Ø Faktor YT/TT/IG → <0,4 = 2 · 0,4-0
 Bisher fast alles um 18:00 (Median F13-F20: 680 Aufrufe). Jetzt wechselnde Zeiten, Instagram fest 12:00:
 | Folge | Tag | TT-Zeit | Aufrufe nach 24 h | Ø Sek. | Faktor vs. 680 |
 |---|---|---|---|---|---|
-| F24 | Do 17.12. | 09:00 | (13,8 h: 15.000) | 18,4 | 22× (nach 13,8 h) |
+| F24 | Do 17.12. | 09:00 | 24 h ≈ 40-45K (29 h: 53K) | 20,5 | ~60× |
 | F25 | Fr 18.12. | 12:00 | | | |
 | F26 | Sa 19.12. | 07:00 | | | |
 | F27 | So 20.12. | 11:00 | | | |
