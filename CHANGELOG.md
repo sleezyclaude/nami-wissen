@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 19.12.2026 · Merch: nur Nami mit verschiedenen Gesichtsausdrücken, kein Spruch; Plan Spreadshop · Maurice · regeln/10_posting-plattformen-monetarisierung.md
 - 17.12.2026 · Neue Cover F24-F28 nach Cover-Master v2, ohne Logo-Blume unten links; alte Clickbait-Cover gesichert · Maurice · regeln/09_cover-thumbnails.md
 - 17.12.2026 01:40 · Content-Intelligence Nachtrag: TikTok (190 DE-Videos) + Instagram (75 Reels) über Maurices Chrome gemessen → TikTok-Kombi mit #hundemama, IG 3–4 Hashtags + kurze Captions; alle TEXTE_OPTIMIERT.md angepasst · Daten · content-intelligence/
 - 17.12.2026 · Content-Intelligence v1: Creator-Analyse (Pfotencode, Hundekopfkino u. a., YT live gemessen), Titel-/Beschreibungs-/Hashtag-Regeln, MASTER_CONTENT_RULES für START UPLOAD, TEXTE_OPTIMIERT.md für F01-F28 (ohne F09); #fyp gestrichen, F24-Titel geändert · Maurice-Master-Prompt · content-intelligence/, regeln/10
