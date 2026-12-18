@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 19.12.2026 · Merch: Brustmotiv klein (Oberkante ~11-12 cm unter Kragen), nur Shirts/Pullover, kein Hundemerch, Shop kostenlos · Maurice · regeln/10_posting-plattformen-monetarisierung.md
 - 19.12.2026 · Merch: nur Nami mit verschiedenen Gesichtsausdrücken, kein Spruch; Plan Spreadshop · Maurice · regeln/10_posting-plattformen-monetarisierung.md
 - 17.12.2026 · Neue Cover F24-F28 nach Cover-Master v2, ohne Logo-Blume unten links; alte Clickbait-Cover gesichert · Maurice · regeln/09_cover-thumbnails.md
 - 17.12.2026 01:40 · Content-Intelligence Nachtrag: TikTok (190 DE-Videos) + Instagram (75 Reels) über Maurices Chrome gemessen → TikTok-Kombi mit #hundemama, IG 3–4 Hashtags + kurze Captions; alle TEXTE_OPTIMIERT.md angepasst · Daten · content-intelligence/

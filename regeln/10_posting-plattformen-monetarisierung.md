@@ -31,4 +31,5 @@
 
 ## Merch (19.12.2026, Maurice)
 - Merch-Motive: **nur Nami mit verschiedenen Gesichtsausdrücken, kein Satz/Spruch dazu** (Maurice 19.12. 00:36). Immer aus `studio/lib/dog.ts` rendern, nie KI-Bildgenerator.
+- Platzierung: klein auf der Brust (linke Brust der Trägerin, im Bild rechts), ca. 9 cm breit, Oberkante ca. 11-12 cm unter der Kragennaht; nur Shirts + Pullover. **Kein Hundemerch, der Shop darf nichts kosten** (Maurice 19.12. 00:41/00:51).
 - Plan: Spreadshop (0 €, kein Lager), Shop-Name-Vorschlag „Nami the Shiba“. Dateien: Projektordner `merch/` (druckdateien/, mockups/, source/). Konten legt Maurice selbst an; nichts veröffentlichen ohne sein OK.
