@@ -31,6 +31,7 @@ Ordner jeweils `/mnt/project-files/videos/NN-name/` (Hauptdatei = mp4 ohne Versi
 | 26 | Knurren nicht bestrafen | Problem-Lösung | 16.12. | Note 8,1, wartet auf Feedback / Upgrade-Neuschnitt | Menschen steif; Erklär-Hintergründe wärmer |
 | 27 | Betteln am Tisch | Problem-Lösung, **Upgrade-Stil v2** | 16.12. | Note 8,6, Maurice „super“ | Upgrade-Stil = Standard; Arm hinter Nami |
 | 28 | Lass mich schnüffeln | Problem-Lösung | 16.12. | Note 8,3, wartet auf Feedback | Leine/Ringe hinter Nami; Welt snowstreet |
+| 29 | Weihnachtsbaum: 3 Gefahren | Countdown 3-2-1 (wie F24/F25), Upgrade-Stil, Weihnachtslook | 18.12. | Note 8,3, wartet auf Feedback | 39,7 s; Platz 1 Salzteig „riecht nach Keks“; Kopf-Welt Röntgen/Darm; Restprobleme: Hook-Bild bis 2 s ruhig, Mann steif |
 
 ## Wochenplan / Serie „Nami hilft“
 F23-F27 = Teil 1-5 (16.-20.12.), Skripte im Doc https://claude.ai/artifact/3eyiHixaVS55BsX1erxzfM. Maurice lässt die alten Folgen ab F24 nacheinander im Upgrade-Stil neu schneiden (gleiche Stimme/Schnitte, neues Bild).
