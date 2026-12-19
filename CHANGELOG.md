@@ -1,6 +1,8 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 19.12.2026 · F31 Weihnachtsbesuch + F32 Gefahren unterm Baum gebaut (letzte Weihnachtsfolgen, Release 24./25.12.) · Maurice-Auftrag · folgen/FOLGEN_LOG.md
+- 19.12.2026 · Saison-Kalender: Release ab 28.12. Neujahr statt Weihnachten (Thema + Look + Musik); F31/F32 beauftragt · Maurice · regeln/01_kanal-zielgruppe-themen.md
 - 19.12.2026 · F29 v2: Lametta auf Platz 1 (Maurice). F30 Gänsebraten gebaut (Thema von Maurice aus 3 Vorschlägen gewählt) · Maurice · folgen/FOLGEN_LOG.md
 - 18.12.2026 · F29 Weihnachtsbaum gebaut nach Erfolgsrezept F24/F25 (saisonales Problem-Lösung, Countdown 3-2-1, Upgrade-Stil, Weihnachtslook, Partner-Pointe); keine eigene TikTok-Fassung, weil F24-Hauptdatei auf TikTok 69K holte, F25-TT-Fassung nur ~1K · Maurice-Auftrag/Daten · folgen/FOLGEN_LOG.md
 - 17.12.2026 · Neue Cover F24-F28 nach Cover-Master v2, ohne Logo-Blume unten links; alte Clickbait-Cover gesichert · Maurice · regeln/09_cover-thumbnails.md
