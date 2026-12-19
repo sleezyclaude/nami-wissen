@@ -32,6 +32,7 @@ Ordner jeweils `/mnt/project-files/videos/NN-name/` (Hauptdatei = mp4 ohne Versi
 | 27 | Betteln am Tisch | Problem-Lösung, **Upgrade-Stil v2** | 16.12. | Note 8,6, Maurice „super“ | Upgrade-Stil = Standard; Arm hinter Nami |
 | 28 | Lass mich schnüffeln | Problem-Lösung | 16.12. | Note 8,3, wartet auf Feedback | Leine/Ringe hinter Nami; Welt snowstreet |
 | 29 | Weihnachtsbaum: 3 Gefahren | Countdown 3-2-1 (wie F24/F25), Upgrade-Stil, Weihnachtslook | 18.12. | Maurice „sehr stark“; v2 19.12.: Lametta auf Platz 1, Hook „Und das schlimmste glitzert“, 39,7 s | v1 Salzteig auf Platz 1 in v1/; Kopf-Welt Röntgen/Darm; Restprobleme: Hook-Bild bis 2 s ruhig, Mann steif |
+| 30 | Gänsebraten an Heiligabend | Countdown 3-2-1 wie F29, Upgrade-Stil, Weihnachtslook, Oma-Pointe | 19.12. | Note 8,2, wartet auf Feedback | 39,2 s; Platz 1 Knochen („krieg ich meistens extra“); Thema von Maurice gewählt (Rest: Silvester-Weglaufen, Raclette) |
 
 ## Wochenplan / Serie „Nami hilft“
 F23-F27 = Teil 1-5 (16.-20.12.), Skripte im Doc https://claude.ai/artifact/3eyiHixaVS55BsX1erxzfM. Maurice lässt die alten Folgen ab F24 nacheinander im Upgrade-Stil neu schneiden (gleiche Stimme/Schnitte, neues Bild).

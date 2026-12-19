@@ -79,6 +79,7 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 |---|---|---|---|---|---|---|
 | F28 | 17.12. | Z Zahl + N Nah | 89 MIO. RIECHZELLEN (Alt.: WER RIECHT MEHR? Nasen-Vergleich) | hell-lila Schnee | 0,26 / 0,18 | offen |
 | F29 | 18.12. | S Situation | GIFT AM BAUM? (Alt.: KEIN KEKS! N Nah) | blau Nacht-Wohnzimmer | 0,22 / 0,15 | offen |
+| F30 | 19.12. | O Objekt | NIE DEN KNOCHEN! (Alt.: OMA, NEIN! S Situation) | Tisch-Makro rot-weiß + blauer Grund | 0,21 / 0,17 | offen |
 | F27 | 17.12. | Objekt-Metapher | DEIN HUND ZOCKT! (Spielautomat; Alt.: NIE VOM TISCH!) | lila Verlauf | – | offen |
 | F26 | 17.12. | S Situation | NIE SCHIMPFEN! (Mensch schimpft, Nami knurrt; Alt.: Warn-Treppe) | Küche warm | – | offen |
 | F25 | 17.12. | E Rätselobjekt | WELCHES IST GIFT? (Nami hinter Plätzchenteller; Alt.: HARMLOS?) | Küche, rot kariert | – | offen |
