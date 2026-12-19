@@ -23,3 +23,9 @@
 
 ## 3D-Kulisse in 2D-Folgen (three.js, seit F20)
 - MeshToonMaterial + Inverted-Hull-Outlines, proj() Welt→Bildpunkt, Nami-Größe = ppm·0,85. Nami nie als festes Overlay: steht auf dem 3D-Boden und wandert mit der Kamera (closeCam). Nacht-Look: Emissive-Fenster, Glow-Sprites, warme PointLights, nightGrade().
+
+## 16:9 / Querformat (Test 19.12.2026)
+- Geht mit der bestehenden Pipeline ("breite Bühne"): Design-Raum bleibt 1080×1920, pro Einstellung ein 16:9-Fenster (VIEWS: Mitte x/y + Höhe), `VT(g,S)` statt `setTransform(S…)`, Buffer 1920×1080·S.
+- three.js-Welten: `CAM.setViewOffset(1080,1920, VX0,VY0,VW,VH)`, `W_proj` rechnet zurück in Design-Koordinaten → 3D-Kulissen funktionieren sofort breit.
+- 2D-Kulissen, die nur 0..1080 zeichnen, müssen breiter gebaut werden (sonst leere Ränder). Untertitel unten mittig (y 990, Inter 72).
+- Render 0,29 s/Bild (S=2, 4 Worker) → 6 Min. ≈ 1 Std. Code + Bauanleitung: Projektordner `videos/test-16x9/`.
