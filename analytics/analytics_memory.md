@@ -22,7 +22,8 @@ Spalten: Abos = neue Abos (YT) bzw. neue Follower (IG). Ø Sek. = durchschnittli
 
 | Folge | Titel | Format | Plattform | Datum | Aufrufe | Faktor | Status | Abos | Likes | Komm. | Shares | Saves | Ø Sek. | Watch h | bleiben % | CTR % | Stand |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-18 20:55 | YT-Explosion: F24 112K, F25 62K in 10,8 h (79 %), 184K Aufrufe/48 h, Abos 629 (+189 seit 17.12. abends); TT F24 69K, F23 26K, F25 nur 1.023/8 h, TT-Follower 186; IG F24 17.586, F25 3.877 | Claude in Chrome |
+| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-19 11:05 | Morgen: YT 664 Abos, 235K/48 h, F24 134,6K, F25 78,8K, F23 21K; F26 YT 1.877 in 59 Min.; TT F24 84K, F23 30K, F26 (07:00) 1.465/4 h, F25 1.235; TT 231 Follower | Claude in Chrome |
+| 2026-12-18 20:55 | YT-Explosion: F24 112K, F25 62K in 10,8 h (79 %), 184K Aufrufe/48 h, Abos 629 (+189 seit 17.12. abends); TT F24 69K, F23 26K, F25 nur 1.023/8 h, TT-Follower 186; IG F24 17.586, F25 3.877 | Claude in Chrome |
 | 2026-12-18 14:10 | F24 viral: TT 53K (+64 Follower, 614 Saves, 347 Shares), YT 47.423 (+48 Abos, 77,9 %), IG 16.282; F23 TT von F24 mitgezogen 239→13K; YT 492 Abos; F25 Start YT 3.380/4 h, IG 1.975/2 h, TT 466/2 h | Claude in Chrome |
 | 2026-12-17 22:50 | Abend-Abruf: F24 TikTok 15K/952 Likes/99 Shares/197 Saves/+23 Follower (bestes TikTok aller Zeiten, 3. Welle ab ~16 Uhr), YT 5.509/73,9 %/+5, IG 7.976/72 Shares; F23 IG 24.802, TT 1.527. Follower YT 440, TT 92, IG 96 | Claude in Chrome |
 | 2026-12-17 15:45 | F24 TikTok-Zwischenstand (Welle 2, Rekord-Bindung) in Abschnitt 6 | Claude in Chrome |
@@ -170,8 +171,8 @@ Bisher fast alles um 18:00 (Median F13-F20: 680 Aufrufe). Jetzt wechselnde Zeite
 | Folge | Tag | TT-Zeit | Aufrufe nach 24 h | Ø Sek. | Faktor vs. 680 |
 |---|---|---|---|---|---|
 | F24 | Do 17.12. | 09:00 | 24 h ≈ 40-45K (29 h: 53K) | 20,5 | ~60× |
-| F25 | Fr 18.12. | 12:00 | (8 h: 1.023) | | (1,5× nach 8 h) |
-| F26 | Sa 19.12. | 07:00 | | | |
+| F25 | Fr 18.12. | 12:00 | ~1.150 (23 h: 1.235) | | 1,7× |
+| F26 | Sa 19.12. | 07:00 | (4 h: 1.465) | | |
 | F27 | So 20.12. | 11:00 | | | |
 | F28 | Mo 21.12. | 13:00 | | | |
 Zwischenstand F24 17.12. 15:40 (TikTok Studio): 1.596 Aufrufe, 165 Likes, 4 Komm., 7 Shares, 20 Saves, Ø 19,53 s (Rekord, alt F11 17,7), 33 % ganz gesehen (alt max 7,9 %), 85 % bei 0:01, 71 % bei 0:03, 38 % bei 0:20, 1 Follower, 99,6 % For You. Verlauf: Std. 1 ~430, Std. 2-5 ~120-170/h (Delle), Std. 6-7 ~330/h = 2. Welle. Bremse: Shares 0,4 %, Einstieg. 24-h-Wert am 18.12. 09:00 nachtragen.
