@@ -33,3 +33,4 @@ Volltexte: `quellen/storytelling/nami_storytelling_standard.md` (12 Antworten + 
 - Song-Folgen: Story so schreiben, dass der Refrain auf den Plot-Höhepunkt fällt (F04, F12).
 
 - **Hook = Problem-Löser/Tipp (20.12.2026, Maurice):** Der erste Satz muss ein Problem ansprechen und die Lösung versprechen, wie F24-F27 (z. B. „Bin ich an Weihnachten total überdreht? Dann gib mir den Karton.“). Kein reiner Gefahren-Countdown ohne Tipp-Versprechen (F32 Knopfzellen deshalb verworfen).
+- **Tierarzt nicht in jeder Folge (20.12.2026, Maurice):** „Ruf den Tierarzt an“ nicht als Standard-Schluss einbauen, das nervt. Nur wenn es wirklich zum Thema gehört, dann konkret formulieren (z. B. F33: „Frag beim Tierarzt nach einem beruhigenden Mittel“, falls die Panik zu groß ist).
