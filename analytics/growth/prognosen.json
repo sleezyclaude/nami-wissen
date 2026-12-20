@@ -51,12 +51,72 @@
   "folge": "F28",
   "titel": "Lass mich schnüffeln",
   "format": "Problem-Lösung",
-  "release": "2026-12-21T10:00:00+01:00",
-  "plattformen": "Termin vorgeschlagen: YT 10:00 · TT 13:00 (Zeittest) · IG 12:00 · FB 19:00",
+  "release": "2026-12-21T13:00:00+01:00",
+  "plattformen": "YT 13:00 · TT 13:00 (Zeittest) · IG 12:00 · FB 19:00",
+  "tt_zeit": "13:00",
   "rating": 7,
-  "begruendung": "Gassi-Thema wie F07 Leine (Top-Abo-Video), klarer Konter „Nicht ziehen!“, 33,8 s. Risiko: wirkt wie Fortsetzung von F07, neue Welt noch unerprobt.",
-  "erwartung": "Solide bis Winner: YouTube 1,3-2× Median",
-  "bewertet_am": "2026-12-17T00:45:00+01:00",
-  "tt_zeit": "13:00"
+  "begruendung": "Alltagsproblem wie F07 Leine (starke Abo-Quelle), klarer Konter „Nicht ziehen!“, 33,8 s. Kein Saisonbezug, erster Wochentag mit 13-Uhr-Slot.",
+  "erwartung": "YouTube 20.000-50.000 in 24 h (Kanal startet jetzt bei ~20K/6 h)",
+  "bewertet_am": "2026-12-21T00:05:00+01:00"
+ },
+ {
+  "folge": "F29",
+  "titel": "Gefahren am Weihnachtsbaum",
+  "format": "Problem-Lösung",
+  "release": "2026-12-22T13:00:00+01:00",
+  "plattformen": "YT 13:00 · TT 9:00 (Zeittest) · IG 12:00 · FB 19:00",
+  "tt_zeit": "9:00",
+  "rating": 9,
+  "begruendung": "Gleiches Rezept wie F25 Plätzchen (82K): Saison-Gefahr, Countdown 3-2-1 mit offener Schleife, Partner-Pointe. Perfektes Timing 2 Tage vor Heiligabend, hoher Suchbedarf.",
+  "erwartung": "YouTube 50.000-100.000 in 24 h, Instagram 5.000+",
+  "bewertet_am": "2026-12-21T00:05:00+01:00"
+ },
+ {
+  "folge": "F30",
+  "titel": "Gänsebraten an Heiligabend",
+  "format": "Problem-Lösung",
+  "release": "2026-12-23T13:00:00+01:00",
+  "plattformen": "YT 13:00 · TT 19:00 (Zeittest) · IG 12:00 · FB 19:00",
+  "tt_zeit": "19:00",
+  "rating": 8,
+  "begruendung": "Starkes Saisonthema (Essen = F25-Muster), Hook mit offener Schleife, Oma-Pointe. Risiko: zweiter Countdown in Folge nach F29, kann sich wiederholen anfühlen.",
+  "erwartung": "YouTube 40.000-80.000 in 24 h",
+  "bewertet_am": "2026-12-21T00:05:00+01:00"
+ },
+ {
+  "folge": "F31",
+  "titel": "Weihnachtsbesuch: warum ich mich verkrieche",
+  "format": "Problem-Lösung",
+  "release": "2026-12-24T13:00:00+01:00",
+  "plattformen": "YT 13:00 · TT offen (Zeittest) · IG 12:00 · FB 19:00",
+  "tt_zeit": "offen",
+  "rating": 7,
+  "begruendung": "Verhalten erklären wie F26 (bester Start), Becher-Metapher, 33,8 s. Risiko: Heiligabend, viele Zuschauer nachmittags/abends offline.",
+  "erwartung": "YouTube 20.000-50.000 in 24 h, Nachzügler am 25./26.12.",
+  "bewertet_am": "2026-12-21T00:05:00+01:00"
+ },
+ {
+  "folge": "F32",
+  "titel": "Karton ist das beste Geschenk",
+  "format": "Problem-Lösung",
+  "release": "2026-12-25T13:00:00+01:00",
+  "plattformen": "YT 13:00 · TT offen (Zeittest) · IG 12:00 · FB 19:00",
+  "tt_zeit": "offen",
+  "rating": 6,
+  "begruendung": "Sympathisches Thema (Schnüffelkarton gegen Überdrehen), aber kein Gefahren-/Konter-Hook und wenig Suchdruck. Feiertag, weniger aktive Zuschauer.",
+  "erwartung": "YouTube 15.000-35.000 in 24 h",
+  "bewertet_am": "2026-12-21T00:05:00+01:00"
+ },
+ {
+  "folge": "F33",
+  "titel": "Silvester-Plan 5 Tage vorher",
+  "format": "Problem-Lösung",
+  "release": "2026-12-26T10:00:00+01:00",
+  "plattformen": "YT 10:00 · TT offen (Zeittest) · IG 12:00 · FB 19:00",
+  "tt_zeit": "offen",
+  "rating": 9,
+  "begruendung": "Silvester ist das stärkste Thema des Kanals (F24 162K YT, 90K TT), Timing genau 5 Tage vorher, Suche steigt bis 31.12. Samstag 10 Uhr = aktive Zeit.",
+  "erwartung": "YouTube 60.000-150.000 in 24 h, TikTok-Chance auf zweiten Treffer",
+  "bewertet_am": "2026-12-21T00:05:00+01:00"
  }
 ]
