@@ -31,3 +31,5 @@ Volltexte: `quellen/storytelling/nami_storytelling_standard.md` (12 Antworten + 
 - Hook-Bild muss zum gesprochenen Satz passen, Emotion statt bloßer Action (F15 v4).
 - Erfolgsformel F11 (IG 14.475 → 28.900): Zahl/Überraschung bei 0,0 s mit Nami groß, 3-4 sich steigernde Fakten, lustige Pointe für Frauen, Caption „Schick das deiner Freundin, die …“.
 - Song-Folgen: Story so schreiben, dass der Refrain auf den Plot-Höhepunkt fällt (F04, F12).
+
+- **Hook = Problem-Löser/Tipp (20.12.2026, Maurice):** Der erste Satz muss ein Problem ansprechen und die Lösung versprechen, wie F24-F27 (z. B. „Bin ich an Weihnachten total überdreht? Dann gib mir den Karton.“). Kein reiner Gefahren-Countdown ohne Tipp-Versprechen (F32 Knopfzellen deshalb verworfen).
