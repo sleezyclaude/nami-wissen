@@ -22,7 +22,8 @@ Spalten: Abos = neue Abos (YT) bzw. neue Follower (IG). Ø Sek. = durchschnittli
 
 | Folge | Titel | Format | Plattform | Datum | Aufrufe | Faktor | Status | Abos | Likes | Komm. | Shares | Saves | Ø Sek. | Watch h | bleiben % | CTR % | Stand |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-20 16:30 | YT 929 Abos, 449K/28 T; F27 Betteln YT 22K/6 h (85 %); F26 nach Tag 1 Plateau 74K, F25 82K, F24 161,7K, F23 56,7K; TT F24 steht bei 89K, F27 (11:00, normale Fassung) 752/4 h; IG F26 7.514, F27 1.985/4 h; Next Moves neu (5) | Claude in Chrome |
+| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-20 23:10 | YT 980 Abos, F27 54K/13 h (85 %); TT F27 759/11 h, IG F27 2.303/11 h (schwach); IG 115 Follower. Aktivste Zeiten gelesen (s. Abschnitt 7) | Claude in Chrome |
+| 2026-12-20 16:30 | YT 929 Abos, 449K/28 T; F27 Betteln YT 22K/6 h (85 %); F26 nach Tag 1 Plateau 74K, F25 82K, F24 161,7K, F23 56,7K; TT F24 steht bei 89K, F27 (11:00, normale Fassung) 752/4 h; IG F26 7.514, F27 1.985/4 h; Next Moves neu (5) | Claude in Chrome |
 | 2026-12-20 01:50 | YT 857 Abos, 343K/48 h; F26 Knurren YT 69.747 in 15,7 h (83 %) = bester Start; F24 144K, F25 82K; TT F24 89K, F26 nur 2.151, F25 1.305; TT 243 Follower; IG 105 Follower, F26 5.833; Widget aktualisiert | Claude in Chrome |
 | 2026-12-19 11:05 | Morgen: YT 664 Abos, 235K/48 h, F24 134,6K, F25 78,8K, F23 21K; F26 YT 1.877 in 59 Min.; TT F24 84K, F23 30K, F26 (07:00) 1.465/4 h, F25 1.235; TT 231 Follower | Claude in Chrome |
 | 2026-12-18 20:55 | YT-Explosion: F24 112K, F25 62K in 10,8 h (79 %), 184K Aufrufe/48 h, Abos 629 (+189 seit 17.12. abends); TT F24 69K, F23 26K, F25 nur 1.023/8 h, TT-Follower 186; IG F24 17.586, F25 3.877 | Claude in Chrome |
@@ -175,8 +176,14 @@ Bisher fast alles um 18:00 (Median F13-F20: 680 Aufrufe). Jetzt wechselnde Zeite
 | F24 | Do 17.12. | 09:00 | 24 h ≈ 40-45K (29 h: 53K) | 20,5 | ~60× |
 | F25 | Fr 18.12. | 12:00 | ~1.150 (23 h: 1.235) | | 1,7× |
 | F26 | Sa 19.12. | 07:00 | ~2.100 (18 h: 2.151) | | ~3× |
-| F27 | So 20.12. | 11:00 | (4 h: 752) | | |
+| F27 | So 20.12. | 11:00 | (11 h: 759) | | ~1,1× |
 | F28 | Mo 21.12. | 13:00 | | | |
 Zwischenstand F24 17.12. 15:40 (TikTok Studio): 1.596 Aufrufe, 165 Likes, 4 Komm., 7 Shares, 20 Saves, Ø 19,53 s (Rekord, alt F11 17,7), 33 % ganz gesehen (alt max 7,9 %), 85 % bei 0:01, 71 % bei 0:03, 38 % bei 0:20, 1 Follower, 99,6 % For You. Verlauf: Std. 1 ~430, Std. 2-5 ~120-170/h (Delle), Std. 6-7 ~330/h = 2. Welle. Bremse: Shares 0,4 %, Einstieg. 24-h-Wert am 18.12. 09:00 nachtragen.
 Update 22:50: F24 TikTok 15K, 952 Likes, 13 Komm., 99 Shares (0,66 %), 197 Saves, 23 neue Follower, Ø 18,4 s, 31 % ganz; nach der Delle kam ab Std. 7 eine 3. große Welle. Lehre: nicht nach 6 h urteilen; Saison-Problem-Lösung + Saves trägt. Ein Datenpunkt, Zeit allein nicht beweisbar.
 Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst nach mind. 2 Folgen pro Zeitfenster benennen (Thema verzerrt einzelne Werte).
+
+## 7. Aktivste Zeiten (gelesen 20.12.2026, Ortszeit Berlin)
+- **YouTube** (Studio Zielgruppe, 28 Tage): Mo-Fr bis ~12 Uhr fast nichts, aktiv 13-22 Uhr, Spitze ~16-20 Uhr. Sa/So schon ab ~9 Uhr aktiv, Spitze 10-13 + 17-20 Uhr. Starts bestätigen: Wochenend-Folgen um 10:00 (F26 Sa, F27 So) je ~22K in 6 h; Wochentags-10:00 (F24 Do 5,5K/12 h, F25 Fr 7,6K/5 h) zäher. 98,9 % Nicht-Abonnenten, 70 % Handy, 15 % TV.
+- **TikTok** (Follower-Aktivität, 244 Follower, 99,6 % For You → wenig aussagekräftig): Do/Fr kleiner Morgen-Peak 7 Uhr, Anstieg ab 12, Plateau 14-21, Spitze 19-21 Uhr. Sa Spitze 12 Uhr, hoch bis 21 Uhr. Test-Ergebnisse 24 h: 09:00 F24 ~44K (Ausreißer/Thema), 12:00 F25 ~1,15K, 07:00 F26 ~2,1K, 11:00 F27 ~0,76K, alt 18:00 Median 680.
+- **Instagram**: keine Aktivitätsgrafik; empirisch 12:00 (F23 25K, F24 18,7K, F25 6,4K, F26 7,7K) ≫ 19:00 früher ~1,3K.
+- Empfehlung 20.12.: YT Mo-Fr 13:00, Sa/So 10:00; IG 12:00 bleibt; TikTok noch offen (Test 09:00 + 19:00 wiederholen), FB egal.
