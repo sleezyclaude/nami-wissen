@@ -1,4 +1,6 @@
 # TikTok-Fassungen (eigene Version nur für TikTok)
+
+> **VERWORFEN 20.12.2026 (Maurice: „ja die lange fassung ist kacke. wir bleiben bei der gleichen für alle folgen.“)** Keine eigenen TikTok-Fassungen mehr bauen. Auf TikTok wird dieselbe Datei wie auf YouTube/Instagram gepostet. Grund: F24 normale Fassung 89.000 TikTok-Aufrufe, die langen Fassungen F25 1.305 / F26 2.151 (Stand 20.12. ~1:50). T1-T11 unten nur noch als Archiv.
 Stand 17.12.2026. **Maurice 17.12. 12:07: „ok alles klar. probieren wir es. nur für tiktok. bei insta und youtube bleib bei der länge“** → alle Regeln T1-T11 gelten als Test für TikTok ab F25. YouTube, Instagram, Facebook unverändert (32-40 s, Regeln wie bisher).
 
 ## Warum
