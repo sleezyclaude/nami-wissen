@@ -32,3 +32,5 @@
 ## Eine Fassung für alle Plattformen (20.12.2026, Maurice)
 - Keine eigenen (langen) TikTok-Fassungen mehr. Jede Folge geht mit derselben Datei auf YouTube, TikTok, Instagram und Facebook.
 - Beleg: F24 normale 40-s-Fassung auf TikTok 89.000 Aufrufe; lange TikTok-Fassungen F25 1.305 und F26 2.151 (je ~1 Tag). Die Regeln T1-T11 (17.12.) sind damit aufgehoben.
+
+- **Angepinnter Kommentar (20.12.2026, Maurice):** Auf sein Kommando setzt der Upload-Agent den angepinnten Kommentar selbst auf allen Plattformen. Text aus Folgen/NN/TEXTE_OPTIMIERT.md, Abschnitt „Angepinnter Kommentar“. TikTok kann im Web nur kommentieren, anpinnen geht dort nur in der App.
