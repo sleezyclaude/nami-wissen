@@ -76,19 +76,22 @@ F22-YouTube,F22,Fußende,Fakt,YouTube,2026-12-15,3764,,5,96,1,5,,66.0,26,14.3,5.
 F22-TikTok,F22,Fußende,Fakt,TikTok,2026-12-15,260,,,33,2,,,,,,,,35,ja,2026-12-17 02:10,
 F22-Instagram,F22,Fußende,Fakt,Instagram,2026-12-15,1310,1173,1,44,1,13,4,,12,,,,35,ja,2026-12-17 02:10,
 F22-Facebook,F22,Fußende,Fakt,Facebook,2026-12-15,238,,,1,0,0,0,,4,,,,35,ja,2026-12-17 02:10,
-F23-YouTube,F23,Klingel-Bellen,Problem-Lösung,YouTube,2026-12-16,21120,,25,239,3,,,68.1,,,,,38,ja,2026-12-19 11:05,von F24/F25 mitgezogen
-F23-TikTok,F23,Klingel-Bellen,Problem-Lösung,TikTok,2026-12-16,31000,,,1669,6,,,,,,,,38,ja,2026-12-20 01:50,von F24 mitgezogen (239 → 13K)
+F23-YouTube,F23,Klingel-Bellen,Problem-Lösung,YouTube,2026-12-16,56677,,25,239,5,,,68.1,,,,,38,ja,2026-12-20 16:30,von F24-F26 mitgezogen
+F23-TikTok,F23,Klingel-Bellen,Problem-Lösung,TikTok,2026-12-16,31000,,,1678,6,,,,,,,,38,ja,2026-12-20 16:30,von F24 mitgezogen (239 → 13K)
 F23-Instagram,F23,Klingel-Bellen,Problem-Lösung,Instagram,2026-12-16,25086,19505,13,882,3,300,186,,21,,,,38,ja,2026-12-18 14:10,
 F23-Facebook,F23,Klingel-Bellen,Problem-Lösung,Facebook,2026-12-16,203,,,1,0,0,1,,4,,,,38,ja,2026-12-17 02:10,
-F24-YouTube,F24,Silvester-Angst,Problem-Lösung,YouTube,2026-12-17,144275,,48,1124,0,,,77.9,,227.1,,,40,ja,2026-12-20 01:50,35 h; bestes YT-Video aller Zeiten
-F24-TikTok,F24,Silvester-Angst,Problem-Lösung,TikTok,2026-12-17,89000,,64,5172,70,347,614,,20.5,307.2,,35.3,40,ja,2026-12-20 01:50,"gepostet 09:00; Wellen: 22-24 Uhr ~5K/h, 7-8 Uhr ~7K/h, ab 13 Uhr wieder steigend; 53K gerundet"
-F24-Instagram,F24,Silvester-Angst,Problem-Lösung,Instagram,2026-12-17,18405,12909,5,399,0,133,64,,20,,,,40,ja,2026-12-20 01:50,gepostet 12:01
-F24-Facebook,F24,Silvester-Angst,Problem-Lösung,Facebook,2026-12-17,212,,,2,0,0,0,,4,,,,40,ja,2026-12-20 01:50,gepostet 19:00
-F25-YouTube,F25,Giftige Plätzchen,Problem-Lösung,YouTube,2026-12-18,82037,,,1083,3,,,,,,,,,ja,2026-12-20 01:50,"10,8 h; Ø 79 %"
-F25-TikTok,F25,Giftige Plätzchen,Problem-Lösung,TikTok,2026-12-18,1305,,,62,5,,,,,,,,,ja,2026-12-20 01:50,"gepostet 12:00 (Zeittest), TikTok-Fassung; 2 h"
-F25-Instagram,F25,Giftige Plätzchen,Problem-Lösung,Instagram,2026-12-18,6315,4724,4,197,,58,45,,22,,,,,ja,2026-12-20 01:50,gepostet 12:01; 2 h
+F24-YouTube,F24,Silvester-Angst,Problem-Lösung,YouTube,2026-12-17,161666,,48,1124,25,,,77.9,,227.1,,,40,ja,2026-12-20 16:30,35 h; bestes YT-Video aller Zeiten
+F24-TikTok,F24,Silvester-Angst,Problem-Lösung,TikTok,2026-12-17,89000,,64,5203,73,347,614,,20.5,307.2,,35.3,40,ja,2026-12-20 16:30,"gepostet 09:00; Wellen: 22-24 Uhr ~5K/h, 7-8 Uhr ~7K/h, ab 13 Uhr wieder steigend; 53K gerundet"
+F24-Instagram,F24,Silvester-Angst,Problem-Lösung,Instagram,2026-12-17,18706,13057,5,402,0,135,67,,20,,,,40,ja,2026-12-20 16:30,gepostet 12:01
+F24-Facebook,F24,Silvester-Angst,Problem-Lösung,Facebook,2026-12-17,213,,,2,0,0,0,,4,,,,40,ja,2026-12-20 16:30,gepostet 19:00
+F25-YouTube,F25,Giftige Plätzchen,Problem-Lösung,YouTube,2026-12-18,82015,,,1083,9,,,,,,,,,ja,2026-12-20 16:30,"10,8 h; Ø 79 %"
+F25-TikTok,F25,Giftige Plätzchen,Problem-Lösung,TikTok,2026-12-18,1315,,,63,5,,,,,,,,,ja,2026-12-20 16:30,"gepostet 12:00 (Zeittest), TikTok-Fassung; 2 h"
+F25-Instagram,F25,Giftige Plätzchen,Problem-Lösung,Instagram,2026-12-18,6361,4754,4,198,,58,44,,22,,,,,ja,2026-12-20 16:30,gepostet 12:01; 2 h
 F25-Facebook,F25,Giftige Plätzchen,Problem-Lösung,Facebook,2026-12-18,180,,,,,,,,3,,,,,ja,2026-12-20 01:50,gepostet 19:00
-F26-YouTube,F26,Knurren nicht bestrafen,Problem-Lösung,YouTube,2026-12-19,69747,,,1289,,,,,,,,,,ja,2026-12-20 01:50,"15,7 h; Ø 83 %"
-F26-TikTok,F26,Knurren nicht bestrafen,Problem-Lösung,TikTok,2026-12-19,2151,,,205,4,,,,,,,,,ja,2026-12-20 01:50,gepostet 07:00 (Zeittest); 18 h
-F26-Instagram,F26,Knurren nicht bestrafen,Problem-Lösung,Instagram,2026-12-19,5833,4514,2,157,1,40,17,,18,,,,,ja,2026-12-20 01:50,gepostet 12:01
-F26-Facebook,F26,Knurren nicht bestrafen,Problem-Lösung,Facebook,2026-12-19,195,,,,,,,,3,,,,,ja,2026-12-20 01:50,gepostet 19:00
+F26-YouTube,F26,Knurren nicht bestrafen,Problem-Lösung,YouTube,2026-12-19,74027,,,1289,4,,,,,,,,,ja,2026-12-20 16:30,"nach Tag 1 fast Stillstand (69,7K→74K)"
+F26-TikTok,F26,Knurren nicht bestrafen,Problem-Lösung,TikTok,2026-12-19,2226,,,212,4,,,,,,,,,ja,2026-12-20 16:30,gepostet 07:00 (Zeittest); 18 h
+F26-Instagram,F26,Knurren nicht bestrafen,Problem-Lösung,Instagram,2026-12-19,7514,5741,3,196,1,48,28,,19,,,,,ja,2026-12-20 16:30,gepostet 12:01
+F26-Facebook,F26,Knurren nicht bestrafen,Problem-Lösung,Facebook,2026-12-19,196,,,,,,,,3,,,,,ja,2026-12-20 16:30,gepostet 19:00
+F27-YouTube,F27,Betteln am Tisch,Problem-Lösung,YouTube,2026-12-20,22036,,,400,,,,,,,,,,ja,2026-12-20 16:30,"6,25 h; Ø 85 %"
+F27-TikTok,F27,Betteln am Tisch,Problem-Lösung,TikTok,2026-12-20,752,,,25,1,,,,,,,,,ja,2026-12-20 16:30,"gepostet 11:00 (Zeittest), normale Fassung; 4 h"
+F27-Instagram,F27,Betteln am Tisch,Problem-Lösung,Instagram,2026-12-20,1985,1382,1,41,,14,1,,19,,,,,ja,2026-12-20 16:30,gepostet 12:00; 4 h
