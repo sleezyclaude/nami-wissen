@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 20.12.2026 · Uploadzeiten: YouTube Mo-Fr 13:00, Sa/So 10:00; IG 12:00; TikTok-Test weiter (9/19 Uhr) · Maurice nach Aktivitätsanalyse · regeln/10_posting-plattformen-monetarisierung.md
 - 20.12.2026 · Tierarzt nicht in jeder Folge erwähnen, nur wenn nötig und konkret; F33-Satz geändert, F32-Karton neu gezeichnet · Maurice · regeln/02
 - 20.12.2026 · Angepinnter Kommentar: Upload-Agent setzt ihn auf Kommando selbst auf allen Plattformen (TikTok anpinnen nur in der App) · Maurice · regeln/10
 - 20.12.2026 · F32 Knopfzellen verworfen, neue F32 Karton + F33 Silvester-Plan gebaut; ab F33 Silvester-Look statt Weihnachtsdeko; Hooks müssen Problem-Löser/Tipp sein · Maurice · regeln/01, regeln/02, folgen/FOLGEN_LOG.md

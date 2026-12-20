@@ -34,3 +34,7 @@
 - Beleg: F24 normale 40-s-Fassung auf TikTok 89.000 Aufrufe; lange TikTok-Fassungen F25 1.305 und F26 2.151 (je ~1 Tag). Die Regeln T1-T11 (17.12.) sind damit aufgehoben.
 
 - **Angepinnter Kommentar (20.12.2026, Maurice):** Auf sein Kommando setzt der Upload-Agent den angepinnten Kommentar selbst auf allen Plattformen. Text aus Folgen/NN/TEXTE_OPTIMIERT.md, Abschnitt „Angepinnter Kommentar“. TikTok kann im Web nur kommentieren, anpinnen geht dort nur in der App.
+
+## Uploadzeiten ab 21.12.2026 (Maurice, nach Aktivitätsanalyse 20.12.)
+- YouTube: Mo-Fr 13:00, Sa/So 10:00 (Heatmap: wochentags aktiv erst ab 13 Uhr, Wochenende ab 9 Uhr).
+- Instagram: 12:00. TikTok: Test läuft weiter (als Nächstes 09:00 und 19:00), dann festlegen. Facebook: unverändert.
