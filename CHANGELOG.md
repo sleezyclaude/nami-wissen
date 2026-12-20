@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 20.12.2026 · Keine eigenen TikTok-Fassungen mehr, eine Datei für alle Plattformen (lange Fassungen F25/F26 floppten, F24 normal viral) · Maurice · regeln/10_posting-plattformen-monetarisierung.md
 - 19.12.2026 · F31 Weihnachtsbesuch + F32 Gefahren unterm Baum gebaut (letzte Weihnachtsfolgen, Release 24./25.12.) · Maurice-Auftrag · folgen/FOLGEN_LOG.md
 - 19.12.2026 · Saison-Kalender: Release ab 28.12. Neujahr statt Weihnachten (Thema + Look + Musik); F31/F32 beauftragt · Maurice · regeln/01_kanal-zielgruppe-themen.md
 - 19.12.2026 · F29 v2: Lametta auf Platz 1 (Maurice). F30 Gänsebraten gebaut (Thema von Maurice aus 3 Vorschlägen gewählt) · Maurice · folgen/FOLGEN_LOG.md
