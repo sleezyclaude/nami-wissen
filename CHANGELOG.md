@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 20.12.2026 · F32 Knopfzellen verworfen, neue F32 Karton + F33 Silvester-Plan gebaut; ab F33 Silvester-Look statt Weihnachtsdeko; Hooks müssen Problem-Löser/Tipp sein · Maurice · regeln/01, regeln/02, folgen/FOLGEN_LOG.md
 - 20.12.2026 · Keine Quellen-Einblendung im Video (ab F29, F29-F32 nachgebessert); beim Erklären Nami mittig + ganz im Bild statt unten in der Ecke (F31 nachgebessert) · Maurice · regeln/02, regeln/06, regeln/00
 - 20.12.2026 · Keine eigenen TikTok-Fassungen mehr, eine Datei für alle Plattformen (lange Fassungen F25/F26 floppten, F24 normal viral) · Maurice · regeln/10_posting-plattformen-monetarisierung.md
 - 19.12.2026 · F31 Weihnachtsbesuch + F32 Gefahren unterm Baum gebaut (letzte Weihnachtsfolgen, Release 24./25.12.) · Maurice-Auftrag · folgen/FOLGEN_LOG.md
