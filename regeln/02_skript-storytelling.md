@@ -23,6 +23,7 @@ Volltexte: `quellen/storytelling/nami_storytelling_standard.md` (12 Antworten + 
 ## Fakten
 - Fakten mit Quelle in SCRIPT.md belegen; Nicht-Belegtes als Namis Sicht/Instinkt formulieren (z. B. Rudel-Wächter F22).
 - Quellen klein im Video einblenden war früher Regel (28.11.); heute nur im SCRIPT.md + Caption, Bild bleibt clean.
+- **20.12.2026 (Maurice): Keine Quellen-Einblendung mehr im Video (ab F29, auch rückwirkend F29-F32 entfernt).** Die Zeile unten links blockiert die Beschreibung der Plattform. Quellen stehen nur in der Beschreibung (YOUTUBE.md/TEXTE_OPTIMIERT.md) und im SCRIPT.md.
 - Figuren/Details der Geschichte müssen stimmen (Rasse, Anzahl, Zustand).
 
 ## Ältere Lehren (noch gültig)
