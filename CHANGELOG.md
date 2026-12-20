@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 20.12.2026 · Beschreibungen formatieren (Absätze, Leerzeilen, Schritte je Zeile, Hashtags letzte Zeile) + vidIQ-Keywords · Maurice · content-intelligence/DESCRIPTION_RULES.md, regeln/10
 - 20.12.2026 · Eigene TikTok-Fassungen verworfen, alle Plattformen gleiche Datei (F24 normal 89k vs. F25/F26 lang 1-2k) · Maurice · regeln/12_tiktok-fassungen.md, 00
 - 17.12.2026 · F25/F26 TikTok v2 mit härterem ersten Satz (Maurice: nur F25+F26), F27/F28 bleiben · Maurice · FOLGEN_LOG
 - 17.12.2026 · TikTok-Fassungen F25-F28 gebaut (T1-T11), Ablage videos/NN-*/tiktok/ · Claude · TikTok

@@ -1,6 +1,68 @@
 # DESCRIPTION_RULES – Beschreibungen und Captions
 
-Stand 17.12.2026.
+Stand 20.12.2026 (Formatierung ergänzt).
+
+## FORMATIERUNG (Regel Maurice 20.12.2026)
+Maurice 20.12.: „du sollst ab jetzt drauf achten bei allen beschreibungen sie richtig zu formatieren … abstände zwischen absätzen. key words für die suche.“ Gilt für alle Plattformen und für den Upload-Agent.
+- **Erste Zeile = Suchbegriff + Hook**, als eigener Absatz.
+- **Leerzeile zwischen allen Absätzen**, je Absatz 1–2 kurze Sätze.
+- „So hilfst du:“ → **jeder Schritt (1., 2., 3.) in eigener Zeile**.
+- **Hashtags in eigener letzter Zeile.**
+- Höchstens **1 Emoji pro Absatz**.
+- Jedes Keyword **natürlich und höchstens 2× pro Beschreibung** (keine Keyword-Listen).
+- Nach dem Eintippen in der **Vorschau prüfen, ob die Leerzeilen stehen geblieben sind**.
+- **Keywords laut vidIQ (20.12., Score):** stark „Hunde“ (74), „Shiba Inu“ (70), „Hundetraining“ (59) → natürlich in jede YouTube-Beschreibung einbauen. Schwach „Hundeerziehung“ (24), „Hund Tipps“ (26), „Hundewissen“ (27), „Hund Verhalten“ (30), „Hund bellt“ (31), „Hund schnüffelt“ (34) → nur als Thema, nicht als Such-Keyword.
+
+### Vorlage YouTube
+```
+Dein Hund bellt, wenn es klingelt? Das steckt wirklich dahinter.
+
+Für Hunde ist die Klingel ein Alarm. Shiba Inu Nami erklärt, warum Schimpfen alles schlimmer macht.
+
+So hilfst du:
+1. …
+2. …
+3. …
+
+Welcher Moment bringt deinen Hund am meisten aus der Ruhe?
+
+Teil X der Serie „Nami hilft“.
+
+Quellen: …
+
+#hundetraining #hunde #namihilft #shorts
+```
+
+### Vorlage TikTok
+```
+Wenn dein Hund bei der Klingel ausrastet 🔔
+
+So wird's leiser, in 3 Schritten.
+
+Wie reagiert deiner?
+
+#hundemama #hundeleben #namihilft
+```
+
+### Vorlage Instagram
+```
+Dein Hund rastet bei der Klingel aus? 🔔
+
+Schick das jemandem, dessen Hund das auch macht.
+
+Wie ist es bei dir?
+
+#hunde #namihilft
+```
+
+### Vorlage Facebook
+```
+Dein Hund rastet bei der Klingel aus?
+
+Nami erklärt, was wirklich hilft.
+
+#hunde #namihilft
+```
 
 ## YouTube Shorts (Beschreibung)
 Aufbau (max. ~600 Zeichen + Quellen):
