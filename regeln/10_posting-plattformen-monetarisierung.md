@@ -38,3 +38,6 @@
 ## Uploadzeiten ab 21.12.2026 (Maurice, nach Aktivitätsanalyse 20.12.)
 - YouTube: Mo-Fr 13:00, Sa/So 10:00 (Heatmap: wochentags aktiv erst ab 13 Uhr, Wochenende ab 9 Uhr).
 - Instagram: 12:00. TikTok: Test läuft weiter (als Nächstes 09:00 und 19:00), dann festlegen. Facebook: unverändert.
+
+### YouTube zurück auf 10:00 (21.12.2026, Maurice)
+Nach dem ersten 13:00-Start (F28) will Maurice YouTube wieder um 10:00: "das lief deutlich besser". Gilt ab F29 (22.12.).

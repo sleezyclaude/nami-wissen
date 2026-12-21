@@ -18,3 +18,4 @@ Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) 
 - 17.12.2026 · Multi-Channel Analytics & Growth System: neues Dashboard, analytics_memory.md (Video-DB + Learning Log), Faktor = Aufrufe ÷ Plattform-Median, Status-Schwellen 1,5/0,7 · Maurice · analytics/
 - 16.12.2026 · Projektordner aufgeräumt (4,4 → 3,1 GB): 3D nach archiv/3d-projekt-b, alte Pipeline nach archiv/alte-pipeline, alte Fassungen F10-F22 gelöscht, F21/F22 Hauptvideo = gepostete Fassung · Maurice OK · –
 - 16.12.2026 · Repo angelegt aus Projekt-Gedächtnis (27 Notizen), Studio-Checkliste v1.2 + Upgrade-Standard, Storytelling-/Pausen-Standard, Thumbnail-Stil, IG-Audit, Statistik · Claude · alle
+- 2026-12-21: YouTube-Uploadzeit wieder 10:00 ab F29 (Maurice)
