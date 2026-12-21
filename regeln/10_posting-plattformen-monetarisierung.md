@@ -40,4 +40,4 @@
 - Instagram: 12:00. TikTok: Test läuft weiter (als Nächstes 09:00 und 19:00), dann festlegen. Facebook: unverändert.
 
 ### YouTube zurück auf 10:00 (21.12.2026, Maurice)
-Nach dem ersten 13:00-Start (F28) will Maurice YouTube wieder um 10:00: "das lief deutlich besser". Gilt ab F29 (22.12.).
+Nach dem ersten 13:00-Start (F28) will Maurice YouTube wieder um 10:00: "das lief deutlich besser". Gilt ab F29 (22.12.) für alle Folgen, täglich 10:00 (Nachtrag Maurice 23:38).
