@@ -187,3 +187,8 @@ Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst
 - **TikTok** (Follower-Aktivität, 244 Follower, 99,6 % For You → wenig aussagekräftig): Do/Fr kleiner Morgen-Peak 7 Uhr, Anstieg ab 12, Plateau 14-21, Spitze 19-21 Uhr. Sa Spitze 12 Uhr, hoch bis 21 Uhr. Test-Ergebnisse 24 h: 09:00 F24 ~44K (Ausreißer/Thema), 12:00 F25 ~1,15K, 07:00 F26 ~2,1K, 11:00 F27 ~0,76K, alt 18:00 Median 680.
 - **Instagram**: keine Aktivitätsgrafik; empirisch 12:00 (F23 25K, F24 18,7K, F25 6,4K, F26 7,7K) ≫ 19:00 früher ~1,3K.
 - Empfehlung 20.12.: YT Mo-Fr 13:00, Sa/So 10:00; IG 12:00 bleibt; TikTok noch offen (Test 09:00 + 19:00 wiederholen), FB egal.
+
+### Update 2026-12-21 22:45
+- YT 1.084 Abos (+104, 1.000 geknackt), 164,5K Aufrufe/48 h. F28 Schnüffeln (erster 13:00-Start): 25,7K in 9,7 h, Ø 75 %, 713 Likes (F27 10:00-Start: 54K in 13 h). F24 zweite Welle zu Silvester: 199K (+52K/48 h).
+- TT 245 Follower; F28 1.107 in 9,7 h (13:00) = besser als F27 11:00 (779). F24 90K Stillstand. F29 auf TikTok für 08:00 geplant (nicht 09:00).
+- IG 116 Follower; F28 3.783 in 10,7 h, 24 Shares. F26 7.839, F27 2.550. FB je ~150-215.
