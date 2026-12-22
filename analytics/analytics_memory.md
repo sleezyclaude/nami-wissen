@@ -196,4 +196,4 @@ Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst
 ### Prognose 3 Monate YouTube (22.12. 16:10, Maurice gefragt)
 Basis: 28 T 611,6K Aufrufe, +1.105 Abos (1,8/1.000), 48 h 149,5K, gesamt 1.156. F29 15,3K/6 h, 86 %.
 Konservativ ~3 Mio. Aufrufe bis 22.03., ~3.500 Abos · Basis ~5 Mio., ~7.500 Abos (Ende Jan ~3.500, Ende Feb ~5.500) · Optimistisch ~9 Mio., ~15.000 Abos.
-Stufe 1 (3 Mio./90 T) Mitte/Ende Jan in allen Szenarien; voll-YPP (20 Mio./90 T ab 01.02.) in keinem.
+Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang Feb, konservativ ~Ende Feb (KORRIGIERT, erst falsch "alle Jan"); voll-YPP (20 Mio./90 T ab 01.02.) in keinem.
