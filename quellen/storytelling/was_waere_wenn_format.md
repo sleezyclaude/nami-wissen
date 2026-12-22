@@ -1,5 +1,5 @@
 # „Was wäre wenn“-Format: TikTok-Analyse (22.12.2026)
-Status: Recherche auf Maurices Wunsch, Umsetzung wird noch besprochen (Ton, Thema, Takt). Noch KEINE Regel.
+Status: Recherche auf Maurices Wunsch. **22.12. Maurice: erste Folge = „Was wäre, wenn dein Hund an Silvester wegläuft“**, Sprünge erste Stunde, ein Tag, eine Woche; emotional und spannend, wahr, leicht übertrieben. **Nami erzählt dabei spannend, „nicht so wie beim Erklären“.** Musik nach den besten Videos des Formats. Skript: videos/34-nami-silvester-weg/SCRIPT.md (Projektordner). Takt der Reihe noch offen.
 Bericht mit Tabellen, Links und Skriptentwurf: https://claude.ai/artifact/2PNgWYk5iqLWu7AXzCcD5U
 
 Basis: 838 Videos aus 10 Suchen, 363 Sprechtexte, 115 echte „Was wäre wenn“-Skripte (75 über 100k, 77 deutsch), 8 Bild für Bild. Typen von Claude eingeteilt; Suche zeigt vor allem Gewinner; keine Retention fremder Videos.
@@ -20,3 +20,11 @@ Hunde-Versionen (simulated51, what.if.animals.e, über 100k): 11-23 % Likes.
 
 ## Vorschlag (offen)
 38-45 s, 3 Testfolgen neben „Nami hilft“. Themen: Namis Traum · einen Tag lang Nami sein · Menschen begrüßen sich wie Hunde · was Nami hinter der Tür macht · 30 Tage überall schnüffeln.
+
+## Musik der Vorbilder (22.12., 15 Videos gemessen + Nami F24 zum Vergleich)
+Methode: Tonspur im Browser gemessen (Stimme = 90. Perzentil, Musik = 8. Perzentil der Lautstärke). Näherung, Effekte zählen mit.
+- Musik liegt im Mittel nur ~14 dB unter der Stimme (Spanne 7-23), bei Nami F24 25 dB. Musik ist dort also deutlich hörbarer.
+- Kaum ein messbarer Schlag: Klangteppich statt Beat. Die spannenden (simulator_universe 31 Mio. mit „Black Star“ von Lustmord, then.what, dottpov, tagnull) haben 51-86 % der Energie unter ~130 Hz: tiefes, dunkles Brummen.
+- Hunde-/Gefühlsvideos (what.if.animals.e, simulated51, kopfkino.du) liegen mehr in der Mitte (klavierähnliche Lage), oft Dur oder wechselnd.
+- Mehrere nehmen den Ton in der zweiten Hälfte kurz stark zurück (Loch von 5-15 dB).
+- Folgerung für Nami: dunkler Teppich + Herzschlag, an der Wende fast still, dann warmes Klavier. Musik ~14 dB statt 20 dB unter der Stimme (Test, nur dieses Format).
