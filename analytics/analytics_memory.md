@@ -192,3 +192,8 @@ Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst
 - YT 1.084 Abos (+104, 1.000 geknackt), 164,5K Aufrufe/48 h. F28 Schnüffeln (erster 13:00-Start): 25,7K in 9,7 h, Ø 75 %, 713 Likes (F27 10:00-Start: 54K in 13 h). F24 zweite Welle zu Silvester: 199K (+52K/48 h).
 - TT 245 Follower; F28 1.107 in 9,7 h (13:00) = besser als F27 11:00 (779). F24 90K Stillstand. F29 auf TikTok für 08:00 geplant (nicht 09:00).
 - IG 116 Follower; F28 3.783 in 10,7 h, 24 Shares. F26 7.839, F27 2.550. FB je ~150-215.
+
+### Prognose 3 Monate YouTube (22.12. 16:10, Maurice gefragt)
+Basis: 28 T 611,6K Aufrufe, +1.105 Abos (1,8/1.000), 48 h 149,5K, gesamt 1.156. F29 15,3K/6 h, 86 %.
+Konservativ ~3 Mio. Aufrufe bis 22.03., ~3.500 Abos · Basis ~5 Mio., ~7.500 Abos (Ende Jan ~3.500, Ende Feb ~5.500) · Optimistisch ~9 Mio., ~15.000 Abos.
+Stufe 1 (3 Mio./90 T) Mitte/Ende Jan in allen Szenarien; voll-YPP (20 Mio./90 T ab 01.02.) in keinem.
