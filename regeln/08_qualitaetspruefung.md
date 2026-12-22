@@ -14,3 +14,5 @@ Volltexte: `quellen/studio/CHECKLISTE_2D.md` (Abschnitt H + „Fehler, die nie w
 
 ## Typische Fehler, die Maurice bemerkt hat (nie wieder)
 Untertitel auf Mund/Gesicht/Körper · Text über den Bildrand · doppelter Text oben/unten · Blume springt (flip) · Kopf vom Körper getrennt · Objekt läuft durch Nami · Ton driftet · eingefrorene Frames vor Schnitten · Kamerakreisen · Woosh/Grillen · Nebenfigur verschwindet im Hintergrund · Pfoten schweben/rutschen · Pose springt · leere Kulisse · ruhiger Anfang ohne Action · gleichförmige Totalen mit kleinen Figuren · Gesagtes nicht gezeigt · Details zu klein fürs Handy · Emotionen nur in den Augen · Nami als Standbild beim Zoom · Knochen im Auge statt auf der Decke (Platzierung prüfen).
+
+- **Selbst auf Fehler prüfen, bevor Maurice sie findet (22.12.2026, Maurice zu F34):** Neben Bildfehlern auch Inhalt (ist der Tipp sinnvoll?) und Anschluss prüfen: Leine, Halstuch, Kleidung, Requisiten müssen über alle Szenen gleich bleiben. In F34 verschwand die Leine nach dem Wald, das Halstuch fehlte in Pose „sneak“ (Kopf verdeckt es, dafür „walk“ nehmen).
