@@ -28,3 +28,10 @@ Methode: Tonspur im Browser gemessen (Stimme = 90. Perzentil, Musik = 8. Perzent
 - Hunde-/Gefühlsvideos (what.if.animals.e, simulated51, kopfkino.du) liegen mehr in der Mitte (klavierähnliche Lage), oft Dur oder wechselnd.
 - Mehrere nehmen den Ton in der zweiten Hälfte kurz stark zurück (Loch von 5-15 dB).
 - Folgerung für Nami: dunkler Teppich + Herzschlag, an der Wende fast still, dann warmes Klavier. Musik ~14 dB statt 20 dB unter der Stimme (Test, nur dieses Format).
+
+## Umsetzung F34 (22.12.2026, Video)
+- Maurice 22.12. 16:30: „machs noch viel spannender, ,kein essen' ich habe hunger … wirklich dramatisch“, neue Renn-Szene, volle Animationsqualität.
+- Muster: Sätze mit 2-5 Wörtern, ein Körpergefühl je Stufe (Kälte, Hunger, wunde Pfoten), Zeitkarte mit Herzschlag statt Untertitel, fast Stille am Wendepunkt („Du setzt dich hin“), dann Klavier.
+- Stimme: Eleven v4 mit Regie-Tags je Absatz (whispers, panicked, shivering, exhausted). TEMPO 1,12, Pausen 0,15-0,95 s.
+- Musik: mittenbetonte Streicher (Bassanteil 3 %), rund 15 dB unter der Stimme. Reiner Bass-Drone war am Handy unhörbar.
+- Technik: Mischung vor dem Limiter als Float schreiben, sonst übersteuert die Stimme.

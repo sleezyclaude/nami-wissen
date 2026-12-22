@@ -77,6 +77,7 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 ## 7. Cover-Log (neueste oben; CTR erst ab ≥ 500 Impressionen)
 | Folge | Datum | Format | Text | Grund | Kontrast/Unruhe | CTR (Impr.) |
 |---|---|---|---|---|---|---|
+| F34 | 22.12. | S Situation | KOMM ZURÜCK! (Alt.: BIST DU DAS? N Auge) | lila-rosa Schnee | 0,23 / 0,19 (knapp über 0,18) | offen |
 | F28 | 17.12. | Z Zahl + N Nah | 89 MIO. RIECHZELLEN (Alt.: WER RIECHT MEHR? Nasen-Vergleich) | hell-lila Schnee | 0,26 / 0,18 | offen |
 | F29 | 18.12. | S Situation | GIFT AM BAUM? (Alt.: KEIN KEKS! N Nah) | blau Nacht-Wohnzimmer | 0,22 / 0,15 | offen |
 | F30 | 19.12. | O Objekt | NIE DEN KNOCHEN! (Alt.: OMA, NEIN! S Situation) | Tisch-Makro rot-weiß + blauer Grund | 0,21 / 0,17 | offen |

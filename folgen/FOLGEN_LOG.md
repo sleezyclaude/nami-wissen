@@ -37,6 +37,7 @@ Ordner jeweils `/mnt/project-files/videos/NN-name/` (Hauptdatei = mp4 ohne Versi
 | 32 | 3 Gefahren unterm Baum | Countdown 3-2-1 wie F29, Upgrade-Stil, Weihnachtslook, Karton-Pointe | 19.12. | VERWORFEN 20.12. (Maurice), archiviert in archiv/verworfen/32-knopfzellen-verworfen | 38,3 s; Weihnachtsstern → Schoko im Geschenkpapier → Knopfzellen; harte SFX tiefpassen, erste 10 s nie ohne Nami |
 | 32 | Karton ist das beste Geschenk (Schnüffelkarton) | Problem-Lösung, Hook „Überdreht? Gib mir den Karton“ (Maurice-Wahl), Upgrade-Stil, Weihnachtslook, Plüschente als teures Geschenk | 20.12. | Note 8,2, für Fr 25.12., wartet auf Feedback | 35,1 s; videos/32-nami-karton, Mac Folgen/32-karton |
 | 33 | Silvester-Plan 5 Tage vorher | 3 Tipps (Geräusch-Training, Höhle, Chip) + Tierarzt, erster Silvester-Look, Musik A1 | 20.12. | Note 8,2, für Sa 26.12., wartet auf Feedback | 34,6 s; videos/33-nami-silvesterplan, Mac Folgen/33-silvesterplan |
+| 34 | Was wäre, wenn ich dir an Silvester weglaufe? | **„Was wäre wenn“ Folge 1**, Ich-Erzählung (Stunde/Tag/Woche), Spannungsmusik, Renn-Szenen | 22.12. | Note 8,3, Vorschlag So 27.12., wartet auf Feedback | 46,2 s; videos/34-nami-silvester-weg, Mac Folgen/34-silvester-weg; Restprobleme: länger als 42 s, 6,9 Schnitte/10 s, Frau steht in „rennst mir nicht nach“ sehr ruhig |
 
 ## Wochenplan / Serie „Nami hilft“
 F23-F27 = Teil 1-5 (16.-20.12.), Skripte im Doc https://claude.ai/artifact/3eyiHixaVS55BsX1erxzfM. Maurice lässt die alten Folgen ab F24 nacheinander im Upgrade-Stil neu schneiden (gleiche Stimme/Schnitte, neues Bild).
