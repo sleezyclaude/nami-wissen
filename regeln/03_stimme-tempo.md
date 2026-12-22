@@ -18,3 +18,5 @@
 - Mund aus echter Stimm-Lautstärke/Wortzeiten, nicht Sinus. Voiceover-Momente (Nami nicht im Bild) ohne Mund.
 
 - **Anfang nie flüstern (22.12.2026, Maurice zu F34):** „der Anfang auch nicht flüstern, das hält keine Leute.“ Die ersten ~5 s immer mit voller, dringender Stimme. Leise nur später und sparsam, an der Wende.
+
+- **ElevenLabs-Kosten (Maurice, 22.12.2026):** „nicht mit ElevenLabs, das kostet massiv Tokens“. Vor weiteren Erzeugungen kurz fragen und die Credits nennen; nur einzelne Sätze neu sprechen statt der ganzen Folge.

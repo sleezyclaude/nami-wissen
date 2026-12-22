@@ -37,3 +37,5 @@ Volltexte: `quellen/storytelling/nami_storytelling_standard.md` (12 Antworten + 
 
 - **Zeitsprünge ohne gleiche Zahl (22.12.2026, Maurice zu F34):** Nicht „1 Stunde“ und dann „1 Tag“ (zweimal die 1), sondern „24 Stunden“. Zahlen auf Zeitkarten müssen sich sofort unterscheiden.
 - **Keine lebensfremden Tipps (22.12.2026, Maurice zu F34):** „Zwei Leinen an Silvester“ ist Quatsch. Der Tipp muss zu dem passen, was Hundehalter wirklich tun: um Mitternacht zusammen drinbleiben.
+
+- **Schluss (Maurice, 22.12.2026):** Kein abgebrochener letzter Satz ohne Übergang. Satz zu Ende sprechen und das Bild sichtbar in den Anfang führen (F34: Rakete, Knall, Blitz, Nami rennt in Frame 0).
