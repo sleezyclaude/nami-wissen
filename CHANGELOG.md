@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 22.12.2026 · Neues Format „Was wäre wenn“ recherchiert (838 TikToks, 115 Skripte), Umsetzung noch offen · Maurice-Auftrag/Daten · quellen/storytelling/was_waere_wenn_format.md
 - 20.12.2026 · Uploadzeiten: YouTube Mo-Fr 13:00, Sa/So 10:00; IG 12:00; TikTok-Test weiter (9/19 Uhr) · Maurice nach Aktivitätsanalyse · regeln/10_posting-plattformen-monetarisierung.md
 - 20.12.2026 · Tierarzt nicht in jeder Folge erwähnen, nur wenn nötig und konkret; F33-Satz geändert, F32-Karton neu gezeichnet · Maurice · regeln/02
 - 20.12.2026 · Angepinnter Kommentar: Upload-Agent setzt ihn auf Kommando selbst auf allen Plattformen (TikTok anpinnen nur in der App) · Maurice · regeln/10
