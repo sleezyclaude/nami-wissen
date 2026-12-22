@@ -11,7 +11,7 @@ Stand 16.12.2026. Details und Herkunft in den Themen-Dateien.
 7. Posten nur mit Maurices OK im Chat.
 
 ## Nami
-8. Shiba-Inu-**Hündin**, immer „sie/ihr“. Design nie ändern (Identity Lock, `studio/lib/dog.ts`, `identity_check.sh` = OK). Keine Haare auf dem Kopf, Knick-Ohr rechts, Blume am Ohr (Front: Blume links im Bild), türkises Halstuch. Kopf nie vom Körper getrennt. **Nie `flip` bei Front-/Liegeposen** (Kamera spiegeln).
+8. Shiba-Inu-**Hündin**, immer „sie/ihr“. Von der Seite nur die neue Ansicht seit 22.12. (beide Augen sichtbar, kurze runde Beine, Po bündig, regeln/04). Design nie ändern (Identity Lock, `studio/lib/dog.ts`, `identity_check.sh` = OK). Keine Haare auf dem Kopf, Knick-Ohr rechts, Blume am Ohr (Front: Blume links im Bild), türkises Halstuch. Kopf nie vom Körper getrennt. **Nie `flip` bei Front-/Liegeposen** (Kamera spiegeln).
 9. Nami ist Host und erzählt jede Folge selbst, spricht sichtbar mit Lippensync. Stimme ElevenLabs `XtxuRNfvtd45OyWcp5jr`, Eleven v4, Zahlen ausschreiben.
 
 ## Inhalt
