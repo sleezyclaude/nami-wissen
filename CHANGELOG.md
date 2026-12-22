@@ -1,7 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
-- 22.12.2026 · F34-Feedback: Anfang nie flüstern, keine doppelte Zahl bei Zeitsprüngen (24 Stunden statt 1 Tag), keine lebensfremden Tipps (zwei Leinen), Anschlussfehler selbst prüfen; F34 v2 in Arbeit · Maurice · regeln/02, regeln/03, regeln/08, folgen/FOLGEN_LOG.md
+- 22.12.2026 · F34-Feedback: Anfang nie flüstern, keine doppelte Zahl bei Zeitsprüngen (24 Stunden statt 1 Tag), keine lebensfremden Tipps (zwei Leinen), Anschlussfehler selbst prüfen; F34 Fassung 2 gebaut · Maurice · regeln/02, regeln/03, regeln/08, folgen/FOLGEN_LOG.md
 - 22.12.2026 · „Was wäre wenn“ soll wirklich dramatisch sein: kurze Gefühlssätze („Kein Essen. Ich habe Hunger.“), eigene Renn-Szene, aufwendigste Animation; F34 als Video gebaut · Maurice · quellen/storytelling/was_waere_wenn_format.md, folgen/FOLGEN_LOG.md
 - 22.12.2026 · „Was wäre wenn“ Folge 1 = Hund läuft an Silvester weg (Stunde/Tag/Woche); Nami erzählt spannend statt zu erklären; Musik-Messung der Vorbilder · Maurice/Daten · quellen/storytelling/was_waere_wenn_format.md
 - 22.12.2026 · Neues Format „Was wäre wenn“ recherchiert (838 TikToks, 115 Skripte), Umsetzung noch offen · Maurice-Auftrag/Daten · quellen/storytelling/was_waere_wenn_format.md

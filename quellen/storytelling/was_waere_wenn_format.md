@@ -33,5 +33,7 @@ Methode: Tonspur im Browser gemessen (Stimme = 90. Perzentil, Musik = 8. Perzent
 - Maurice 22.12. 16:30: „machs noch viel spannender, ,kein essen' ich habe hunger … wirklich dramatisch“, neue Renn-Szene, volle Animationsqualität.
 - Muster: Sätze mit 2-5 Wörtern, ein Körpergefühl je Stufe (Kälte, Hunger, wunde Pfoten), Zeitkarte mit Herzschlag statt Untertitel, fast Stille am Wendepunkt („Du setzt dich hin“), dann Klavier.
 - Stimme: Eleven v4 mit Regie-Tags je Absatz (whispers, panicked, shivering, exhausted). TEMPO 1,12, Pausen 0,15-0,95 s.
+- Fassung 2 (22.12. abends, Maurices Feedback): Regie-Tag am Anfang „urgent, loud and clear, full voice“ statt „whispers“. Prüfen: stimmhafter Anteil im Hook (jetzt 66 %, geflüstert waren es 2-9 %). Zeitkarten 1 Stunde / 24 Stunden / 7 Tage. Schlusstipp: um Mitternacht drinbleiben.
+- Prüfen am fertigen Video: Arme zählen (Umarmung hatte drei), Leine in jeder Einstellung nach dem Weglaufen, Halstuch, Bildränder.
 - Musik: mittenbetonte Streicher (Bassanteil 3 %), rund 15 dB unter der Stimme. Reiner Bass-Drone war am Handy unhörbar.
 - Technik: Mischung vor dem Limiter als Float schreiben, sonst übersteuert die Stimme.
