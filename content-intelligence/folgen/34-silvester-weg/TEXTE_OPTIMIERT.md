@@ -14,7 +14,7 @@ Erstellt 22.12.2026 nach `CONTENT_INTELLIGENCE/MASTER_CONTENT_RULES.md` v1 und d
 3. Dein Hund läuft an Silvester weg. Das passiert in 7 Tagen 🎆
 4. Ein Knall an Silvester, und dein Hund rennt 🎆
 
-Warum: „Was wäre wenn“ ist das Format, 50 Zeichen, „Hund“ und „Silvester“ stehen im Titel. In der YouTube-Suche am 22.12. (25 Treffer) gab es keinen gleichen Titel. Variante 2 ähnelt „Hund an Silvester weggelaufen? Das zählt in der ersten Stunde.“ und verspricht eher eine Anleitung als eine Geschichte.
+Warum: „Was wäre wenn“ ist das Format, 49 Zeichen, „Hund“ und „Silvester“ stehen im Titel. In der YouTube-Suche am 22.12. (25 Treffer) gab es keinen gleichen Titel. Variante 2 ähnelt „Hund an Silvester weggelaufen? Das zählt in der ersten Stunde.“ und verspricht eher eine Anleitung als eine Geschichte.
 
 ## YouTube Shorts (10 Uhr)
 **Titel:** Was wäre, wenn dein Hund an Silvester wegläuft? 🎆
