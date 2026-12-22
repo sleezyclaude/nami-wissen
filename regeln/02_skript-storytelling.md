@@ -34,3 +34,6 @@ Volltexte: `quellen/storytelling/nami_storytelling_standard.md` (12 Antworten + 
 
 - **Hook = Problem-Löser/Tipp (20.12.2026, Maurice):** Der erste Satz muss ein Problem ansprechen und die Lösung versprechen, wie F24-F27 (z. B. „Bin ich an Weihnachten total überdreht? Dann gib mir den Karton.“). Kein reiner Gefahren-Countdown ohne Tipp-Versprechen (F32 Knopfzellen deshalb verworfen).
 - **Tierarzt nicht in jeder Folge (20.12.2026, Maurice):** „Ruf den Tierarzt an“ nicht als Standard-Schluss einbauen, das nervt. Nur wenn es wirklich zum Thema gehört, dann konkret formulieren (z. B. F33: „Frag beim Tierarzt nach einem beruhigenden Mittel“, falls die Panik zu groß ist).
+
+- **Zeitsprünge ohne gleiche Zahl (22.12.2026, Maurice zu F34):** Nicht „1 Stunde“ und dann „1 Tag“ (zweimal die 1), sondern „24 Stunden“. Zahlen auf Zeitkarten müssen sich sofort unterscheiden.
+- **Keine lebensfremden Tipps (22.12.2026, Maurice zu F34):** „Zwei Leinen an Silvester“ ist Quatsch. Der Tipp muss zu dem passen, was Hundehalter wirklich tun: um Mitternacht zusammen drinbleiben.

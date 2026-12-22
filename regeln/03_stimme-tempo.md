@@ -16,3 +16,5 @@
 - ElevenLabs-/Scribe-Wortzeiten liegen ~0,1-0,3 s zu spät und enthalten [Tags] → filtern, OFF abziehen, Zeilenschnitte auf echte Stillen schnappen.
 - Pausen nur in echte Stille einfügen (sonst zerhackte Wörter).
 - Mund aus echter Stimm-Lautstärke/Wortzeiten, nicht Sinus. Voiceover-Momente (Nami nicht im Bild) ohne Mund.
+
+- **Anfang nie flüstern (22.12.2026, Maurice zu F34):** „der Anfang auch nicht flüstern, das hält keine Leute.“ Die ersten ~5 s immer mit voller, dringender Stimme. Leise nur später und sparsam, an der Wende.
