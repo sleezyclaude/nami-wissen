@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 22.12.2026 · Cover: Hintergrund immer die Umgebung der Folge statt Farbfläche, Requisiten in passender Größe; F35-Cover neu · Maurice · regeln/09
 - 22.12.2026 · F35 Ohrenschützer an Silvester gebaut (Problem-Lösung, Vorschlag Mo 28.12.), Texte und Cover-Log · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/35-ohrenschuetzer/, regeln/09
 - 22.12.2026 · F32 Karton, F33 und F34 optimierte Texte (TEXTE_OPTIMIERT.md), F34 Release So 27.12. von Maurice freigegeben · Maurice/Claude · content-intelligence/folgen/
 - 22.12.2026 · Neue Seitenansicht von Nami (stehen, laufen, rennen, liegen) als Standard für alle neuen Folgen; Loop-Schluss braucht einen echten Übergang, kein abgebrochener Satz; F34 Fassung 3 · Maurice · regeln/00, regeln/02, regeln/04, folgen/FOLGEN_LOG.md

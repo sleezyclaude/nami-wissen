@@ -46,7 +46,8 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
    - **G Gesicht**: Riesen-Gesicht mit Schreck/Angst/Traurig + Auslöser + roter Ring (bisheriger Clickbait-Stil, höchstens jedes 3. Cover).
    - **N Nah/Innen**: extreme Nähe (Nase, Pfote, Auge) oder Blick in Namis Kopf (Kopf-Welt aus dem Upgrade-Stil).
 4. **Text**: max. 3 Wörter, Fredoka 700 gelb `#ffd23f` mit dunkler Kontur `#261724` (Marke). Lieber Frage/Ansprache („WER RIECHT MEHR?“, „DEIN FEHLER!“) oder Zahl statt Thema-Beschreibung. Nie den Videotitel wiederholen.
-5. **Grund**: hell bis mittelhell, kühl (blau/türkis/lila) hinter warmer Nami. Dunkles Kopfband nur, wenn der Hintergrund dort unruhig ist. Pro Folge andere Grundfarbe als die 2 Cover davor.
+5. **Umgebung statt Farbfläche (Maurice 22.12.2026, F35):** Hintergrund ist die Umgebung aus der Folge (Zimmer, Straße), kein leerer Farbverlauf. Requisiten in glaubwürdiger Größe zu Nami, sie müssen am Kopf anliegen.
+   **Grund**: hell bis mittelhell, kühl (blau/türkis/lila) hinter warmer Nami. Dunkles Kopfband nur, wenn der Hintergrund dort unruhig ist. Pro Folge andere Grundfarbe als die 2 Cover davor.
 6. **Marke**: Nami (immer aus dog.ts, nie KI-Bild), Blume am Ohr sichtbar, gleiche Schrift. **Keine Logo-Blume unten links (Maurice 17.12.: „muss nicht sein“).** Knick-Ohr im Standbild fold 0.
 7. **Emotion**: nur Freude/Staunen/Schreck/Angst/Traurig (bei 108 px lesbar). Bei Angst/Schreck kein lächelnder Mund.
 8. **Zonen**: Text und Hauptmotiv in y 285-1635 (IG 3:4 / 4:5), Text bevorzugt oben (y 330-600), darf aber tiefer stehen, wenn oben das Motiv ist; Text-Box x 150-930, nichts Wichtiges unter y 1700 (YT-Leiste). 2160×3840 + 1080×1920 JPG.
@@ -77,7 +78,7 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 ## 7. Cover-Log (neueste oben; CTR erst ab ≥ 500 Impressionen)
 | Folge | Datum | Format | Text | Grund | Kontrast/Unruhe | CTR (Impr.) |
 |---|---|---|---|---|---|---|
-| F35 | 22.12. | G Gesicht | HILFT DAS? (Alt.: NICHT SO! S Situation) | türkis | 0,24 / 0,19 (knapp über 0,18) | offen |
+| F35 | 22.12. | S Situation (Fassung 2) | HILFT DAS? (Alt.: NICHT SO!) | Silvester-Wohnzimmer mit Feuerwerk, lila | 0,24 / 0,20 (über 0,18, weil Umgebung gewünscht) | offen |
 | F34 | 22.12. | S Situation | KOMM ZURÜCK! (Alt.: BIST DU DAS? N Auge) | lila-rosa Schnee | 0,23 / 0,19 (knapp über 0,18) | offen |
 | F28 | 17.12. | Z Zahl + N Nah | 89 MIO. RIECHZELLEN (Alt.: WER RIECHT MEHR? Nasen-Vergleich) | hell-lila Schnee | 0,26 / 0,18 | offen |
 | F29 | 18.12. | S Situation | GIFT AM BAUM? (Alt.: KEIN KEKS! N Nah) | blau Nacht-Wohnzimmer | 0,22 / 0,15 | offen |
