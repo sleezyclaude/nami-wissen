@@ -197,3 +197,9 @@ Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst
 Basis: 28 T 611,6K Aufrufe, +1.105 Abos (1,8/1.000), 48 h 149,5K, gesamt 1.156. F29 15,3K/6 h, 86 %.
 Konservativ ~3 Mio. Aufrufe bis 22.03., ~3.500 Abos · Basis ~5 Mio., ~7.500 Abos (Ende Jan ~3.500, Ende Feb ~5.500) · Optimistisch ~9 Mio., ~15.000 Abos.
 Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang Feb, konservativ ~Ende Feb (KORRIGIERT, erst falsch "alle Jan"); voll-YPP (20 Mio./90 T ab 01.02.) in keinem.
+
+### Update 2026-12-22 22:15
+- YT 1.292 Abos (+208 in 24 h, Rekord), 185K/48 h. F29 Weihnachtsbaum (10:00): 69K in 12,2 h, Ø 86 %, 1.283 Likes = bester Start seit F24. F28 (13:00) holte an Tag 2 nach: 51K. F24 211K.
+- 10:00 vs 13:00: F29 69K/12 h vs F28 27,6K/12 h, aber Thema F29 stärker → Hinweis, kein Beweis.
+- TT 247, F29 851/14 h (08:00) < F28 1.224 (13:00). IG F29 3.657/10 h, F28 4.995. FB unter 220.
+- Prognosen F30-F33 angehoben (prognosen.json erwartung).
