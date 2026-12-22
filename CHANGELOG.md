@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 22.12.2026 · F34 optimierte Texte (TEXTE_OPTIMIERT.md), Release So 27.12. von Maurice freigegeben · Maurice/Claude · content-intelligence/folgen/34-silvester-weg
 - 22.12.2026 · Neue Seitenansicht von Nami (stehen, laufen, rennen, liegen) als Standard für alle neuen Folgen; Loop-Schluss braucht einen echten Übergang, kein abgebrochener Satz; F34 Fassung 3 · Maurice · regeln/00, regeln/02, regeln/04, folgen/FOLGEN_LOG.md
 - 22.12.2026 · ElevenLabs sparsam: vor weiteren Erzeugungen erst fragen (F34: „nicht mit ElevenLabs, das kostet massiv Tokens“) · Maurice · regeln/03
 - 22.12.2026 · F34-Feedback: Anfang nie flüstern, keine doppelte Zahl bei Zeitsprüngen (24 Stunden statt 1 Tag), keine lebensfremden Tipps (zwei Leinen), Anschlussfehler selbst prüfen; F34 Fassung 2 gebaut · Maurice · regeln/02, regeln/03, regeln/08, folgen/FOLGEN_LOG.md
