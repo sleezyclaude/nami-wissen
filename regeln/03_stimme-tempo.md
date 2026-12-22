@@ -15,6 +15,7 @@
 - Samplerate! 44,1-kHz-Stimme in 48-kHz-Mix ohne Resampling → 8,8 % zu schnell, Drift bis 4 s (F12 v6). Immer resample_poly.
 - ElevenLabs-/Scribe-Wortzeiten liegen ~0,1-0,3 s zu spät und enthalten [Tags] → filtern, OFF abziehen, Zeilenschnitte auf echte Stillen schnappen.
 - Pausen nur in echte Stille einfügen (sonst zerhackte Wörter).
+- **Ton darf nie haken (22.12.2026, Maurice zu F35: „manchmal hackt der Ton“).** Ursache: Sätze wurden nach den Wortzeiten geschnitten, dadurch hing der erste Laut des nächsten Satzes (30-40 ms) am Satzende. Immer an der leisesten Stelle zwischen zwei Sätzen schneiden, weich ausblenden. Pflichtmessung vor Abgabe: keine kurzen Laute unter 60 ms, die allein in der Stille stehen. Endbegrenzer mit Vorausschau statt `alimiter` mit 2 ms, Musik nie plötzlich absenken. Skript: videos/35-nami-ohrenschuetzer/source/fixvoice.py + mix.py.
 - Mund aus echter Stimm-Lautstärke/Wortzeiten, nicht Sinus. Voiceover-Momente (Nami nicht im Bild) ohne Mund.
 
 - **Anfang nie flüstern (22.12.2026, Maurice zu F34):** „der Anfang auch nicht flüstern, das hält keine Leute.“ Die ersten ~5 s immer mit voller, dringender Stimme. Leise nur später und sparsam, an der Wende.
