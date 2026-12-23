@@ -203,3 +203,8 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - 10:00 vs 13:00: F29 69K/12 h vs F28 27,6K/12 h, aber Thema F29 stärker → Hinweis, kein Beweis.
 - TT 247, F29 851/14 h (08:00) < F28 1.224 (13:00). IG F29 3.657/10 h, F28 4.995. FB unter 220.
 - Prognosen F30-F33 angehoben (prognosen.json erwartung).
+
+### Update 2026-12-23 20:55
+- YT 1.621 Abos (+329 in 22 h, neuer Rekord), 337K/48 h. F29 164K nach 34 h (Ø 86 %) = 2. Hit nach F24. F30 Gänsebraten 30,6K/10,8 h, Ø 78 % (unter F29 69K/12 h, Erwartung 50-90K/24 h wackelt; F28 hat an Tag 2 verdoppelt).
+- TT 262 (+15); F30 4.534/~11 h um 10:00 = bester TT-Start seit F24. TT-Zeittest: 10-13 Uhr > 8 Uhr.
+- IG 125 (+9); F29 5.850, F30 2.131/9 h. FB F30 0 nach <2 h.
