@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 23.12.2026 · Dashboard täglich lückenlos abgleichen (YouTube, TikTok, Instagram, Facebook), nie Werte überschreiben, mit Tagesanalyse und Absprungpunkten · Maurice · analytics/growth/sync/ANLEITUNG.md
 - 22.12.2026 · Ton darf nie haken: Stimme an der leisesten Stelle schneiden, Pflichtmessung; F35 Fassung 3 · Maurice · regeln/03, folgen/FOLGEN_LOG.md
 - 22.12.2026 · Cover: Hintergrund immer die Umgebung der Folge statt Farbfläche, Requisiten in passender Größe; F35-Cover neu · Maurice · regeln/09
 - 22.12.2026 · F35 Ohrenschützer an Silvester gebaut (Problem-Lösung, Vorschlag Mo 28.12.), Texte und Cover-Log · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/35-ohrenschuetzer/, regeln/09
