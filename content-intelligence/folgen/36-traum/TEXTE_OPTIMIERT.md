@@ -1,6 +1,6 @@
 # F36 – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
-- **Status:** fertig, wartet auf Maurices OK, Vorschlag Di 29.12.2026
+- **Status:** VERWORFEN am 23.12.2026 (Maurice), nicht posten
 - **Datei:** `nami_36_traum.mp4` (Fassung 2, 37,4 s) · **Cover:** `nami_36_cover.jpg` („MEIN BETT!“), Alternative `thumbnails/nami_36_cover_alternative_1080x1920.jpg` („MEIN TRAUM!“)
 - **Format:** „Was wäre wenn“ Folge 2, lustig, am Ende gefühlvoll
 - **Hauptsuchbegriff:** Wovon träumen Hunde / Hund zuckt im Schlaf

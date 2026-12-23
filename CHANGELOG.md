@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 23.12.2026 · F36 Namis Traum komplett verworfen, stattdessen kommt eine neue Tipps-Folge; Dateien bleiben erhalten · Maurice · folgen/FOLGEN_LOG.md
 - 23.12.2026 · F36 Fassung 2: Traumfolgen als durchgehender Ablauf statt Nummern, lustige Alltagsmomente mit Frauchen und Herrchen zum Weiterschicken, genau vier Pfoten beim Liegen, Rückenlage neu · Maurice · regeln/02, regeln/04, regeln/09, folgen/FOLGEN_LOG.md
 - 23.12.2026 · F36 Namis Traum gebaut („Was wäre wenn“ Folge 2, Vorschlag Di 29.12.), Texte, Cover-Log, Stimme direkt an stillen Lücken schneiden · Maurice-Auftrag/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/36-traum/, regeln/03, regeln/09
 - 23.12.2026 · Dashboard täglich lückenlos abgleichen (YouTube, TikTok, Instagram, Facebook), nie Werte überschreiben, mit Tagesanalyse und Absprungpunkten · Maurice · analytics/growth/sync/ANLEITUNG.md
