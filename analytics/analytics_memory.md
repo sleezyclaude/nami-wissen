@@ -177,7 +177,9 @@ Bisher fast alles um 18:00 (Median F13-F20: 680 Aufrufe). Jetzt wechselnde Zeite
 | F25 | Fr 18.12. | 12:00 | ~1.150 (23 h: 1.235) | | 1,7× |
 | F26 | Sa 19.12. | 07:00 | ~2.100 (18 h: 2.151) | | ~3× |
 | F27 | So 20.12. | 11:00 | (11 h: 759) | | ~1,1× |
-| F28 | Mo 21.12. | 13:00 | | | |
+| F28 | Mo 21.12. | 13:00 | (10 h: 1.107; 23.12.: 1.271) | 16,0 | ~1,9× (Stand 23.12.) |
+| F29 | Di 22.12. | 08:00 | (Stand 23.12. 21:20 siehe videos.csv) | | |
+| F30 | Mi 23.12. | 10:00 | (11 h: 4.572) | 19,2 | ~6,7× (nach 11 h) |
 Zwischenstand F24 17.12. 15:40 (TikTok Studio): 1.596 Aufrufe, 165 Likes, 4 Komm., 7 Shares, 20 Saves, Ø 19,53 s (Rekord, alt F11 17,7), 33 % ganz gesehen (alt max 7,9 %), 85 % bei 0:01, 71 % bei 0:03, 38 % bei 0:20, 1 Follower, 99,6 % For You. Verlauf: Std. 1 ~430, Std. 2-5 ~120-170/h (Delle), Std. 6-7 ~330/h = 2. Welle. Bremse: Shares 0,4 %, Einstieg. 24-h-Wert am 18.12. 09:00 nachtragen.
 Update 22:50: F24 TikTok 15K, 952 Likes, 13 Komm., 99 Shares (0,66 %), 197 Saves, 23 neue Follower, Ø 18,4 s, 31 % ganz; nach der Delle kam ab Std. 7 eine 3. große Welle. Lehre: nicht nach 6 h urteilen; Saison-Problem-Lösung + Saves trägt. Ein Datenpunkt, Zeit allein nicht beweisbar.
 Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst nach mind. 2 Folgen pro Zeitfenster benennen (Thema verzerrt einzelne Werte).
@@ -203,3 +205,14 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - 10:00 vs 13:00: F29 69K/12 h vs F28 27,6K/12 h, aber Thema F29 stärker → Hinweis, kein Beweis.
 - TT 247, F29 851/14 h (08:00) < F28 1.224 (13:00). IG F29 3.657/10 h, F28 4.995. FB unter 220.
 - Prognosen F30-F33 angehoben (prognosen.json erwartung).
+
+### Update 2026-12-23 20:55
+- YT 1.621 Abos (+329 in 22 h, neuer Rekord), 337K/48 h. F29 164K nach 34 h (Ø 86 %) = 2. Hit nach F24. F30 Gänsebraten 30,6K/10,8 h, Ø 78 % (unter F29 69K/12 h, Erwartung 50-90K/24 h wackelt; F28 hat an Tag 2 verdoppelt).
+- TT 262 (+15); F30 4.534/~11 h um 10:00 = bester TT-Start seit F24. TT-Zeittest: 10-13 Uhr > 8 Uhr.
+- IG 125 (+9); F29 5.850, F30 2.131/9 h. FB F30 0 nach <2 h.
+
+### Update 2026-12-23 21:20 (Komplettabgleich)
+- Alle Detailwerte aller 110 Einträge gelesen: YT 29, TT 29, IG 29, FB 23 (F03 auf Facebook vom 17.12. fehlte und ist ergänzt). Neu: verlauf.csv, tageswerte.csv, bindung.csv, follower_verlauf.csv, tagesanalyse.json; Ablauf in growth/sync/ANLEITUNG.md.
+- YT F29 165.279 (+96.300 seit 22.12.), F24 247.518 (+36.805), F23 76.231. TT F30 4.572 in 11 h. YT 1.625 Abos.
+- Mittige „Schreib's mir“-Aufrufe: F15, F17, F18, F20 verlieren dort 27-43 Punkte auf YT. Endwert YT: F23-F28 51-66 %, davor höchstens 32 %.
+- F34 (8) und F35 (7) bewertet.

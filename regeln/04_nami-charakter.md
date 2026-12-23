@@ -30,3 +30,5 @@ Volltexte: `quellen/studio/IDENTITY_LOCK.md`, `quellen/charakter/NAMI_CHARACTER.
 - `down` 0..1 = Stehen/Gehen → Liegen als EINE Bewegung (keine Pose-Sprünge). `bow`/`hstretch` (Strecken), `graze` (Fressen/Schnüffeln), `gallop()`/„run“, „sneak“ mit dist, `point`, `rear`/`paddle` (Hochspringen), Anker `ANCH` (nose, head, collar, Füße, paw), `A.head/A.face`.
 - Pose „sit“/„stand“ sind Frontansicht; Profil nur über „walk“ mit settle 1.
 - Deko auf Nami (Krone, Leine) immer an ihren Ankern ausrichten, nie schätzen. Leine am Anker „collar“.
+- **Pfoten zählen (23.12.2026, Maurice zu F36: „die pfoten beim liegen sind zu viele“):** Nie zusätzliche Pfoten über eine Pose legen, die schon welche hat. Es dürfen höchstens vier zu sehen sein, bei jeder Pose am Standbild nachzählen.
+- **Schlafen:** auf der Seite = `sideSleep`, auf dem Rücken mit Bauch nach oben = `backSleep` (F36 source/sleep.ts), Bett von oben mit Frauchen und Herrchen = `bed`.

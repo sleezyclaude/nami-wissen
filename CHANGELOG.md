@@ -1,7 +1,9 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 23.12.2026 · F36 Fassung 2: Traumfolgen als durchgehender Ablauf statt Nummern, lustige Alltagsmomente mit Frauchen und Herrchen zum Weiterschicken, genau vier Pfoten beim Liegen, Rückenlage neu · Maurice · regeln/02, regeln/04, regeln/09, folgen/FOLGEN_LOG.md
 - 23.12.2026 · F36 Namis Traum gebaut („Was wäre wenn“ Folge 2, Vorschlag Di 29.12.), Texte, Cover-Log, Stimme direkt an stillen Lücken schneiden · Maurice-Auftrag/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/36-traum/, regeln/03, regeln/09
+- 23.12.2026 · Dashboard täglich lückenlos abgleichen (YouTube, TikTok, Instagram, Facebook), nie Werte überschreiben, mit Tagesanalyse und Absprungpunkten · Maurice · analytics/growth/sync/ANLEITUNG.md
 - 22.12.2026 · Ton darf nie haken: Stimme an der leisesten Stelle schneiden, Pflichtmessung; F35 Fassung 3 · Maurice · regeln/03, folgen/FOLGEN_LOG.md
 - 22.12.2026 · Cover: Hintergrund immer die Umgebung der Folge statt Farbfläche, Requisiten in passender Größe; F35-Cover neu · Maurice · regeln/09
 - 22.12.2026 · F35 Ohrenschützer an Silvester gebaut (Problem-Lösung, Vorschlag Mo 28.12.), Texte und Cover-Log · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/35-ohrenschuetzer/, regeln/09

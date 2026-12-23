@@ -39,3 +39,6 @@ Volltexte: `quellen/storytelling/nami_storytelling_standard.md` (12 Antworten + 
 - **Keine lebensfremden Tipps (22.12.2026, Maurice zu F34):** „Zwei Leinen an Silvester“ ist Quatsch. Der Tipp muss zu dem passen, was Hundehalter wirklich tun: um Mitternacht zusammen drinbleiben.
 
 - **Schluss (Maurice, 22.12.2026):** Kein abgebrochener letzter Satz ohne Übergang. Satz zu Ende sprechen und das Bild sichtbar in den Anfang führen (F34: Rakete, Knall, Blitz, Nami rennt in Frame 0).
+
+- **Durchgehend statt durchnummeriert (23.12.2026, Maurice zu F36):** Bei Traum- und „Was wäre wenn“-Folgen keine Ansage „Traum eins, zwei, drei“, sondern ein durchgehender Ablauf: Namis Bewegung im Bild löst den nächsten Moment aus (Pfoten rennen → Jagd, Schmatzen → Kochen).
+- **Zum Weiterschicken bauen (23.12.2026, Maurice zu F36):** Lustige Alltagsmomente, die jeder Hundehalter kennt, mit Frauchen UND Herrchen (Hund macht sich im Bett breit, Pfote im Gesicht, Decke weg), dazu ein Spannungsmoment, der gut ausgeht.
