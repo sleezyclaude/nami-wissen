@@ -78,6 +78,7 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 ## 7. Cover-Log (neueste oben; CTR erst ab ≥ 500 Impressionen)
 | Folge | Datum | Format | Text | Grund | Kontrast/Unruhe | CTR (Impr.) |
 |---|---|---|---|---|---|---|
+| F36 | 23.12. | N Nah (wunde Pfote groß vor Nami) | NUR SALZ? (Alt.: DAS BRENNT! S Situation) | blaue Winterstraße mit Salz | 0,26 / 0,26 (über 0,18, weil Umgebung gewünscht) | offen |
 | F35 | 22.12. | S Situation (Fassung 2) | HILFT DAS? (Alt.: NICHT SO!) | Silvester-Wohnzimmer mit Feuerwerk, lila | 0,24 / 0,20 (über 0,18, weil Umgebung gewünscht) | offen |
 | F34 | 22.12. | S Situation | KOMM ZURÜCK! (Alt.: BIST DU DAS? N Auge) | lila-rosa Schnee | 0,23 / 0,19 (knapp über 0,18) | offen |
 | F28 | 17.12. | Z Zahl + N Nah | 89 MIO. RIECHZELLEN (Alt.: WER RIECHT MEHR? Nasen-Vergleich) | hell-lila Schnee | 0,26 / 0,18 | offen |
