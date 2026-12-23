@@ -1,6 +1,6 @@
 # F36 Streusalz an Pfoten – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
-- **Status:** fertig, wartet auf Maurices OK, Vorschlag Di 29.12.2026
+- **Status:** abgenommen (Maurice 24.12.), Di 29.12.2026
 - **Datei:** `nami_36_streusalz.mp4` (41,2 s) · **Cover:** `nami_36_cover.jpg` („NUR SALZ?“), Alternative `thumbnails/nami_36_cover_alternative_1080x1920.jpg` („DAS BRENNT!“)
 - **Format:** Problem-Lösung „Nami hilft“, 3 Schritte
 - **Hauptsuchbegriff:** Streusalz Hund Pfoten / Pfotenpflege Hund Winter
