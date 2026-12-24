@@ -34,7 +34,7 @@ Damit es nicht so weit kommt: Geh die letzte Runde, solange es hell ist, immer m
 
 Zum Jahreswechsel 2024/25 wurden bei TASSO 428 Hunde als vermisst gemeldet, an einem normalen Tag sind es rund 79. Die Geschichte ist zugespitzt erzählt, die meisten Hunde sind viel früher wieder zu Hause.
 
-Ist dir dein Hund schon mal weggelaufen?
+Schick das jemandem, der an Silvester mit seinem Hund rausgeht.
 
 Quellen: ADAC und Deutscher Tierschutzbund (Silvester-Tipps), TASSO (über herz-fuer-tiere.de und nordkurier.de), Maddie's Fund, FINDEFIX.
 
@@ -77,3 +77,6 @@ Ist dir dein Hund schon mal weggelaufen? Wie hast du ihn wiederbekommen? 🐾
 - [x] Absätze mit Leerzeilen, Schritte je Zeile, Hashtags in der letzten Zeile
 - [x] Quellen aus TEXTE.md übernommen, Zuspitzung offen benannt
 - [x] Hashtags: YT 4, TikTok 4 ohne #fyp, IG 4
+
+## Änderung 25.12.2026 (Maurice: „alles selbstständig umsetzen“)
+- YouTube, geplanter Short: „Ähnliches Video“ = F24 Silvester-Angst. Alt: „Ist dir dein Hund schon mal weggelaufen?“ (Frage bleibt im angepinnten Kommentar). Neu: „Schick das jemandem, der an Silvester mit seinem Hund rausgeht.“ Titel und Termin unverändert.

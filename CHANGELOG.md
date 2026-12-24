@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 25.12.2026 · F33 bis F35 auf YouTube mit F24 verknüpft und mit Weiterschick-Satz; Regeln: Einstieg wie F31, konkreter Grund zum Weiterschicken, Speichern-Bitte, „Ähnliches Video“ · Maurice/Daten · regeln/02, regeln/10, content-intelligence/folgen/33 bis 35
 - 23.12.2026 · F36 Streusalz gebaut (Skript freigegeben: „starte auch damit“), Texte und Cover-Log · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/36-streusalz/, regeln/09
 - 23.12.2026 · F36 „Namis Traum“ verworfen, neues Thema Streusalz an Pfoten; erst nur das Skript, Bau nach Freigabe · Maurice · folgen/FOLGEN_LOG.md
 - 23.12.2026 · Dashboard täglich lückenlos abgleichen (YouTube, TikTok, Instagram, Facebook), nie Werte überschreiben, mit Tagesanalyse und Absprungpunkten · Maurice · analytics/growth/sync/ANLEITUNG.md

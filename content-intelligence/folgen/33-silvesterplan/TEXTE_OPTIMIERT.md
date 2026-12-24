@@ -31,7 +31,7 @@ Der Silvester-Plan:
 
 Ist die Panik zu groß? Frag jetzt beim Tierarzt nach einem beruhigenden Mittel, nicht erst am 31.
 
-Wie schlimm ist Silvester für deinen Hund, von 1 bis 10?
+Schick den Plan jemandem, dessen Hund an Silvester Angst hat.
 
 Quellen: Dogs Trust (Sound Therapy), PDSA (sicherer Rückzugsort), TASSO und FINDEFIX (Chip-Registrierung).
 
@@ -73,3 +73,8 @@ Wie schlimm ist Silvester für deinen Hund, von 1 bis 10? 🎆
 - [x] Nur Aussagen aus dem gesprochenen Text und den Quellen der TEXTE.md
 - [x] Absätze mit Leerzeilen, Schritte je Zeile, Hashtags in der letzten Zeile, höchstens 1 Emoji je Absatz
 - [x] Hashtags: YT 4, TikTok 4 ohne #fyp, IG 4
+
+## Änderung 25.12.2026 (Maurice: „alles selbstständig umsetzen“)
+- YouTube, geplanter Short: „Ähnliches Video“ = F24 Silvester-Angst. Online steht noch die ältere Beschreibung vom 20.12. (beginnt mit „In fünf Tagen knallt es.“), dort wurde vor den Quellen nur eine Zeile ergänzt. Neu: „Schick den Plan jemandem, dessen Hund an Silvester Angst hat.“ Titel und Termin unverändert.
+- Instagram (geplant 26.12., 12:00) unverändert: Der geplante Text enthält schon „Speicher dir das und schick es an alle mit Hund.“
+- TikTok (geplant 26.12., 09:00) unverändert: Der geplante Text enthält schon „Schick das jemandem mit Hund.“

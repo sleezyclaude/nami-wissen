@@ -39,3 +39,9 @@ Volltexte: `quellen/storytelling/nami_storytelling_standard.md` (12 Antworten + 
 - **Keine lebensfremden Tipps (22.12.2026, Maurice zu F34):** „Zwei Leinen an Silvester“ ist Quatsch. Der Tipp muss zu dem passen, was Hundehalter wirklich tun: um Mitternacht zusammen drinbleiben.
 
 - **Schluss (Maurice, 22.12.2026):** Kein abgebrochener letzter Satz ohne Übergang. Satz zu Ende sprechen und das Bild sichtbar in den Anfang führen (F34: Rakete, Knall, Blitz, Nami rennt in Frame 0).
+
+## Einstieg und Weiterschicken (25.12.2026, Vorschlag aus den Daten, Umsetzung von Maurice freigegeben)
+- **Einstieg wie F31:** Satz 1 = Alltagsmoment, den jeder mit Hund kennt („Heute klingelt es sechsmal. Und jeder will mich sofort knuddeln.“). Satz 2 = das missverstandene Verhalten und was es NICHT heißt („… bin ich nicht beleidigt“). Danach erst die Erklärung und die Lösung. Beleg: F31 auf TikTok 73 % nach 3 s, 16,6 % Likes (Stand 24.12., erst 2.056 Aufrufe, also noch weiter beobachten).
+- **Passt zur Hook-Regel vom 20.12.:** Problem ansprechen, Lösung versprechen. Kein Gegensatz, F31 ist die Vorlage für den Satzbau.
+- **Grund zum Weiterschicken einplanen:** Schon im Skript festlegen, WEM man die Folge schickt (eine konkrete Person, z. B. „jemand, dessen Hund Angst hat“, „Onkel Jürgen“). Höchstens ein Aufruf, nie vor 75 %. Beleg: geteilt je Aufruf auf YouTube F23 0,48 %, F31 nur 0,10 %.
+- **Themen:** Regelmäßig Folgen einplanen, die ein missverstandenes Verhalten erklären (Muster F26 Knurren, F31 Verkriechen).

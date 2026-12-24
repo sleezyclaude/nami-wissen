@@ -41,3 +41,10 @@
 
 ### YouTube zurück auf 10:00 (21.12.2026, Maurice)
 Nach dem ersten 13:00-Start (F28) will Maurice YouTube wieder um 10:00: "das lief deutlich besser". Gilt ab F29 (22.12.) für alle Folgen, täglich 10:00 (Nachtrag Maurice 23:38).
+
+## Verknüpfen, weiterschicken, speichern (25.12.2026, Maurice: Vorschläge umsetzen)
+- **YouTube „Ähnliches Video“:** Bei jedem neuen Short die stärkste thematisch passende Folge eintragen (Studio, Videodetails, rechts). Silvester-Folgen: F24 Silvester-Angst. Gesetzt in F33, F34, F35.
+- **Beschreibung:** Höchstens ein Aufruf. Bei Hilfe-Themen „Schick das jemandem, der/dessen …“ mit konkreter Person, die Zuschauerfrage kommt in den angepinnten Kommentar.
+- **Instagram:** Bei Plänen und Schritt-Listen ums Speichern bitten („Speicher dir das“).
+- **TikTok:** Uhrzeit-Test 09:00 ab F32 (F32 bis F35 so geplant, 24.12. geprüft). Text vor dem Planen fertig haben: Geplante TikToks lassen sich im Studio nicht bearbeiten, nur löschen.
+- **vidIQ-Erweiterung im Studio:** Knöpfe „Upgraden Sie jetzt“ öffnen ein Bezahlfenster, nicht anklicken.

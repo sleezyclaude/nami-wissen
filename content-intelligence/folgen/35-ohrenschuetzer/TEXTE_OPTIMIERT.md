@@ -21,7 +21,7 @@ So übt ihr:
 
 Ganz still wird es damit nicht, aber der Knall wird leiser. Lass deinen Hund damit nicht allein. Mag er sie bis Silvester nicht, lass sie weg und bleib einfach bei ihm.
 
-Würde dein Hund Ohrenschützer tragen?
+Schick das jemandem, dessen Hund Angst vor dem Knallen hat.
 
 Quellen: Vetmeduni Wien (Silvester-Tipps), American Kennel Club (Ear Muffs for Dogs), Purdue University in Veterinary Sciences 2026 (Messung an 21 Hunden in Narkose, vom Hersteller finanziert).
 
@@ -70,3 +70,7 @@ Warum: Suchwörter vorn, dann der Dreh. In der YouTube-Suche am 22.12. (14 Treff
 - [x] Nur Aussagen aus dem gesprochenen Text und den Quellen, keine Marke
 - [x] Absätze mit Leerzeilen, Schritte je Zeile, Hashtags in der letzten Zeile
 - [x] Hashtags: YT 4, TikTok 4 ohne #fyp, IG 4
+
+## Änderung 25.12.2026 (Maurice: „alles selbstständig umsetzen“)
+- YouTube, geplanter Short: „Ähnliches Video“ = F24 Silvester-Angst. Alt: „Würde dein Hund Ohrenschützer tragen?“ (Frage bleibt im angepinnten Kommentar). Neu: „Schick das jemandem, dessen Hund Angst vor dem Knallen hat.“ Titel und Termin unverändert.
+- TikTok (geplant 28.12., 09:00) ohne Weiterschick-Satz: Geplante TikToks lassen sich nicht bearbeiten, nur löschen.
