@@ -1,6 +1,8 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 23.12.2026 · F36 Streusalz gebaut (Skript freigegeben: „starte auch damit“), Texte und Cover-Log · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/36-streusalz/, regeln/09
+- 23.12.2026 · F36 „Namis Traum“ verworfen, neues Thema Streusalz an Pfoten; erst nur das Skript, Bau nach Freigabe · Maurice · folgen/FOLGEN_LOG.md
 - 23.12.2026 · Dashboard täglich lückenlos abgleichen (YouTube, TikTok, Instagram, Facebook), nie Werte überschreiben, mit Tagesanalyse und Absprungpunkten · Maurice · analytics/growth/sync/ANLEITUNG.md
 - 22.12.2026 · Ton darf nie haken: Stimme an der leisesten Stelle schneiden, Pflichtmessung; F35 Fassung 3 · Maurice · regeln/03, folgen/FOLGEN_LOG.md
 - 22.12.2026 · Cover: Hintergrund immer die Umgebung der Folge statt Farbfläche, Requisiten in passender Größe; F35-Cover neu · Maurice · regeln/09
