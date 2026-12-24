@@ -10,3 +10,9 @@ Rohdaten je Lauf in `sync/<JJJJ-MM-TT_HHMM>/`, Muster: Ordner `2026-12-23_2120` 
 6. Dateien per upload_asset hochladen, datasets/<id> (update, ifVersion): videos, kanaele, verlauf, tageswerte, bindung, follower_verlauf, tagesanalyse, bei Bedarf prognosen/nextmoves. Seite files/index.html nicht anfassen (Kopie: dashboard_index.html, davor: dashboard_index_v4_vorher.html).
 7. iPhone-Widget (data.json) mitziehen, Repo-Spiegel, analytics_memory.md.
 Fehlt der Browser (Mac aus): nichts erfinden, kurz sagen; am nächsten Tag holen die Tageswerte den verpassten Tag nach.
+
+**Erprobt 24.12. (gesamter Abruf ~10 Min.):**
+- YouTube: Skript in `sync/yt_scrape.js` (15 Videos je Tab-Ladung, Ergebnis in sessionStorage.nm). Je Video ~4 s.
+- TikTok: ein einziger Aufruf je Video liefert alle Typen samt `video_uv`. Ist video_uv viel kleiner als die Aufrufe oder „neue Follower“ plötzlich 0: Fehlwert, weglassen.
+- Meta: „Mittwoch“ endet nicht auf „tag“ (Datum per /^(\S+tag|Mittwoch), /). Instagram-Ergebnisse haben auch „Neue Follower“ je Tag. Storys/Textposts nicht übernehmen.
+- Follower live: YT Kanalanalyse „Abonnenten insgesamt“, TT Profilseite followerCount, IG Profilseite.

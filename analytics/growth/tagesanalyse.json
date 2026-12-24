@@ -94,5 +94,101 @@
   "plattform": "Facebook",
   "punkt": "Facebook nur mitlaufen lassen",
   "beleg": "Keine extra Zeit investieren, solange kein Video über 1.500 Aufrufe kommt."
+ },
+ {
+  "id": "2026-12-24-01",
+  "datum": "2026-12-24",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F31 (Weihnachtsbesuch) startet stark, trotz Heiligabend",
+  "beleg": "52.265 Aufrufe und 69 neue Abos in knapp 14 Stunden. Erwartet waren 30.000 bis 60.000 in 24 Stunden."
+ },
+ {
+  "id": "2026-12-24-02",
+  "datum": "2026-12-24",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F24 (Silvester-Angst) läuft weiter und steht bei 282.965",
+  "beleg": "+35.447 seit gestern Abend, fast so viel wie am Tag davor (+36.805). Keine ältere Folge wächst schneller."
+ },
+ {
+  "id": "2026-12-24-03",
+  "datum": "2026-12-24",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F29 (Weihnachtsbaum) wird deutlich langsamer",
+  "beleg": "+14.359 seit gestern Abend, am Tag davor waren es +96.300. Jetzt 179.638. Das Weihnachtsthema läuft aus."
+ },
+ {
+  "id": "2026-12-24-04",
+  "datum": "2026-12-24",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "Der 23.12. war der beste Abo-Tag bisher",
+  "beleg": "+294 Abos und 186.383 Aufrufe. Mehr Aufrufe gab es nur am 18.12. mit 197.766."
+ },
+ {
+  "id": "2026-12-24-05",
+  "datum": "2026-12-24",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F30 (Gänsebraten) bleibt unter der Erwartung",
+  "beleg": "35.697 Aufrufe nach rund 38 Stunden, erwartet waren 50.000 bis 90.000 in 24 Stunden. Größter Knick ab Sekunde 10 (95 auf 87 %), am Ende noch 46 %. F23 bis F29 hielten 51 bis 67 %."
+ },
+ {
+  "id": "2026-12-24-06",
+  "datum": "2026-12-24",
+  "art": "Auffälligkeit",
+  "plattform": "TikTok",
+  "punkt": "F31 hält auf TikTok so gut wie keine Folge zuvor",
+  "beleg": "73 % sind nach 3 Sekunden noch da, 38,6 % sehen bis zum Schluss, 16,6 % liken: alles Bestwerte. Die Reichweite ist mit 2.056 Aufrufen noch klein."
+ },
+ {
+  "id": "2026-12-24-07",
+  "datum": "2026-12-24",
+  "art": "Auffälligkeit",
+  "plattform": "Instagram",
+  "punkt": "Die Starts auf Instagram werden schwächer",
+  "beleg": "F28 und F29 hatten nach 10 bis 11 Stunden rund 3.700 Aufrufe, F30 nach 9 Stunden 2.131, F31 nach knapp 12 Stunden 1.693."
+ },
+ {
+  "id": "2026-12-24-08",
+  "datum": "2026-12-24",
+  "art": "Auffälligkeit",
+  "plattform": "Alle",
+  "punkt": "F31 wird kaum weitergeschickt",
+  "beleg": "YouTube 0,10 % (F23 bis F30: 0,20 bis 0,48 %), Instagram 1 Weiterleitung bei 1.693 Aufrufen."
+ },
+ {
+  "id": "2026-12-24-09",
+  "datum": "2026-12-24",
+  "art": "Vorschlag",
+  "plattform": "YouTube",
+  "punkt": "F33 (Silvester-Plan) am 26.12. mit F24 verknüpfen",
+  "beleg": "F24 bringt gerade rund 35.000 Aufrufe am Tag. In F33 als „Ähnliches Video“ F24 eintragen, dann profitieren beide."
+ },
+ {
+  "id": "2026-12-24-10",
+  "datum": "2026-12-24",
+  "art": "Vorschlag",
+  "plattform": "TikTok",
+  "punkt": "Den Einstieg von F31 als Vorlage nehmen",
+  "beleg": "73 % nach 3 Sekunden, F29 und F30 lagen nur bei 59 und 62 %. Neue Anfänge damit vergleichen."
+ },
+ {
+  "id": "2026-12-24-11",
+  "datum": "2026-12-24",
+  "art": "Vorschlag",
+  "plattform": "Alle",
+  "punkt": "Einen klaren Grund zum Weiterschicken einbauen",
+  "beleg": "F23 wird am häufigsten weitergeschickt (YouTube 0,48 %, Instagram 1,35 %), F31 fast gar nicht. Die Silvester-Folgen eignen sich: „Schick das jemandem, dessen Hund Angst hat“."
+ },
+ {
+  "id": "2026-12-24-12",
+  "datum": "2026-12-24",
+  "art": "Vorschlag",
+  "plattform": "Instagram",
+  "punkt": "Bei F33 zum Speichern auffordern",
+  "beleg": "Am häufigsten gespeichert wurden seit F23 die Klingel-Folge F23 (217) und Silvester F24 (74). Ein 5-Tage-Plan ist zum Speichern gemacht."
  }
 ]

@@ -179,7 +179,8 @@ Bisher fast alles um 18:00 (Median F13-F20: 680 Aufrufe). Jetzt wechselnde Zeite
 | F27 | So 20.12. | 11:00 | (11 h: 759) | | ~1,1× |
 | F28 | Mo 21.12. | 13:00 | (10 h: 1.107; 23.12.: 1.271) | 16,0 | ~1,9× (Stand 23.12.) |
 | F29 | Di 22.12. | 08:00 | (Stand 23.12. 21:20 siehe videos.csv) | | |
-| F30 | Mi 23.12. | 10:00 | (11 h: 4.572) | 19,2 | ~6,7× (nach 11 h) |
+| F30 | Mi 23.12. | 10:00 | 11 h: 4.572; 38 h: 5.046 | 18,9 | ~7× |
+| F31 | Do 24.12. | 10:00 | (14 h: 2.056) | 18,7 | ~3× (nach 14 h) |
 Zwischenstand F24 17.12. 15:40 (TikTok Studio): 1.596 Aufrufe, 165 Likes, 4 Komm., 7 Shares, 20 Saves, Ø 19,53 s (Rekord, alt F11 17,7), 33 % ganz gesehen (alt max 7,9 %), 85 % bei 0:01, 71 % bei 0:03, 38 % bei 0:20, 1 Follower, 99,6 % For You. Verlauf: Std. 1 ~430, Std. 2-5 ~120-170/h (Delle), Std. 6-7 ~330/h = 2. Welle. Bremse: Shares 0,4 %, Einstieg. 24-h-Wert am 18.12. 09:00 nachtragen.
 Update 22:50: F24 TikTok 15K, 952 Likes, 13 Komm., 99 Shares (0,66 %), 197 Saves, 23 neue Follower, Ø 18,4 s, 31 % ganz; nach der Delle kam ab Std. 7 eine 3. große Welle. Lehre: nicht nach 6 h urteilen; Saison-Problem-Lösung + Saves trägt. Ein Datenpunkt, Zeit allein nicht beweisbar.
 Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst nach mind. 2 Folgen pro Zeitfenster benennen (Thema verzerrt einzelne Werte).
@@ -216,3 +217,10 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - YT F29 165.279 (+96.300 seit 22.12.), F24 247.518 (+36.805), F23 76.231. TT F30 4.572 in 11 h. YT 1.625 Abos.
 - Mittige „Schreib's mir“-Aufrufe: F15, F17, F18, F20 verlieren dort 27-43 Punkte auf YT. Endwert YT: F23-F28 51-66 %, davor höchstens 32 %.
 - F34 (8) und F35 (7) bewertet.
+
+### Update 2026-12-24 23:50 (Komplettabgleich)
+- 30 Folgen, 114 Zeilen, 1.377.088 Aufrufe. YT 1.785 Abos (+160), TT 283 (+21), IG 131 (+6), FB 4.
+- YT F31 52.265 in 13,8 h (Heiligabend, Prognose 30-60K/24 h), F24 282.965 (+35.447), F29 179.638 (nur noch +14.359), F30 35.697 unter Erwartung 50-90K. 23.12.: 186.383 Aufrufe, +294 Abos (Rekord).
+- TT F31 (10:00): 2.056 in 13,8 h, aber Bestwerte: 73 % nach 3 s, 38,6 % ganz gesehen, 16,6 % Likes. IG-Starts fallend: F28/F29 ~3,7K, F30 2,1K, F31 1,7K.
+- FB F31 lief um 10:01 statt 19:00. TikTok meldete für F30 0 neue Follower und Reichweite 1 = Fehlwerte, nicht übernommen (gestern 17).
+- NEU: IG „Neue Follower“ je Tag steht in Meta Ergebnisse (ab 03.12. nachgetragen).
