@@ -190,5 +190,93 @@
   "plattform": "Instagram",
   "punkt": "Bei F33 zum Speichern auffordern",
   "beleg": "Am häufigsten gespeichert wurden seit F23 die Klingel-Folge F23 (217) und Silvester F24 (74). Ein 5-Tage-Plan ist zum Speichern gemacht."
+ },
+ {
+  "id": "2026-12-25-01",
+  "datum": "2026-12-25",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F32 (Karton) startet sehr langsam",
+  "beleg": "3.853 Aufrufe in knapp 11 Stunden, erwartet waren 25.000 bis 50.000 in 24 Stunden. Am Video allein liegt es wohl nicht: 73,2 % bleiben dran (F31: 75,2 %), im Schnitt werden 76 % gesehen, 3,0 % liken."
+ },
+ {
+  "id": "2026-12-25-02",
+  "datum": "2026-12-25",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "Am 1. Weihnachtstag läuft der ganze Kanal ruhiger",
+  "beleg": "Alle Folgen zusammen +45.691 seit gestern 23:50 (21 Stunden). F24 kam auf +11.707, am Tag davor waren es +35.447 in 26,5 Stunden. Auch der 24.12. lag mit 125.500 Aufrufen unter dem 23.12. (186.383)."
+ },
+ {
+  "id": "2026-12-25-03",
+  "datum": "2026-12-25",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F31 (Weihnachtsbesuch) liegt klar vor F30 (Gänsebraten)",
+  "beleg": "62.557 Aufrufe nach rund 35 Stunden, F30 hatte 35.697 nach 38 Stunden. Am Ende sind bei F31 noch 64 % dabei, bei F30 46 %."
+ },
+ {
+  "id": "2026-12-25-04",
+  "datum": "2026-12-25",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "Weniger neue Abos als an den Tagen davor",
+  "beleg": "1.836 Abos, +51 seit gestern Abend. Am 24.12. waren es +138, am Rekordtag 23.12. +294."
+ },
+ {
+  "id": "2026-12-25-05",
+  "datum": "2026-12-25",
+  "art": "Auffälligkeit",
+  "plattform": "TikTok",
+  "punkt": "F32 startet auf TikTok besser als F31",
+  "beleg": "2.794 Aufrufe in knapp 12 Stunden (09:00), F31 hatte 2.056 in knapp 14 Stunden (10:00). F30 lag mit 4.572 in 11 Stunden (10:00) aber höher, die Uhrzeit ist also noch nicht entschieden."
+ },
+ {
+  "id": "2026-12-25-06",
+  "datum": "2026-12-25",
+  "art": "Auffälligkeit",
+  "plattform": "TikTok",
+  "punkt": "F31 bringt auf TikTok besonders viele Follower",
+  "beleg": "22 neue Follower bei 2.169 Aufrufen, das sind 10 je 1.000. F26 schafft 6,6, F24 nur 1,2."
+ },
+ {
+  "id": "2026-12-25-07",
+  "datum": "2026-12-25",
+  "art": "Auffälligkeit",
+  "plattform": "Instagram",
+  "punkt": "Der Abwärtstrend bei den Starts ist gestoppt",
+  "beleg": "F32 hat 1.744 Aufrufe in knapp 9 Stunden, F31 hatte 1.693 in knapp 12 Stunden. F28 und F29 lagen nach 10 bis 11 Stunden aber bei rund 3.700."
+ },
+ {
+  "id": "2026-12-25-08",
+  "datum": "2026-12-25",
+  "art": "Auffälligkeit",
+  "plattform": "Alle",
+  "punkt": "F32 wird öfter weitergeschickt als F31",
+  "beleg": "YouTube 0,26 % statt 0,09 %, TikTok 0,64 % statt 0,32 %. In F32 steht auf TikTok ein konkreter Anlass: „Schick das jemandem, der gerade Geschenke auspackt.“"
+ },
+ {
+  "id": "2026-12-25-09",
+  "datum": "2026-12-25",
+  "art": "Vorschlag",
+  "plattform": "YouTube",
+  "punkt": "F32 und F33 nicht nach den ersten Stunden beurteilen",
+  "beleg": "F24 hatte nach 12 Stunden auch nur rund 5.500 Aufrufe und steht heute bei 294.672."
+ },
+ {
+  "id": "2026-12-25-10",
+  "datum": "2026-12-25",
+  "art": "Vorschlag",
+  "plattform": "Instagram",
+  "punkt": "F34 (27.12.) und F35 (28.12.) auf Instagram einplanen",
+  "beleg": "Beide fehlen dort noch. Silvester lief auf Instagram gut: F24 hat 20.798 Aufrufe, 154 Weiterleitungen und wurde 75-mal gespeichert."
+ },
+ {
+  "id": "2026-12-25-11",
+  "datum": "2026-12-25",
+  "art": "Vorschlag",
+  "plattform": "TikTok",
+  "punkt": "09:00 bis F35 beibehalten und dann entscheiden",
+  "beleg": "Mit F32 bis F35 gibt es vier Folgen zur gleichen Uhrzeit. Bisher schwanken die Starts um 10:00 schon zwischen 2.056 und 4.572."
  }
 ]

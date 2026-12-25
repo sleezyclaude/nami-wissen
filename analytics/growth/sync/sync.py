@@ -41,7 +41,8 @@ for l in lines('tt.txt'):
     x=l.split('|');i=tid[x[0]]+'-TikTok'
     put(i,aufrufe=x[3],likes=x[4],kommentare=x[5],shares=x[6],saves=x[7],avg_wiedergabe_s=x[8],ganz_gesehen_pct=round(float(x[9])*100,1),wiedergabe_h=round(int(x[10])/3600,1),neue_abos=x[11])
     if not by[i]['dauer_s']: by[i]['dauer_s']=str(round(int(x[2])/1000))
-    curves[i]=[int(v) for v in x[15].split()];by[i]['_tt']=round(int(x[2])/1000)
+    if x[15].strip(): curves[i]=[int(v) for v in x[15].split()]
+    by[i]['_tt']=round(int(x[2])/1000)
 for l in lines('tt_reichweite.txt'):
     k,v=l.split();put(tid[k]+'-TikTok',reichweite=v)
 # Meta: I = Facebook, i = Instagram; F15a/F15b = zwei Posts derselben Folge -> Summe

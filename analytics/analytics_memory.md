@@ -224,3 +224,10 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - TT F31 (10:00): 2.056 in 13,8 h, aber Bestwerte: 73 % nach 3 s, 38,6 % ganz gesehen, 16,6 % Likes. IG-Starts fallend: F28/F29 ~3,7K, F30 2,1K, F31 1,7K.
 - FB F31 lief um 10:01 statt 19:00. TikTok meldete für F30 0 neue Follower und Reichweite 1 = Fehlwerte, nicht übernommen (gestern 17).
 - NEU: IG „Neue Follower“ je Tag steht in Meta Ergebnisse (ab 03.12. nachgetragen).
+
+### Update 2026-12-25 20:55 (Komplettabgleich)
+- 31 Folgen, 118 Zeilen, 1.429.175 Aufrufe. YT 1.836 Abos (+51), TT 295 (+12), IG 134 (+3), FB 4 (nicht neu gelesen).
+- YT F32 Karton nur 3.853 in 10,9 h (Prognose 25-50K/24 h), Bleiben 73,2 % und Ø 76 % aber normal. Ganzer Kanal am 1. Feiertag ruhig: +45.691 in 21 h, F24 +11.707 (davor +35.447). 24.12.: 125.500 Aufrufe, +138 Abos. F31 62.557 nach 35 h.
+- TT F32 (09:00): 2.794 in 11,9 h, 69 % nach 3 s, 13 Follower. F31 22 Follower bei 2.169 Aufrufen (10 je 1.000). IG F32 1.744 in 8,9 h.
+- Seit 25.12. 00 Uhr: F33-F35 auf YT mit F24 verknüpft + Weiterschick-Satz. Wirkung ab 27.12. prüfen. F33-Erwartung gesenkt auf 40-100K/24 h.
+- F01-Instagram fehlte in der Meta-Liste (28-Tage-Fenster), Wert vom 24.12. bleibt. TikTok-Kurven nur für F23/F24/F27-F32 neu gelesen und übernommen, ältere vom 24.12.; YT-Kurven F22-F31 neu.

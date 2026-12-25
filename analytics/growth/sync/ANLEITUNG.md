@@ -16,3 +16,8 @@ Fehlt der Browser (Mac aus): nichts erfinden, kurz sagen; am nächsten Tag holen
 - TikTok: ein einziger Aufruf je Video liefert alle Typen samt `video_uv`. Ist video_uv viel kleiner als die Aufrufe oder „neue Follower“ plötzlich 0: Fehlwert, weglassen.
 - Meta: „Mittwoch“ endet nicht auf „tag“ (Datum per /^(\S+tag|Mittwoch), /). Instagram-Ergebnisse haben auch „Neue Follower“ je Tag. Storys/Textposts nicht übernehmen.
 - Follower live: YT Kanalanalyse „Abonnenten insgesamt“, TT Profilseite followerCount, IG Profilseite.
+
+**Ergänzt 25.12.:**
+- YouTube-Skript erst fertig laufen lassen (window.done=1), bevor der Tab weiterleitet. Im Hintergrund braucht es ~8 s je Video.
+- TikTok „neue Follower“ neuer Folgen steht unter realtime_new_followers. Leere Kurve in tt.txt ist erlaubt, dann bleibt die alte Kurve stehen.
+- Tageswerte YouTube aus dem Diagramm: Wert = Achsenmaximum*(1-y/271), Summe muss die 28-Tage-Gesamtzahl der Tabelle ergeben.
