@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 26.12.2026 · Kommentare: jede Runde auch Nachfragen unter eigenen TikTok-Antworten prüfen, TikTok hat Vorrang · Maurice/Praxis · regeln/12_kommentare.md
 - 26.12.2026 · Kommentare dürfen auch lustig sein, aber nicht cringe · Maurice · regeln/12_kommentare.md
 - 26.12.2026 · Kommentar-Agent: YouTube + TikTok, etwa 2/3 der ernsthaften Kommentare, kurz und menschlich, ohne Einzelfreigabe · Maurice · regeln/12_kommentare.md, technik/kommentar_skript.js
 - 25.12.2026 · F33 bis F35 auf YouTube mit F24 verknüpft und mit Weiterschick-Satz; Regeln: Einstieg wie F31, konkreter Grund zum Weiterschicken, Speichern-Bitte, „Ähnliches Video“ · Maurice/Daten · regeln/02, regeln/10, content-intelligence/folgen/33 bis 35
