@@ -48,3 +48,7 @@ Nach dem ersten 13:00-Start (F28) will Maurice YouTube wieder um 10:00: "das lie
 - **Instagram:** Bei Plänen und Schritt-Listen ums Speichern bitten („Speicher dir das“).
 - **TikTok:** Uhrzeit-Test 09:00 ab F32 (F32 bis F35 so geplant, 24.12. geprüft). Text vor dem Planen fertig haben: Geplante TikToks lassen sich im Studio nicht bearbeiten, nur löschen.
 - **vidIQ-Erweiterung im Studio:** Knöpfe „Upgraden Sie jetzt“ öffnen ein Bezahlfenster, nicht anklicken.
+
+## Berichte und Partner-Stand (27.12.2026, Maurice)
+- Jeder Bericht enthält ab jetzt immer: Pros und Cons, motivierende Worte, was der Kanal besser macht als andere, positive Aussichten und den Stand bis zum Geldverdienen.
+- YouTube zählt für das Partnerprogramm nur aktive Shorts-Aufrufe (rund 58 % der angezeigten). Amtlicher Stand: Studio, Einnahmen. Stufe 1: 500 Abos + 3 Mio. in 90 Tagen. Werbegeld: 1.000 Abos + 10 Mio., für Bewerbungen ab 1.2.2027 20 Mio.

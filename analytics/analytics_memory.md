@@ -238,3 +238,9 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - F32 Karton bleibt schwach: YT 7.225 nach 35 h. 25.12.: 51.509 YT-Aufrufe, +73 Abos. Verknüpfung F33 zu F24 noch ohne klare Wirkung, am 27.12. erneut prüfen.
 - F35 seit 21:14 = Braunes Rauschen (vorher Ohrenschützer). F34 und F35 waren auf YT/TT geplant (gegen 21 Uhr), F36 nirgends, Instagram F34-F36 offen. Prognosen F34/F35 angehoben, F36 ergänzt.
 - YT-Tageswert 22.12. von YouTube leicht korrigiert (160.124 auf 159.445).
+
+### Nachtstand 2026-12-27 00:30 + Partner-Stand (Maurice: ab jetzt in jedem Bericht)
+- YT 2.415 Abos, F33 394.764 nach 14,5 h (Ø 75 %, 8.468 Likes), 48 h 496.479; 26.12. gerechnet ~445K = bester Tag. TT 451, F33 189.036. IG 149, F33 8.687. F34-F42 auf YT + TT bis 4.1. geplant (F35 = Braunes Rauschen).
+- KORREKTUR: Für YPP zählen nur aktive Aufrufe (engaged/qualified), ~57-58 % der Aufrufe. Studio „Einnahmen“ (Stand 21.12.): 345.328 von 3 Mio.; eigene Summe jetzt ~888.000. Studio-Inhaltsliste zeigt beide Werte je Short. Frühere Schätzungen mit rohen Aufrufen waren zu optimistisch.
+- Stufe 1 (500 Abos, 3 Uploads/90 T, 3 Mio. aktive Shorts-Aufrufe/90 T) bei Tempo 18.-26.12. (158K/Tag) ~19.1., 118K/Tag ~26.1., 60K/Tag ~Ende Feb. Stufe 2: 1.000 Abos + 10 Mio. (Bewerbung bis 31.1.), ab 1.2.2027 20 Mio.; Shorts-Geld nur bei laufend 10 Mio./90 T. Aktuell ~92K aktive/Tag, nötig für 20 Mio. 222K/Tag.
+- 2-Faktor-Anmeldung fehlt noch. YT-Regel: eigene Figur + eigene Geschichte mit KI erlaubt, Schablonen/Massenware und wiederholte leidende Tiere nicht. Beispiel Verdienst: 9 Mio. aktive Aufrufe = ca. 2.600 $ (ein Reddit-Creator, Cartoon Brew).

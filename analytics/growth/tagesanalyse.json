@@ -346,10 +346,10 @@
  {
   "id": "2026-12-26-09",
   "datum": "2026-12-26",
-  "art": "Vorschlag",
+  "art": "Auffälligkeit",
   "plattform": "YouTube, TikTok",
-  "punkt": "F35 (28.12.) prüfen: geplant war noch die alte Ohrenschützer-Folge",
-  "beleg": "Die Folge wurde heute um 21:14 durch „Braunes Rauschen“ ersetzt. Beim Auslesen gegen 21 Uhr war F35 auf YouTube und TikTok schon geplant."
+  "punkt": "F34 bis F42 sind auf YouTube und TikTok komplett eingeplant",
+  "beleg": "Um 0:30 Uhr geprüft: täglich eine Folge bis zum 4.1., am 28.12. schon mit „Braunes Rauschen“ statt Ohrenschützer. Kein Tausch mehr nötig."
  },
  {
   "id": "2026-12-26-10",
@@ -366,5 +366,13 @@
   "plattform": "Alle",
   "punkt": "Jede neue Folge braucht einen Satz, den man jemandem schickt",
   "beleg": "F33 und F24 sind die zwei größten Folgen auf YouTube und TikTok. Beide lösen ein akutes Silvester-Problem, und F33 hat auf YouTube die höchste Weiterleitungsrate aller Folgen (0,80 %)."
+ },
+ {
+  "id": "2026-12-26-12",
+  "datum": "2026-12-26",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "Partnerprogramm Stufe 1: rund 30 % geschafft",
+  "beleg": "Für die 3 Mio. zählen nur aktive Aufrufe (wer nicht gleich wegwischt). Nachts um 0:30 Uhr waren es rund 888.000, das sind 58 % aller Aufrufe. YouTube selbst zeigt noch 345.328 mit Stand 21.12."
  }
 ]
