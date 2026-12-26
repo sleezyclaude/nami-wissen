@@ -37,6 +37,9 @@ Verbindlich: `quellen/studio/CHECKLISTE_2D.md` Abschnitte C, D, E + „Upgrade-S
 - Ebenenfehler vermeiden (Welle läuft durch Nami, F12).
 
 ## Menschen und Nebenfiguren
+- **26.12.2026 Maurice (F37-F42): „das wichtigste ist das Größenverhältnis zum Mensch“, Nami wirkte neben Frauchen teils zu groß.** Fester Maßstab: Nami (Zeichengröße z) = 0,55 × Körperhöhe der Person, sitzend auf dem Sofa und beim Knien auf deren stehende Höhe gerechnet; in jeder Einstellung mit Mensch gleich, vor dem Rendern alle Folgen nebeneinander vergleichen. Nahaufnahmen ohne Mensch dürfen groß sein.
+- **26.12.2026 Maurice: nie ein dritter Arm.** Jede Person hat genau zwei Arme aus EINER Figur; keine zusätzlichen Hände/Arme über eine stehende Person legen. Nie dieselbe Person beim Überblenden doppelt. Haarfarbe von hinten = von vorn.
+- **26.12.2026 Maurice: nie auf der Stelle laufen.** Boden bewegt sich genau so schnell wie der Standfuß (Fuß klebt am Boden), dazu Spuren/Grasbüschel, damit man die Strecke sieht; Figuren wandern leicht durchs Bild. Bausteine: `footLock`, `walkies`, `tracks`, `DOG` in _skripte-f37-f42/engine.
 - Ganze Person oder sauber angeschnitten, ca. 2× stehende Nami. Hände fest mit dem Arm verbunden (`armPath`/`arm2`), Arme nur in Reichweite, nie Arm vom Bildrand ohne Person, nie Gummiarme; verschränkte Arme als Pose. Offen: Menschen wirken noch steif.
 - Nebenfiguren nie vor Flächen in ähnlichem Ton (Halo, freier Grund). Wölfe/andere Hunde = nami() mit anderer Palette.
 - Keine Menschen im Hintergrund unter dem Tisch (F27-Fix).

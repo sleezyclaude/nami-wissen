@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 26.12.2026 · Größe Nami zu Mensch fest (0,55 × Körperhöhe), nie dritter Arm, nie auf der Stelle laufen; F37 bis F42 Fassung 2 · Maurice · regeln/05, folgen/FOLGEN_LOG.md
 - 26.12.2026 · F37 bis F42 für Maurices Urlaub gebaut (Themen, Skripte und je eine Aufnahme freigegeben), Texte und Cover-Log, warten auf Abnahme · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/37 bis 42, regeln/09
 - 26.12.2026 · Neuauflagen alter guter Folgen nach dem Muster der besten Folgen; Themenplan F37-F42 vorgeschlagen; Absprungstellen F07/F08/F15 · Maurice/Daten · regeln/01, analytics/LEHREN.md
 - 26.12.2026 · Kommentare dürfen auch lustig sein, aber nicht cringe · Maurice · regeln/12_kommentare.md
