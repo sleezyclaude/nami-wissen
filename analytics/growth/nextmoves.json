@@ -1,26 +1,21 @@
 [
  {
   "nr": 1,
-  "move": "F34 am 27.12. um 12:00 auf Instagram hochladen",
-  "warum": "Dort ist noch nichts geplant. F33 kam auf Instagram in gut 9 Stunden auf 6.483 Aufrufe, F32 nur auf 1.744."
- },
- {
-  "nr": 2,
   "move": "Am 27.12. prüfen, ob F33 die Folge F24 mitzieht",
   "warum": "F33 verweist auf YouTube auf F24. Bisher wächst F24 normal weiter (+12.376 in 24 Stunden)."
  },
  {
-  "nr": 3,
+  "nr": 2,
   "move": "Folgen mit akutem Problem und Weiterschick-Satz bevorzugen",
   "warum": "F33 wird auf YouTube bei 0,80 % der Aufrufe weitergeschickt, F32 ohne akutes Problem bei 0,26 %."
  },
  {
-  "nr": 4,
+  "nr": 3,
   "move": "2-Faktor-Anmeldung für YouTube einrichten",
   "warum": "YouTube verlangt sie vor der Bewerbung fürs Partnerprogramm. In Studio unter „Einnahmen“ steht sie als offener Punkt."
  },
  {
-  "nr": 5,
+  "nr": 4,
   "move": "Zwischen den Silvester-Folgen auch Verhalten erklären",
   "warum": "Silvester ist am 1.1. vorbei. Auf YouTube sind 95 % der Zuschauer im Monat neu, 0 % kommen regelmäßig."
  }
