@@ -20,6 +20,9 @@
 - **Silvester-Look schon ab F33 (20.12.2026, Maurice):** Ab F33 (Release 26.12.) keine Weihnachtsdeko mehr, Hintergrund und Stimmung auf Silvester (Nacht, Feuerwerk an der Glastür, 2027-Girlande, Spannungsmusik A1/A4 statt Weihnachtsmusik). Vorlage: worlds24 "silv" + F33 source/.
 - Themen-Reserve: Schnüffeln lassen (F28 gemacht), Ablecken, Rückruf, Gras/Kot, Pfoten lecken, Wohnung, Begrüßen. Merkliste: „Golden Brown“ (Stranglers) für ruhiges Walzer-Video.
 
+- **Neuauflagen alter guter Folgen (26.12.2026, Maurice: „klasse“):** im neuen Schnitt neu bauen, aber komplett nach dem Muster der besten Folgen (F33, F24, F29) und ohne die Fehler der alten Fassung (analytics/LEHREN.md, 26.12.). Nie die alte Datei erneut posten.
+- **Vorproduktion 30.12.-4.1. (F37-F42, Maurice verreist ab 29.12.):** Themenplan als Vorschlag https://claude.ai/artifact/Uf26JPr4WYyHuH6yoQvyqH, Freigabe durch Maurice offen (Stand 26.12.). Reihenfolge: erst Plan, dann Skripte, dann Videos, Schritt für Schritt mit ihm.
+
 ## Weitere Merkpunkte
 - Länge: ab ca. 7-8k Followern auf 61-70 s umstellen (TikTok Creator Rewards brauchen > 1 min).
 - Spätere Rubrik-Idee „Nami testet“ (Hunde-Gadgets, TikTok Shop).

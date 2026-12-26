@@ -11,6 +11,11 @@ F33 Silvester-Plan nach 9 h: YouTube 217.375, TikTok 152.000 (nach 10 h, bestes 
 6. **Neuauflage lohnt:** alte Folgen mit den meisten Abos je Aufruf im neuen Schnitt neu machen: F15 Alleinbleiben (156 Abos bei 8.744 Aufrufen), F14 Verziehen (40), F07 Leine (50), F08 Besuch anspringen (44).
 Grenzen: 11 neue Folgen, Weihnachten/Silvester als Sondereffekt; ab Januar fällt der Anlass weg.
 
+### Woran die alten Abo-Bringer verloren haben (YouTube-Kurven, 26.12., Deutung, kein Beweis)
+- F15 Alleinbleiben: „Schreib's in die Kommentare“ bei s 9, von 87 auf 69 % in 3 s.
+- F07 Leine: „Folgst du mir jetzt auch?“ bei s 37, von 58 auf 38 %. F08 Besuch: „folgst du mir eigentlich schon?“ + „denk dran“, von 54 auf 21 % am Ende. Beide zudem 42-45 s lang.
+- F30 und F31: Körper-/Stress-Erklärung um s 9-13 kostet rund 10-14 Punkte. Bei Neuauflagen und neuen Folgen spätestens bei s 10 der erste konkrete Tipp.
+
 ## Stand 17.12. 00:35 (Live-Abruf)
 YouTube 433 Abos, TikTok 71, IG 95, FB 4. Neues Dashboard „Nami: Analytics & Growth“ https://claude.ai/artifact/Ku4EBpRru55zKM7Z7hU8Gc mit Performance-Faktor (Aufrufe ÷ Plattform-Median), Status Winner/Solide/Underperformer, Cross-Platform-Radar, Agent Brain. Gesamtes Gedächtnis inkl. Video-Datenbank und Learning Log: `analytics_memory.md`, Rohdaten `growth/`. YT-Abos pro Video laut Studio: F15 140 (größte Abo-Quelle), F07 48, F08 41, F14 37. Neue Cover: Thumbnail-CTR F19 7,9 %, F21 5,4 %, F22 5,1 % (alte 0,8-2,8 %).
 
