@@ -40,5 +40,5 @@ window.ytReply=async(u,frag,text)=>{
   let p=btn('Abbrechen')[0];while(p&&![...p.querySelectorAll('ytcp-button')].some(b=>b.innerText.trim()=='Antworten'))p=p.parentElement;
   const send=[...p.querySelectorAll('ytcp-button')].filter(b=>b.offsetParent&&b.innerText.trim()=='Antworten');if(send.length!=1)return u+': Knopf '+send.length;
   send[0].click();await W(5000);
-  return u+': '+(f()&&f().innerText.includes(text.slice(0,20))?'OK':'? im Browser prüfen');
+  return u+': '+(f()&&f().innerText.includes('@itsnami')?'OK':'? im Browser prüfen');
 };
