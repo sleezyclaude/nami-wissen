@@ -278,5 +278,93 @@
   "plattform": "TikTok",
   "punkt": "09:00 bis F35 beibehalten und dann entscheiden",
   "beleg": "Mit F32 bis F35 gibt es vier Folgen zur gleichen Uhrzeit. Bisher schwanken die Starts um 10:00 schon zwischen 2.056 und 4.572."
+ },
+ {
+  "id": "2026-12-26-01",
+  "datum": "2026-12-26",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F33 (Silvester-Plan) ist jetzt das größte Video des Kanals",
+  "beleg": "307.660 Aufrufe in 11,3 Stunden, 388 neue Abos, 6.791 Likes. F24 war bis heute vorn und steht bei 307.048. Die Prognose lag bei 40–100K in 24 Stunden."
+ },
+ {
+  "id": "2026-12-26-02",
+  "datum": "2026-12-26",
+  "art": "Auffälligkeit",
+  "plattform": "TikTok",
+  "punkt": "F33 ist auch auf TikTok die stärkste Folge",
+  "beleg": "171.799 Aufrufe in gut 12 Stunden, davor führte F24 mit 92.586. Dazu 182 neue Follower, 2.616 Weiterleitungen und 2.229-mal gespeichert."
+ },
+ {
+  "id": "2026-12-26-03",
+  "datum": "2026-12-26",
+  "art": "Auffälligkeit",
+  "plattform": "Alle",
+  "punkt": "F33 wird ungewöhnlich oft weitergeschickt",
+  "beleg": "YouTube 0,80 % der Aufrufe (F24 0,36 %, F29 0,28 %), TikTok 1,52 % (F24 0,59 %), Instagram 1,57 % (F24 0,75 %)."
+ },
+ {
+  "id": "2026-12-26-04",
+  "datum": "2026-12-26",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "Der Durchbruch liegt nicht an besserer Bindung",
+  "beleg": "F33: 70,5 % bleiben dran, Ø 28 s von 37 s. F32 hat 74,6 % und Ø 27 s, steht aber nach 35 Stunden bei 7.225. Der Unterschied ist das Weiterschicken (0,80 % gegen 0,26 %)."
+ },
+ {
+  "id": "2026-12-26-05",
+  "datum": "2026-12-26",
+  "art": "Auffälligkeit",
+  "plattform": "Alle",
+  "punkt": "Bester Tag bisher, fast nur durch F33",
+  "beleg": "+534.996 Aufrufe seit gestern Abend (jetzt 1.964.171). Davon kommen 485.983 von F33. YouTube ohne F33: +46.021."
+ },
+ {
+  "id": "2026-12-26-06",
+  "datum": "2026-12-26",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F32 (Karton) bleibt schwach",
+  "beleg": "7.225 Aufrufe nach 35 Stunden, erwartet waren 25–50K in 24 Stunden. F31 lag nach 35 Stunden bei 62.557."
+ },
+ {
+  "id": "2026-12-26-07",
+  "datum": "2026-12-26",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "Die Verknüpfung mit F24 zeigt noch keine klare Wirkung",
+  "beleg": "F24 hat +12.376 Aufrufe in 24 Stunden, am Tag davor +11.707 in 21 Stunden. F33 läuft aber erst seit gut 11 Stunden."
+ },
+ {
+  "id": "2026-12-26-08",
+  "datum": "2026-12-26",
+  "art": "Auffälligkeit",
+  "plattform": "TikTok",
+  "punkt": "Follower kommen bei F33 vor allem über die Menge",
+  "beleg": "182 Follower sind 1,1 je 1.000 Aufrufe. F31 schafft 9,8 und F26 6,5 je 1.000."
+ },
+ {
+  "id": "2026-12-26-09",
+  "datum": "2026-12-26",
+  "art": "Vorschlag",
+  "plattform": "YouTube, TikTok",
+  "punkt": "F35 (28.12.) prüfen: geplant war noch die alte Ohrenschützer-Folge",
+  "beleg": "Die Folge wurde heute um 21:14 durch „Braunes Rauschen“ ersetzt. Beim Auslesen gegen 21 Uhr war F35 auf YouTube und TikTok schon geplant."
+ },
+ {
+  "id": "2026-12-26-10",
+  "datum": "2026-12-26",
+  "art": "Vorschlag",
+  "plattform": "Instagram",
+  "punkt": "F34 morgen um 12:00 auf Instagram hochladen",
+  "beleg": "Dort ist noch nichts geplant. F33 hat auf Instagram 6.483 Aufrufe in gut 9 Stunden, F32 hatte 1.744 in knapp 9."
+ },
+ {
+  "id": "2026-12-26-11",
+  "datum": "2026-12-26",
+  "art": "Vorschlag",
+  "plattform": "Alle",
+  "punkt": "Jede neue Folge braucht einen Satz, den man jemandem schickt",
+  "beleg": "F33 und F24 sind die zwei größten Folgen auf YouTube und TikTok. Beide lösen ein akutes Silvester-Problem, und F33 hat auf YouTube die höchste Weiterleitungsrate aller Folgen (0,80 %)."
  }
 ]

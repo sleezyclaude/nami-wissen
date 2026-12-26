@@ -231,3 +231,10 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - TT F32 (09:00): 2.794 in 11,9 h, 69 % nach 3 s, 13 Follower. F31 22 Follower bei 2.169 Aufrufen (10 je 1.000). IG F32 1.744 in 8,9 h.
 - Seit 25.12. 00 Uhr: F33-F35 auf YT mit F24 verknüpft + Weiterschick-Satz. Wirkung ab 27.12. prüfen. F33-Erwartung gesenkt auf 40-100K/24 h.
 - F01-Instagram fehlte in der Meta-Liste (28-Tage-Fenster), Wert vom 24.12. bleibt. TikTok-Kurven nur für F23/F24/F27-F32 neu gelesen und übernommen, ältere vom 24.12.; YT-Kurven F22-F31 neu.
+
+### Update 2026-12-26 21:20 (Komplettabgleich)
+- 32 Folgen (F09 fehlt), 122 Zeilen, 1.964.171 Aufrufe (+534.996, davon F33 485.983). YT 2.296 Abos (+460), TT 437 (+142), IG 142 (+8), FB 4 (nicht neu gelesen).
+- F33 Silvester-Plan = größtes Video: YT 307.660 in 11,3 h (F24 307.048), Shares 0,80 %, +388 Abos. TT 171.799 in 12,5 h, Shares 1,52 %, 182 Follower. IG 6.483. Bindung normal (70,5 % bleiben), das Weiterschicken macht den Unterschied.
+- F32 Karton bleibt schwach: YT 7.225 nach 35 h. 25.12.: 51.509 YT-Aufrufe, +73 Abos. Verknüpfung F33 zu F24 noch ohne klare Wirkung, am 27.12. erneut prüfen.
+- F35 seit 21:14 = Braunes Rauschen (vorher Ohrenschützer). F34 und F35 waren auf YT/TT geplant (gegen 21 Uhr), F36 nirgends, Instagram F34-F36 offen. Prognosen F34/F35 angehoben, F36 ergänzt.
+- YT-Tageswert 22.12. von YouTube leicht korrigiert (160.124 auf 159.445).

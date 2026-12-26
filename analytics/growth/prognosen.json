@@ -128,19 +128,31 @@
   "tt_zeit": "09:00",
   "rating": 8,
   "begruendung": "Neues Format mit starkem Gefühl und klarer Zeitleiste, genau zur Silvester-Welle (F24 wächst gerade wieder). Risiko: 48 s sind länger als die letzten Treffer (34-40 s), und Geschichten lagen bisher unter Problem-Lösung.",
-  "erwartung": "YT 40–90K in 24 h, viele Weiterleitungen auf Instagram",
-  "bewertet_am": "2026-12-23"
+  "erwartung": "YT 60–150K in 24 h (angehoben 26.12.: F33 zum selben Thema schaffte 308K in 11 h)",
+  "bewertet_am": "2026-12-26"
  },
  {
   "folge": "F35",
-  "titel": "Ohrenschützer an Silvester",
+  "titel": "Braunes Rauschen gegen Silvesterknaller",
   "format": "Problem-Lösung",
   "release": "2026-12-28T10:00:00+01:00",
   "plattformen": "YT 10:00 · TT 09:00 · IG 12:00 · FB 19:00",
   "tt_zeit": "09:00",
+  "rating": 8,
+  "begruendung": "Ersetzt seit 26.12. die Ohrenschützer-Folge. Ein Trick, den jeder sofort umsetzen kann, 3 Tage vor Silvester. Risiko: 41,8 s und die dritte Silvester-Folge in Folge.",
+  "erwartung": "YT 50–120K in 24 h",
+  "bewertet_am": "2026-12-26"
+ },
+ {
+  "folge": "F36",
+  "titel": "Streusalz an den Pfoten",
+  "format": "Problem-Lösung",
+  "release": "2026-12-29T10:00:00+01:00",
+  "plattformen": "YT 10:00 · TT 09:00 · IG 12:00 · FB 19:00 (noch nicht eingeplant)",
+  "tt_zeit": "09:00",
   "rating": 7,
-  "begruendung": "Bewährtes Muster mit 3 Schritten und Handlungsdruck („Fang heute an“). Engeres Thema als F33, weil nicht jeder Ohrenschützer nutzt.",
-  "erwartung": "YT 30–70K in 24 h",
-  "bewertet_am": "2026-12-23"
+  "begruendung": "Akutes Winterproblem, das fast jeder Halter beim Spaziergang hat. Risiko: 41 s, und die Aufmerksamkeit liegt bis zum 31.12. bei Silvester.",
+  "erwartung": "YT 30–80K in 24 h",
+  "bewertet_am": "2026-12-26"
  }
 ]

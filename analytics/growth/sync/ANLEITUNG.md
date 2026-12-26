@@ -21,3 +21,10 @@ Fehlt der Browser (Mac aus): nichts erfinden, kurz sagen; am nächsten Tag holen
 - YouTube-Skript erst fertig laufen lassen (window.done=1), bevor der Tab weiterleitet. Im Hintergrund braucht es ~8 s je Video.
 - TikTok „neue Follower“ neuer Folgen steht unter realtime_new_followers. Leere Kurve in tt.txt ist erlaubt, dann bleibt die alte Kurve stehen.
 - Tageswerte YouTube aus dem Diagramm: Wert = Achsenmaximum*(1-y/271), Summe muss die 28-Tage-Gesamtzahl der Tabelle ergeben.
+
+**Ergänzt 26.12.:**
+- YouTube: höchstens ~16 Videos mit Kurve je Tab, danach neuen Tab öffnen (zweiter Lauf im selben Tab friert ein). Ältere Folgen ohne Kurve lesen, die alte Kurve bleibt stehen.
+- TikTok: lange Schleifen laufen nach dem 45-s-Limit im Hintergrund weiter, Ergebnis in window.O ablegen und später lesen. `video_uv` einzeln anfragen (type_requests [{insigh_type:'video_uv',aweme_id}]). `unique_viewer_num` gilt fürs ganze Konto, nicht je Video. Ganz neue Folgen haben noch keine Reichweite (status 2).
+- Meta: Liste in 350-px-Schritten scrollen (600 überspringt Zeilen).
+- CTR nur über Kanalanalyse, Karte „Abonnenten“, nicht über die Explore-Adresse.
+- Tageswerte YouTube: YouTube korrigiert ältere Tage leicht; Summe des Diagramms prüfen und geänderte Tage mitschreiben.
