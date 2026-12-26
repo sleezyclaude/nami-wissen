@@ -4,7 +4,7 @@ window.W=ms=>new Promise(r=>setTimeout(r,ms));
 // ---------- TikTok Studio, Seite /tiktokstudio/comment ----------
 window.SC=()=>[...document.querySelectorAll('div')].find(e=>e.scrollHeight>e.clientHeight+50&&/auto|scroll/.test(getComputedStyle(e).overflowY));
 window.rowOf=(u,frag)=>[...document.querySelectorAll('[data-tt="components_MessageCell_FlexColumn"]')].filter(e=>e.innerText.trim().startsWith(u)&&e.innerText.includes(frag)).sort((a,b)=>a.innerText.length-b.innerText.length)[0];
-window.findRow=async(u,frag)=>{SC().scrollTop=0;await W(900);for(let k=0;k<45;k++){const r=rowOf(u,frag);if(r)return r;SC().scrollTop+=450;await W(260)}};
+window.findRow=async(u,frag)=>{SC().scrollTop=0;await W(1200);for(let k=0;k<70;k++){const r=rowOf(u,frag);if(r)return r;SC().scrollTop+=300;await W(330)}};
 window.reply=async(u,frag,text)=>{
   if([...text].length>146)return u+': zu lang';
   let r=await findRow(u,frag);if(!r)return u+': nicht gefunden';
