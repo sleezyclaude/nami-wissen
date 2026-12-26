@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 26.12.2026 · Cover: keine roten Kreise als Dauerlösung, jede Folge eigene Bildidee; F37 bis F42 neu gebaut · Maurice · regeln/09
 - 26.12.2026 · „Braunes Rauschen“ ist jetzt F35 (Mo 28.12.), Ohrenschützer-Folge ersetzt (nicht hochladen, nichts gelöscht), Nummer 43 wieder frei · Maurice · folgen/FOLGEN_LOG.md, regeln/09, content-intelligence/folgen
 - 26.12.2026 · Neue Cover für F37 bis F42 nach Muster F33 (riesiges Gesicht, ein Gegenstand im roten Ring), bisherige Hauptcover sind die Alternativen · Maurice („soll wieder zum clicken verleiten so wie folge 33“) · regeln/09
 - 26.12.2026 · Braunes Rauschen gebaut (Ersatzthema für die Ohrenschützer-Folge am 28.12.), wartet auf Abnahme · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/35-braunes-rauschen, regeln/09
