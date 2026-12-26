@@ -79,6 +79,7 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 | Folge | Datum | Format | Text | Grund | Kontrast/Unruhe | CTR (Impr.) |
 |---|---|---|---|---|---|---|
 | F42 | 26.12. | S Situation mit Pfeilen | WER ZIEHT? (Alt.: WERD ZUM BAUM! S Situation (Baum)) | Winterlandschaft | 0,25 / 0,26 (über 0,18, weil Umgebung gewünscht) | offen |
+| F43 | 26.12. | Z Aufforderung | MACH DAS AN! (Alt.: SCHNARCHT ER? S Situation) | Silvester-Wohnzimmer | nicht gemessen | offen |
 | F41 | 26.12. | V Vergleich | HEUTE / MORGEN (Alt.: MORGEN ALLEIN? S Situation) | Flur, geteilt heute/morgen | 0,28 / 0,23 (über 0,18, weil Umgebung gewünscht) | offen |
 | F40 | 26.12. | S Situation | ICH WILL NICHT! (Alt.: NOCH ANGST? S Situation (Mülltonne)) | Flur mit offener Tür | 0,27 / 0,24 (über 0,18, weil Umgebung gewünscht) | offen |
 | F39 | 26.12. | N Nah (Objekt im Maul) | SPUCK AUS! (Alt.: NICHT ANFASSEN! O Objekt) | Winterstraße bei Tag | 0,25 / 0,23 (über 0,18, weil Umgebung gewünscht) | offen |
