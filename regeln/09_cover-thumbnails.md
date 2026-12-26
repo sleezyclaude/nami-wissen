@@ -78,6 +78,12 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 ## 7. Cover-Log (neueste oben; CTR erst ab ≥ 500 Impressionen)
 | Folge | Datum | Format | Text | Grund | Kontrast/Unruhe | CTR (Impr.) |
 |---|---|---|---|---|---|---|
+| F42 | 26.12. | S Situation mit Pfeilen | WER ZIEHT? (Alt.: WERD ZUM BAUM! S Situation (Baum)) | Winterlandschaft | 0,25 / 0,26 (über 0,18, weil Umgebung gewünscht) | offen |
+| F41 | 26.12. | V Vergleich | HEUTE / MORGEN (Alt.: MORGEN ALLEIN? S Situation) | Flur, geteilt heute/morgen | 0,28 / 0,23 (über 0,18, weil Umgebung gewünscht) | offen |
+| F40 | 26.12. | S Situation | ICH WILL NICHT! (Alt.: NOCH ANGST? S Situation (Mülltonne)) | Flur mit offener Tür | 0,27 / 0,24 (über 0,18, weil Umgebung gewünscht) | offen |
+| F39 | 26.12. | N Nah (Objekt im Maul) | SPUCK AUS! (Alt.: NICHT ANFASSEN! O Objekt) | Winterstraße bei Tag | 0,25 / 0,23 (über 0,18, weil Umgebung gewünscht) | offen |
+| F38 | 26.12. | S Situation | RUNTER! (Alt.: NEIN = SPIEL? N Kopf-Welt) | Flur mit Haustür | 0,25 / 0,24 (über 0,18, weil Umgebung gewünscht) | offen |
+| F37 | 26.12. | Z Zahl | 23:59 UHR! (Alt.: LEINE DRAN! S Situation) | Silvester-Wohnzimmer Nacht | 0,27 / 0,19 (über 0,18, weil Umgebung gewünscht) | offen |
 | F36 | 23.12. | N Nah (wunde Pfote groß vor Nami) | NUR SALZ? (Alt.: DAS BRENNT! S Situation) | blaue Winterstraße mit Salz | 0,26 / 0,26 (über 0,18, weil Umgebung gewünscht) | offen |
 | F35 | 22.12. | S Situation (Fassung 2) | HILFT DAS? (Alt.: NICHT SO!) | Silvester-Wohnzimmer mit Feuerwerk, lila | 0,24 / 0,20 (über 0,18, weil Umgebung gewünscht) | offen |
 | F34 | 22.12. | S Situation | KOMM ZURÜCK! (Alt.: BIST DU DAS? N Auge) | lila-rosa Schnee | 0,23 / 0,19 (knapp über 0,18) | offen |
