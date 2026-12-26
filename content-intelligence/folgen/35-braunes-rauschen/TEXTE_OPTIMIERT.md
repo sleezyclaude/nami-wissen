@@ -1,10 +1,10 @@
-# F43 Braunes Rauschen – optimierte Metadaten (TEXTE_OPTIMIERT.md)
+# F35 Braunes Rauschen – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
-- **Status:** fertig gebaut 26.12.2026, wartet auf Maurices Abnahme, Termin Mo 28.12.2026 (Ersatz für F35 Ohrenschützer)
-- **Datei:** `nami_43_braunes_rauschen.mp4` (41,8 s) · **Cover:** `nami_43_cover.jpg` („MACH DAS AN!“), Alternative `thumbnails/nami_43_cover_alternative_1080x1920.jpg` („SCHNARCHT ER?“)
+- **Status:** fertig gebaut 26.12.2026, wartet auf Maurices Abnahme, Termin Mo 28.12.2026 (ersetzt die Ohrenschützer-Folge)
+- **Datei:** `nami_35_braunes_rauschen.mp4` (41,8 s) · **Cover:** `nami_35_cover.jpg` („MACH DAS AN!“), Alternative `thumbnails/nami_35_cover_alternative_1080x1920.jpg` („SCHNARCHT ER?“)
 - **Format:** Problem-Lösung „Nami hilft“, 3 Schritte
 - **Hauptsuchbegriff:** braunes Rauschen Hund / Hund Silvester beruhigen
-- **„Ähnliches Video“ (YouTube):** F24, wie bei F33 bis F35
+- **„Ähnliches Video“ (YouTube):** F24, wie bei F33 bis F34
 - **Satz zum Weiterschicken:** Schick das deinem Freund, wenn er schnarcht.
 
 ## YouTube Shorts (10 Uhr)
