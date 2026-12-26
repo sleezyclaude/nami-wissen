@@ -1,3 +1,5 @@
+> **ERSETZT am 26.12.2026, nicht hochladen.** F35 ist jetzt „Braunes Rauschen“ (35-braunes-rauschen).
+
 # F35 – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
 - **Status:** fertig, wartet auf Maurices OK, Vorschlag Mo 28.12.2026 (Kalender im Video zeigt den 28.)

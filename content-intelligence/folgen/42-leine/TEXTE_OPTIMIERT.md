@@ -1,7 +1,7 @@
 # F42 An der Leine ziehen (F07 neu) – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
 - **Status:** fertig gebaut 26.12.2026, wartet auf Maurices Abnahme, Termin Mo 4.1.2027
-- **Datei:** `nami_42_leine.mp4` (38,7 s) · **Cover:** `nami_42_cover.jpg` („WER ZIEHT?“), Alternative `thumbnails/nami_42_cover_alternative_1080x1920.jpg` („WERD ZUM BAUM!“)
+- **Datei:** `nami_42_leine.mp4` (38,7 s) · **Cover:** `nami_42_cover.jpg` („DU BIST SCHULD!“), Alternative `thumbnails/nami_42_cover_alternative_1080x1920.jpg` („WER ZIEHT?“)
 - **Format:** Problem-Lösung „Nami hilft“, 3 Schritte
 - **Hauptsuchbegriff:** Hund zieht an der Leine / Leinenführigkeit
 - **„Ähnliches Video“ (YouTube):** F24, wie bei F33 bis F35

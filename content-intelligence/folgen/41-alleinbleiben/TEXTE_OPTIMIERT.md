@@ -1,7 +1,7 @@
 # F41 Alleinbleiben nach den Feiertagen (F15 neu) – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
 - **Status:** fertig gebaut 26.12.2026, wartet auf Maurices Abnahme, Termin So 3.1.2027
-- **Datei:** `nami_41_alleinbleiben.mp4` (39,7 s) · **Cover:** `nami_41_cover.jpg` („HEUTE / MORGEN“), Alternative `thumbnails/nami_41_cover_alternative_1080x1920.jpg` („MORGEN ALLEIN?“)
+- **Datei:** `nami_41_alleinbleiben.mp4` (39,7 s) · **Cover:** `nami_41_cover.jpg` („MORGEN ALLEIN?“), Alternative `thumbnails/nami_41_cover_alternative_1080x1920.jpg` („HEUTE / MORGEN“)
 - **Format:** Problem-Lösung „Nami hilft“, 3 Schritte
 - **Hauptsuchbegriff:** Hund alleine lassen üben / Hund alleine bleiben
 - **„Ähnliches Video“ (YouTube):** F24, wie bei F33 bis F35

@@ -1,7 +1,7 @@
 # F37 Silvesternacht, Stunde für Stunde – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
 - **Status:** fertig gebaut 26.12.2026, wartet auf Maurices Abnahme, Termin Mi 30.12.2026
-- **Datei:** `nami_37_silvesternacht.mp4` (38,0 s) · **Cover:** `nami_37_cover.jpg` („23:59 UHR!“), Alternative `thumbnails/nami_37_cover_alternative_1080x1920.jpg` („LEINE DRAN!“)
+- **Datei:** `nami_37_silvesternacht.mp4` (38,0 s) · **Cover:** `nami_37_cover.jpg` („MORGEN KNALLT’S!“), Alternative `thumbnails/nami_37_cover_alternative_1080x1920.jpg` („23:59 UHR!“)
 - **Format:** Problem-Lösung „Nami hilft“, Zeitplan mit vier Uhrzeiten
 - **Hauptsuchbegriff:** Silvester mit Hund / Hund Silvester Angst Tipps
 - **„Ähnliches Video“ (YouTube):** F24, wie bei F33 bis F35

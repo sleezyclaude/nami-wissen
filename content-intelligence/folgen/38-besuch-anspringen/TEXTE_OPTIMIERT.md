@@ -1,7 +1,7 @@
 # F38 Besuch anspringen (F08 neu) – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
 - **Status:** fertig gebaut 26.12.2026, wartet auf Maurices Abnahme, Termin Do 31.12.2026
-- **Datei:** `nami_38_besuch_anspringen.mp4` (38,1 s) · **Cover:** `nami_38_cover.jpg` („RUNTER!“), Alternative `thumbnails/nami_38_cover_alternative_1080x1920.jpg` („NEIN = SPIEL?“)
+- **Datei:** `nami_38_besuch_anspringen.mp4` (38,1 s) · **Cover:** `nami_38_cover.jpg` („NICHT SCHUBSEN!“), Alternative `thumbnails/nami_38_cover_alternative_1080x1920.jpg` („RUNTER!“)
 - **Format:** Problem-Lösung „Nami hilft“, 3 Schritte
 - **Hauptsuchbegriff:** Hund springt Besuch an / Hund anspringen abgewöhnen
 - **„Ähnliches Video“ (YouTube):** F24, wie bei F33 bis F35

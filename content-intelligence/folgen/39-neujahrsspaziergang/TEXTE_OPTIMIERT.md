@@ -1,7 +1,7 @@
 # F39 Neujahrsspaziergang, 3 Gefahren – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
 - **Status:** fertig gebaut 26.12.2026, wartet auf Maurices Abnahme, Termin Fr 1.1.2027
-- **Datei:** `nami_39_neujahrsspaziergang.mp4` (39,8 s) · **Cover:** `nami_39_cover.jpg` („SPUCK AUS!“), Alternative `thumbnails/nami_39_cover_alternative_1080x1920.jpg` („NICHT ANFASSEN!“)
+- **Datei:** `nami_39_neujahrsspaziergang.mp4` (39,8 s) · **Cover:** `nami_39_cover.jpg` („HEUTE GEFÄHRLICH!“), Alternative `thumbnails/nami_39_cover_alternative_1080x1920.jpg` („SPUCK AUS!“)
 - **Format:** Problem-Lösung „Nami hilft“, Countdown 3-2-1
 - **Hauptsuchbegriff:** Neujahr Hund Spaziergang / Hund frisst Böller
 - **„Ähnliches Video“ (YouTube):** F24, wie bei F33 bis F35

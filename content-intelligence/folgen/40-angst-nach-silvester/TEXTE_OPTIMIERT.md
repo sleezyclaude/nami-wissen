@@ -1,7 +1,7 @@
 # F40 Seit Silvester will ich nicht mehr raus – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
 - **Status:** fertig gebaut 26.12.2026, wartet auf Maurices Abnahme, Termin Sa 2.1.2027
-- **Datei:** `nami_40_angst_nach_silvester.mp4` (37,1 s) · **Cover:** `nami_40_cover.jpg` („ICH WILL NICHT!“), Alternative `thumbnails/nami_40_cover_alternative_1080x1920.jpg` („NOCH ANGST?“)
+- **Datei:** `nami_40_angst_nach_silvester.mp4` (37,1 s) · **Cover:** `nami_40_cover.jpg` („ZIEH MICH NICHT!“), Alternative `thumbnails/nami_40_cover_alternative_1080x1920.jpg` („ICH WILL NICHT!“)
 - **Format:** Problem-Lösung „Nami hilft“, 3 Schritte
 - **Hauptsuchbegriff:** Hund will nach Silvester nicht mehr raus / Hund Angst nach Silvester
 - **„Ähnliches Video“ (YouTube):** F24, wie bei F33 bis F35
