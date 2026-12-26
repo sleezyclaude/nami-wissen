@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 26.12.2026 · Beantwortete Kommentare auch liken, auf YouTube bei manchen ein Herz · Maurice · regeln/12_kommentare.md, technik/kommentar_skript.js
 - 26.12.2026 · Kommentare: jede Runde auch Nachfragen unter eigenen TikTok-Antworten prüfen, TikTok hat Vorrang · Maurice/Praxis · regeln/12_kommentare.md
 - 26.12.2026 · Kommentare dürfen auch lustig sein, aber nicht cringe · Maurice · regeln/12_kommentare.md
 - 26.12.2026 · Kommentar-Agent: YouTube + TikTok, etwa 2/3 der ernsthaften Kommentare, kurz und menschlich, ohne Einzelfreigabe · Maurice · regeln/12_kommentare.md, technik/kommentar_skript.js

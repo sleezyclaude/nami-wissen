@@ -42,3 +42,39 @@ window.ytReply=async(u,frag,text)=>{
   send[0].click();await W(5000);
   return u+': '+(f()&&f().innerText.includes('@itsnami')?'OK':'? im Browser prüfen');
 };
+
+// ---------- Liken und Herz (26.12.2026) ----------
+// YouTube: nur klicken, wenn noch nicht aktiv. herz=true gibt zusätzlich das Herz.
+window.yt=(u,frag)=>[...document.querySelectorAll('ytcp-comment-thread')].find(e=>e.innerText.trim().startsWith('@'+u)&&e.innerText.includes(frag));
+window.ytLike=async(u,frag,herz)=>{
+  const c=yt(u,frag)?.querySelector('ytcp-comment');if(!c)return u+': nicht gefunden';
+  c.scrollIntoView({block:'center'});await W(500);
+  c.querySelector('ytcp-icon-button[aria-label="Mag ich"]')?.click();await W(2000);
+  if(herz){c.querySelector('ytcp-icon-button[aria-label="Herz geben"]')?.click();await W(2000)}
+  return u+': '+(c.querySelector('#like-button').hasAttribute('active')?'Like':'kein Like')+(c.querySelector('[aria-label="Herz entfernen"]')?' + Herz':'');
+};
+// Nachfrage in einem Verlauf beantworten: u=Name, pf=Textstück des Hauptkommentars, f=Textstück der Nachfrage
+window.ytSub=async(u,pf,f,text)=>{
+  const T=()=>yt(u,pf);if(!T())return u+': nicht gefunden';
+  T().scrollIntoView({block:'center'});
+  if(T().querySelectorAll('ytcp-comment').length<2){[...T().querySelectorAll('ytcp-button,button')].find(e=>e.offsetParent&&/^\d+\s+Antwort/.test(e.innerText.trim())).click();await W(3500)}
+  const c=[...T().querySelectorAll('ytcp-comment')].filter(x=>x.innerText.includes(f)).pop();if(!c)return u+': Nachfrage fehlt';
+  const btn=(e,n)=>[...e.querySelectorAll('ytcp-button')].filter(b=>b.offsetParent&&b.innerText.trim()==n);
+  btn(c,'Antworten')[0].click();await W(2000);
+  const ta=[...T().querySelectorAll('textarea')].filter(t=>t.offsetParent);if(ta.length!=1)return u+': Felder '+ta.length;
+  ta[0].focus();ta[0].select();document.execCommand('insertText',false,text);await W(1500);
+  if(ta[0].value!==text)return u+': Text falsch';
+  let p=btn(T(),'Abbrechen')[0];while(p&&!btn(p,'Antworten').length)p=p.parentElement;
+  const s=btn(p,'Antworten');if(s.length!=1)return u+': Knopf '+s.length;
+  s[0].click();await W(5000);
+  return u+': '+(T().innerText.includes(text.slice(0,20))?'OK':'? im Browser prüfen');
+};
+// TikTok: HeartBold = offen, HeartFill = schon geliked
+window.ttHerz=e=>[...e.querySelectorAll('svg')].filter(s=>s.getBoundingClientRect().width>0&&/^Heart/.test(s.parentElement.getAttribute('data-icon')||'')).map(s=>s.parentElement)[0];
+window.ttLike=async(u,frag)=>{
+  const r=await findRow(u,frag);if(!r)return u+': nicht gefunden';
+  r.scrollIntoView({block:'center'});await W(400);
+  const h=ttHerz(rowOf(u,frag));if(h?.getAttribute('data-icon')=='HeartFill')return u+': schon geliked';
+  h.click();await W(2000);
+  return u+': '+(ttHerz(rowOf(u,frag))?.getAttribute('data-icon')=='HeartFill'?'Like':'? prüfen');
+};
