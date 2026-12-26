@@ -83,7 +83,7 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 | F41 | 26.12. (Fassung 3) | S Situation (zwischen Frauchens Beinen, Schlüssel in der Hand) | MORGEN ALLEIN? (Alt.: HEUTE / MORGEN) | Wohnzimmer Nacht | 0,24 / 0,21 (über 0,18, weil Umgebung gewünscht) | offen |
 | F40 | 26.12. (Fassung 3) | S Situation (Blick des Menschen an der Leine entlang) | ZIEH MICH NICHT! (Alt.: ICH WILL NICHT!) | Flur, offene Tür | 0,26 / 0,26 (über 0,18, weil Umgebung gewünscht) | offen |
 | F39 | 26.12. (Fassung 3) | S Situation (Riesenböller mit brennender Lunte vorn) | HEUTE GEFÄHRLICH! (Alt.: SPUCK AUS!) | Winterstraße | 0,26 / 0,24 (über 0,18, weil Umgebung gewünscht) | offen |
-| F38 | 26.12. (Fassung 3) | S Situation (Sprung in die Kamera, zwei Riesenpfoten) | NICHT SCHUBSEN! (Alt.: RUNTER!) | Flur | 0,27 / 0,27 (über 0,18, weil Umgebung gewünscht) | offen |
+| F38 | 26.12. (Fassung 3) | S Situation (zwei Hände drücken Nami weg, sie findet es lustig) | NICHT SCHUBSEN! (Alt.: RUNTER!) | Flur | 0,27 / 0,27 (über 0,18, weil Umgebung gewünscht) | offen |
 | F37 | 26.12. (Fassung 3) | S Situation (Nami lugt mit Pfoten hinter dem Sofa hervor, Feuerwerk explodiert) | MORGEN KNALLT’S! (Alt.: 23:59 UHR!) | Silvesterhimmel | 0,29 / 0,27 (über 0,18, weil Umgebung gewünscht) | offen |
 | F42 (Fassung 1, ersetzt) | 26.12. | S Situation mit Pfeilen | WER ZIEHT? (Alt.: WERD ZUM BAUM! S Situation (Baum)) | Winterlandschaft | 0,25 / 0,26 (über 0,18, weil Umgebung gewünscht) | offen |
 | F35 | 26.12. | Z Aufforderung | MACH DAS AN! (Alt.: SCHNARCHT ER? S Situation) | Silvester-Wohnzimmer | nicht gemessen | offen |
