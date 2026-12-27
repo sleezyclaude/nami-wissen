@@ -154,5 +154,77 @@
   "begruendung": "Akutes Winterproblem, das fast jeder Halter beim Spaziergang hat. Risiko: 41 s, und die Aufmerksamkeit liegt bis zum 31.12. bei Silvester.",
   "erwartung": "YT 30–80K in 24 h",
   "bewertet_am": "2026-12-26"
+ },
+ {
+  "folge": "F37",
+  "titel": "Silvesternacht, Stunde für Stunde",
+  "format": "Problem-Lösung",
+  "release": "2026-12-30T10:00:00+01:00",
+  "plattformen": "YT 10:00 · TT 09:00 · IG 10:00 · FB 19:00",
+  "tt_zeit": "09:00",
+  "rating": 9,
+  "begruendung": "Gleiches Rezept wie F33: akutes Problem, klarer Plan, einen Tag vor Silvester. Risiko: Viele haben den Plan aus F33 schon gesehen.",
+  "erwartung": "YT 80–200K in 24 h",
+  "bewertet_am": "2026-12-27"
+ },
+ {
+  "folge": "F38",
+  "titel": "Hund springt Besuch an",
+  "format": "Problem-Lösung",
+  "release": "2026-12-31T10:00:00+01:00",
+  "plattformen": "YT 10:00 · TT 09:00 · IG 10:00 · FB 19:00",
+  "tt_zeit": "09:00",
+  "rating": 7,
+  "begruendung": "Alltagsproblem, passt zum Besuch an Silvester. Risiko: Am Abend sind viele nicht am Handy, und das Thema ist nicht so dringend wie die Knallerei.",
+  "erwartung": "YT 30–80K in 24 h",
+  "bewertet_am": "2026-12-27"
+ },
+ {
+  "folge": "F39",
+  "titel": "Neujahrsspaziergang: 3 Gefahren",
+  "format": "Problem-Lösung",
+  "release": "2027-01-01T10:00:00+01:00",
+  "plattformen": "YT 10:00 · TT 09:00 · IG 10:00 · FB 19:00",
+  "tt_zeit": "09:00",
+  "rating": 8,
+  "begruendung": "Gefahren-Countdown wie F25 und F29, genau am passenden Morgen. Risiko: Neujahr ist ein ruhiger Tag.",
+  "erwartung": "YT 40–120K in 24 h",
+  "bewertet_am": "2026-12-27"
+ },
+ {
+  "folge": "F40",
+  "titel": "Hund will nach Silvester nicht raus",
+  "format": "Problem-Lösung",
+  "release": "2027-01-02T10:00:00+01:00",
+  "plattformen": "YT 10:00 · TT 09:00 · IG 10:00 · FB 19:00",
+  "tt_zeit": "09:00",
+  "rating": 8,
+  "begruendung": "Folgeproblem der Silvester-Welle, akut für ängstliche Hunde. Risiko: betrifft nur einen Teil der Halter.",
+  "erwartung": "YT 40–100K in 24 h",
+  "bewertet_am": "2026-12-27"
+ },
+ {
+  "folge": "F41",
+  "titel": "Alleinbleiben üben",
+  "format": "Problem-Lösung",
+  "release": "2027-01-03T10:00:00+01:00",
+  "plattformen": "YT 10:00 · TT 09:00 · IG 10:00 · FB 19:00",
+  "tt_zeit": "09:00",
+  "rating": 7,
+  "begruendung": "Neuauflage von F15, der besten Abo-Folge unter den alten (159 Abos bei 8.883 Aufrufen). Passt zum Ende der Ferien.",
+  "erwartung": "YT 30–80K in 24 h",
+  "bewertet_am": "2026-12-27"
+ },
+ {
+  "folge": "F42",
+  "titel": "Hund zieht an der Leine",
+  "format": "Problem-Lösung",
+  "release": "2027-01-04T10:00:00+01:00",
+  "plattformen": "YT 10:00 · TT 09:00 · IG 10:00 · FB 19:00",
+  "tt_zeit": "09:00",
+  "rating": 7,
+  "begruendung": "Neuauflage von F07, Problem fast aller Halter. Risiko: kein Anlass mit Zeitdruck.",
+  "erwartung": "YT 30–80K in 24 h",
+  "bewertet_am": "2026-12-27"
  }
 ]

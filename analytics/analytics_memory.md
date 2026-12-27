@@ -245,3 +245,11 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - Stufe 1 (500 Abos, 3 Uploads/90 T, 3 Mio. aktive Shorts-Aufrufe/90 T) bei Tempo 18.-26.12. (158K/Tag) ~19.1., 118K/Tag ~26.1., 60K/Tag ~Ende Feb. Stufe 2: 1.000 Abos + 10 Mio. (Bewerbung bis 31.1.), ab 1.2.2027 20 Mio.; Shorts-Geld nur bei laufend 10 Mio./90 T. Aktuell ~92K aktive/Tag, nötig für 20 Mio. 222K/Tag.
 - 2-Faktor-Anmeldung fehlt noch. YT-Regel: eigene Figur + eigene Geschichte mit KI erlaubt, Schablonen/Massenware und wiederholte leidende Tiere nicht. Beispiel Verdienst: 9 Mio. aktive Aufrufe = ca. 2.600 $ (ein Reddit-Creator, Cartoon Brew).
 - F34-F42 laut Upload-Thread auf allen vier Plattformen geplant (auch IG). Feste Zeiten ab F34: TT 9:00, YT + IG 10:00, FB 19:00. TikTok-Zeittest beendet (Maurice). Keine Upload-Erinnerungen für diese Folgen mehr geben.
+
+### Update 2026-12-27 20:55 (Komplettabgleich)
+- 33 Folgen (F09 fehlt), 126 Zeilen, 2.354.068 Aufrufe (+389.897, davon F33 262.703, F34 85.301). YT 2.690 Abos (+394), TT 501 (+64), IG 155 (+13), FB 4 (nicht neu gelesen).
+- 26.12. = Rekordtag YT: 473.193 Aufrufe, +586 Abos. 27.12. bis 20:55 gerechnet ~164K. YT-Tageswert 23.12. von YouTube korrigiert (186.383 auf 185.517).
+- F34 „Was wäre wenn“: YT 80.824 in 10,9 h (zweitstärkster Start), Ø 38 von 48 s, 71,8 % bleiben, aber nur 0,10 % Shares. Der Schub kam erst nachmittags (14:08: 8.785). TT nur 930 in 12 h, IG 3.460 in 11 h.
+- WIDERLEGT: F33 zieht F24 mit. F24 nur +3.432 in 24 h (davor +12.376).
+- YPP: 997.930 aktive Aufrufe (56,4 % aller, eigene Summe), Studio 434.993 (Stand 22.12.). Zieltage unverändert gerechnet: 3 Mio. vorsichtig 16.2., realistisch 24.1., optimistisch 16.1.; 10 Mio. realistisch Anfang Mai; 20 Mio. realistisch Ende August 2027.
+- TikTok ganz_gesehen für neue Folgen nur mit dem vollen Satz an type_requests (inkl. video_traffic_source_percent_realtime), sonst 0. Prognosen F37-F42 ergänzt.
