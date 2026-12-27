@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 27.12.2026 · Keine Katzen-Folge, in Kommentaren auch keine in Aussicht stellen · Maurice · regeln/12_kommentare.md
 - 26.12.2026 · Kommentare: vor dem Senden ganzen Text im Feld prüfen (eine TikTok-Antwort ging abgeschnitten raus) · Praxis · regeln/12_kommentare.md
 - 26.12.2026 · Beantwortete Kommentare auch liken, auf YouTube bei manchen ein Herz · Maurice · regeln/12_kommentare.md, technik/kommentar_skript.js
 - 26.12.2026 · Kommentare: jede Runde auch Nachfragen unter eigenen TikTok-Antworten prüfen, TikTok hat Vorrang · Maurice/Praxis · regeln/12_kommentare.md

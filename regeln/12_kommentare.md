@@ -10,6 +10,7 @@ Auftrag Maurice 26.12.2026: „kommentare auf youtube und tiktok glaubwürdig ku
 - 1 bis 2 kurze Sätze, Du-Form, Alltagsdeutsch, höchstens 1 Emoji. TikTok: höchstens 146 Zeichen (Feld kann 150).
 - Auf das eingehen, was die Person schreibt. Gern eine kurze Rückfrage („Hilft das gut?“). Jede Antwort anders, keine Bausteine, kein „Danke für deinen Kommentar“, kein Folgen-Aufruf, keine Links, keine Gedankenstriche.
 - **Humor (Maurice 26.12.: „gerne auch lustig, aber nicht cringe lustig“):** gern trocken und beiläufig, aus dem Kommentar heraus, ein Gedanke reicht. Nicht erklären, keine Wortspiele mit „pfote/wuff“, keine Jugendsprache nachmachen, keine Lach-Emoji-Ketten, nie auf Kosten der Person. Bei lockeren Kommentaren („meiner pennt einfach“) darf eine lustige Antwort sein, bei Angst, Krankheit oder Gefahr nicht.
+- **Keine Katzen-Folge (Maurice 27.12.: „ne keine katze“):** Fragen nach Katzen kurz mit einem Tipp beantworten, aber keine Katzen-Folge versprechen („kommt noch“, „steht auf der Liste“) und Maurice die Idee nicht mehr vorschlagen.
 - Kein Vorwurf. Tod oder Krankheit eines Tieres: nur Mitgefühl, kein Tipp, kein Witz.
 
 ## Liken und Herz (Maurice 26.12.: „ganz wichtig ist auch liken und bei manchen, wo du antwortest, auch das Herz auf YouTube“)
