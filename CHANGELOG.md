@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 28.12.2026 · F43 läuft Di 29.12. statt F36 Streusalz, F36 rückt hinter den 4.1. · Maurice · folgen/FOLGEN_LOG.md
 - 28.12.2026 · F43 „Kein Alkohol für Hunde“ gebaut (Idee am 27.12. angenommen), Texte und Cover-Log, nicht eingeplant; Übergang „zoomin“ zeigt Doppelfiguren, nicht mehr benutzen · Maurice-Auftrag/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/43-kein-alkohol, regeln/05, regeln/09
 - 26.12.2026 · Cover: keine roten Kreise als Dauerlösung, jede Folge eigene Bildidee; F37 bis F42 neu gebaut, Cover abgenommen („top“) · Maurice · regeln/09
 - 26.12.2026 · „Braunes Rauschen“ ist jetzt F35 (Mo 28.12.), Ohrenschützer-Folge ersetzt (nicht hochladen, nichts gelöscht), Nummer 43 wieder frei · Maurice · folgen/FOLGEN_LOG.md, regeln/09, content-intelligence/folgen

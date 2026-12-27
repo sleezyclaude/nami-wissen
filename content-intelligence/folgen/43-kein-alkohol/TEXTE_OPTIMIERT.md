@@ -1,6 +1,6 @@
 # F43 Kein Alkohol für Hunde – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
-- **Status:** fertig gebaut 28.12.2026, NICHT eingeplant. Maurice entscheidet, ob sie eine geplante Folge ersetzt (muss vor dem 31.12. laufen).
+- **Status:** fertig gebaut 28.12.2026, Termin Di 29.12.2026 statt F36 Streusalz (Maurice 28.12.)
 - **Datei:** `nami_43_kein_alkohol.mp4` (42,0 s) · **Cover:** `nami_43_cover.jpg` („NUR EIN SCHLUCK?“), Alternative `thumbnails/nami_43_cover_alternative_1080x1920.jpg` („NIE GEBEN!“)
 - **Format:** Problem-Lösung „Nami hilft“, Warnung und 3 Schritte
 - **Hauptsuchbegriff:** Hund Silvester Alkohol / Eierlikör Hund Silvester
