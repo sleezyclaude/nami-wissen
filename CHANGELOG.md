@@ -43,3 +43,4 @@ Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) 
 - 16.12.2026 · Repo angelegt aus Projekt-Gedächtnis (27 Notizen), Studio-Checkliste v1.2 + Upgrade-Standard, Storytelling-/Pausen-Standard, Thumbnail-Stil, IG-Audit, Statistik · Claude · alle
 - 2026-12-21: YouTube-Uploadzeit wieder 10:00 ab F29 (Maurice)
 - 2026-12-27: Berichte immer mit Pros/Cons, Motivation, Vergleich, Ausblick und Partner-Stand (Maurice); Zählweise Partnerprogramm korrigiert
+- 2026-12-27: Kooperationen im Video erlaubt, keine Affiliate-Links (Maurice); Media-Kit und Firmenliste erstellt

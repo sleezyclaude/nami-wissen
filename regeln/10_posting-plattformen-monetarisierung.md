@@ -52,3 +52,7 @@ Nach dem ersten 13:00-Start (F28) will Maurice YouTube wieder um 10:00: "das lie
 ## Berichte und Partner-Stand (27.12.2026, Maurice)
 - Jeder Bericht enthält ab jetzt immer: Pros und Cons, motivierende Worte, was der Kanal besser macht als andere, positive Aussichten und den Stand bis zum Geldverdienen.
 - YouTube zählt für das Partnerprogramm nur aktive Shorts-Aufrufe (rund 58 % der angezeigten). Amtlicher Stand: Studio, Einnahmen. Stufe 1: 500 Abos + 3 Mio. in 90 Tagen. Werbegeld: 1.000 Abos + 10 Mio., für Bewerbungen ab 1.2.2027 20 Mio.
+
+## Partnerfirmen im Video (27.12.2026, Maurice)
+- Bezahlte Kooperationen direkt im Video sind jetzt gewollt („nur reine Firmen, die ich im Video einbauen kann“). Keine Affiliate-Links. Ersetzt für Kooperationen die Regel „kein Verkauf im Video“ vom 12.12.
+- Klar als Werbung kennzeichnen, keine erfundenen Produkttests. Media-Kit: /mnt/project-files/monetarisierung/media-kit/, Firmenliste + Mail: https://claude.ai/artifact/CYqBcUdJbnHjpRHd82reKT
