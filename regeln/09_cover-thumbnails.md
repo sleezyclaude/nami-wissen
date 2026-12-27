@@ -79,6 +79,7 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 ## 7. Cover-Log (neueste oben; CTR erst ab ≥ 500 Impressionen)
 | Folge | Datum | Format | Text | Grund | Kontrast/Unruhe | CTR (Impr.) |
 |---|---|---|---|---|---|---|
+| F43 | 28.12. | S Situation (Riesenflasche gießt in Namis Napf) | NUR EIN SCHLUCK? (von Maurice gewählt 28.12.; Alt.: NIE GEBEN! mit schwindliger Nami neben der Flasche) | Wohnzimmer warmrot | nicht gemessen | offen |
 | F42 | 26.12. (Fassung 3) | S Situation (Frauchen fliegt waagerecht an der Leine hinterher) | DU BIST SCHULD! (Alt.: WER ZIEHT?) | Winterpark | 0,26 / 0,21 (über 0,18, weil Umgebung gewünscht) | offen |
 | F41 | 26.12. (Fassung 3) | S Situation (zwischen Frauchens Beinen, Schlüssel in der Hand) | MORGEN ALLEIN? (Alt.: HEUTE / MORGEN) | Wohnzimmer Nacht | 0,24 / 0,21 (über 0,18, weil Umgebung gewünscht) | offen |
 | F40 | 26.12. (Fassung 3) | S Situation (Blick des Menschen an der Leine entlang) | ZIEH MICH NICHT! (Alt.: ICH WILL NICHT!) | Flur, offene Tür | 0,26 / 0,26 (über 0,18, weil Umgebung gewünscht) | offen |
