@@ -2,6 +2,7 @@
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
 - 27.12.2026 · Keine Katzen-Folge, in Kommentaren auch keine in Aussicht stellen · Maurice · regeln/12_kommentare.md
+- 27.12.2026 · TikTok-Videoseite nur 2-3x am Tag ganz aufklappen, Sicherheits-Puzzle löst Maurice · Praxis · regeln/12_kommentare.md
 - 27.12.2026 · Hate-Kommentare löschen: Kandidaten mit Wortlaut zeigen, nach Maurices Ja löschen · Maurice · regeln/12_kommentare.md
 - 26.12.2026 · Kommentare: vor dem Senden ganzen Text im Feld prüfen (eine TikTok-Antwort ging abgeschnitten raus) · Praxis · regeln/12_kommentare.md
 - 26.12.2026 · Beantwortete Kommentare auch liken, auf YouTube bei manchen ein Herz · Maurice · regeln/12_kommentare.md, technik/kommentar_skript.js
