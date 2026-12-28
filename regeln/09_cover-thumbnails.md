@@ -81,7 +81,7 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 |---|---|---|---|---|---|---|
 | F47 | 28.12. | G Gesicht (Minka schreit vor einer riesigen Uhr) | 4 UHR NACHTS! (Alt.: BLEIB LIEGEN!) | dunkelblau, gelbe Uhr | nicht gemessen | offen |
 | F46 | 28.12. | S Situation (Minkas Bauch im Fangeisen, Hand greift hin) | FINGER WEG! (Alt.: NUR GUCKEN! Minka als Museumsbild) | rosa Streifen | nicht gemessen | offen |
-| F45 | 28.12. | G Gesichter (Nami und Minka erschrocken, Blitz dazwischen) | WIR HASSEN UNS? (Alt.: AUA! mit Pfotenhieb) | geteilt orange/lila | nicht gemessen | offen |
+| F45 | 28.12. | G Gesichter (Nami und Minka erschrocken, kleiner Comic-Blitz im Stern zwischen den Köpfen; der erste lange Blitz war Maurice 28.12. „komisch“) | WIR HASSEN UNS? (Alt.: AUA! mit Pfotenhieb) | geteilt orange/lila | nicht gemessen | offen |
 | F44 | 28.12. | S Situation (Hand greift unters Bett nach der Katze, Nami erschrocken im Fenster) | NICHT RAUSHOLEN! (von Maurice gewählt 28.12., Hand auf seinen Hinweis neu gezeichnet; Alt.: KATZE AN SILVESTER? mit Nami als Böller) | Katzenzimmer türkis | nicht gemessen | offen |
 | F43 | 28.12. | S Situation (Riesenflasche gießt in Namis Napf) | NUR EIN SCHLUCK? (von Maurice gewählt 28.12.; Alt.: NIE GEBEN! mit schwindliger Nami neben der Flasche) | Wohnzimmer warmrot | nicht gemessen | offen |
 | F42 | 26.12. (Fassung 3) | S Situation (Frauchen fliegt waagerecht an der Leine hinterher) | DU BIST SCHULD! (Alt.: WER ZIEHT?) | Winterpark | 0,26 / 0,21 (über 0,18, weil Umgebung gewünscht) | offen |
