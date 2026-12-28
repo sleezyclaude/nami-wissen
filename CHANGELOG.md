@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 28.12.2026 · Katzen-Folgen am Abend gewünscht („mega gut“ angekommen), immer von Nami erklärt; F45 bis F47 gebaut, warten auf Abnahme, nicht eingeplant · Maurice/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/45 bis 47, regeln/09
 - 28.12.2026 · F44 ist online (ca. 18 Uhr, alle vier Plattformen), Links im Log · Maurice · folgen/FOLGEN_LOG.md
 - 28.12.2026 · F44 „Katze an Silvester“ gebaut (doch eine Katzen-Folge), Cover gewählt, Regel für Hände, nicht gepostet · Maurice · folgen/FOLGEN_LOG.md, content-intelligence/folgen/44-katze-silvester, regeln/05, regeln/09
 - 28.12.2026 · F43 läuft Di 29.12. statt F36 Streusalz, F36 rückt hinter den 4.1. · Maurice · folgen/FOLGEN_LOG.md
