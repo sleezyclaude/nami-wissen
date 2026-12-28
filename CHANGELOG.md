@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 28.12.2026 · Katzen-Folge zu Silvester jetzt doch gewünscht, in Kommentaren darf ohne Termin darauf hingewiesen werden · Maurice · regeln/12_kommentare.md
 - 28.12.2026 · Hate: auch hämische Bilder unter toten Tieren und nackte Schimpfwörter (auch fremdsprachig) direkt löschen · Maurice (Lesart) · regeln/12_kommentare.md
 - 27.12.2026 · Keine Katzen-Folge, in Kommentaren auch keine in Aussicht stellen · Maurice · regeln/12_kommentare.md
 - 27.12.2026 · Hate-Kommentare direkt löschen, ohne zu fragen; Zweifelsfälle stehen lassen · Maurice · regeln/12_kommentare.md
