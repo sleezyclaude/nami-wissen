@@ -38,3 +38,8 @@ Fehlt der Browser (Mac aus): nichts erfinden, kurz sagen; am nächsten Tag holen
 - Studio-Liste (`ytcp-video-row`) zeigt je Short Aufrufe, aktive Aufrufe und Kommentare direkt. Neue TikTok-Ids stehen in `/tiktokstudio/content` (scrollen).
 - Folgen, die älter als 28 Tage sind, fallen aus der Meta-Liste (F01-Instagram): alten Wert stehen lassen, nicht als Lücke werten.
 - Kurven nur für die neuesten 2-3 Folgen neu schreiben, ältere ändern sich kaum.
+
+**Heute 0-24 Uhr (Maurice 28.12.):**
+- YouTube-Tageswerte = 9 bis 9 Uhr Berliner Zeit. „Heute“ deshalb aus dem 48-Stunden-Diagramm der Kanalübersicht: Balkenhöhen aus den Pfaden (`95v-<Höhe>`, je +1), Anteil ab dem 0-Uhr-Balken (letzter Balken = laufende Stunde) mal 48-Stunden-Summe.
+- TikTok-Abos: jetzt minus letzter Wert aus follower_num_history. YouTube/Instagram-Abos ab Mitternacht gibt es nicht genau, gerundet angeben.
+- Bewertung auf YouTube, abgeleitet aus den eigenen Folgen. Geteilt: unter 0,2 % schwach, 0,2-0,5 % normal, 0,5-1 % gut, über 1 % Spitze. Likes: unter 1,7 % eher schwach, 1,7-2,5 % normal, 2,5-3,5 % gut, darüber Spitze.
