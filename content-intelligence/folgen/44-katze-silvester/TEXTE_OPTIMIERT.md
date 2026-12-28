@@ -1,6 +1,6 @@
 # F44 Katze an Silvester – optimierte Metadaten (TEXTE_OPTIMIERT.md)
 
-- **Status:** fertig gebaut 28.12.2026, Termin Mo 28.12.2026 abends (Wunsch Maurice 28.12.: noch heute hochladbar)
+- **Status:** online seit 28.12.2026 ca. 18 Uhr auf allen vier Plattformen
 - **Datei:** `nami_44_katze_silvester.mp4` (42,1 s) · **Cover:** `nami_44_cover.jpg` („NICHT RAUSHOLEN!“, von Maurice gewählt), Alternative `thumbnails/nami_44_cover_alternative_1080x1920.jpg` („KATZE AN SILVESTER?“)
 - **Format:** Problem-Lösung „Nami hilft“, Sonderfolge für Katzen, 3 Schritte
 - **Hauptsuchbegriff:** Katze Silvester Angst
