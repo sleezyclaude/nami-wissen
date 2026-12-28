@@ -15,7 +15,7 @@ Auftrag Maurice 26.12.2026: „kommentare auf youtube und tiktok glaubwürdig ku
 
 ## Liken und Herz (Maurice 26.12.: „ganz wichtig ist auch liken und bei manchen, wo du antwortest, auch das Herz auf YouTube“)
 - Jeden Kommentar, den wir beantworten, auch liken (YouTube und TikTok), Nachfragen genauso. Vorhandene Likes nie zurücknehmen: vorher den Zustand prüfen.
-- YouTube-Herz nur bei einem Teil, etwa jedem zweiten oder dritten: liebe, persönliche oder hilfreiche Kommentare. Nicht bei Streit oder „ich böller trotzdem“.
+- YouTube-Herz großzügig (Maurice 28.12. 20:19: „gerne auch herzen geben“): bei fast jedem netten, ernsthaften oder fragenden Kommentar, den wir beantworten. Nicht bei Streit, Alkohol für den Hund oder „ich böller trotzdem“, nicht bei Krankheit oder Notfall.
 
 ## Ehrlich bleiben
 - Keine erfundenen Erlebnisse („mein Hund macht das auch“) und kein Vorgeben, eine bestimmte Person zu sein.
