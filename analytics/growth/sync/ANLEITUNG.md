@@ -33,3 +33,8 @@ Fehlt der Browser (Mac aus): nichts erfinden, kurz sagen; am nächsten Tag holen
 - TikTok: `video_finish_rate_realtime` liefert bei neuen Folgen 0, wenn wenige Typen angefragt werden. Immer den vollen Satz anfragen; neue Follower = `video_new_follower_realtime` (Antwort in realtime_new_followers), Reichweite = `video_uv` einzeln.
 - Browser: nach navigate einen neuen Aufruf starten, im selben browser_batch geht nichts mehr. Zwei YouTube-Tabs parallel (15 mit Kurve, 18 ohne) dauern ~4 Min.
 - Klickrate: Text von `yta-explore-table` lesen (Spalte ganz rechts).
+
+**Ergänzt 28.12.:**
+- Studio-Liste (`ytcp-video-row`) zeigt je Short Aufrufe, aktive Aufrufe und Kommentare direkt. Neue TikTok-Ids stehen in `/tiktokstudio/content` (scrollen).
+- Folgen, die älter als 28 Tage sind, fallen aus der Meta-Liste (F01-Instagram): alten Wert stehen lassen, nicht als Lücke werten.
+- Kurven nur für die neuesten 2-3 Folgen neu schreiben, ältere ändern sich kaum.

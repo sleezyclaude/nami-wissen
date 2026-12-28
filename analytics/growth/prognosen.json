@@ -144,16 +144,28 @@
   "bewertet_am": "2026-12-26"
  },
  {
-  "folge": "F36",
-  "titel": "Streusalz an den Pfoten",
+  "folge": "F44",
+  "titel": "Katze an Silvester",
+  "format": "Problem-Lösung",
+  "release": "2026-12-28T18:00:00+01:00",
+  "plattformen": "YT 18:00 · TT 18:01 · IG 17:55 · FB 17:59",
+  "tt_zeit": "18:01",
+  "rating": 7,
+  "begruendung": "Von Zuschauern gewünscht, spricht erstmals auch Katzenhalter an. Bewertet erst nach dem Start (8.238 Aufrufe nach knapp 3 Stunden). Risiko: Der Kanal ist auf Hunde eingestellt, und es ist die zweite Folge am selben Tag.",
+  "erwartung": "YT 30–100K in 24 h",
+  "bewertet_am": "2026-12-28"
+ },
+ {
+  "folge": "F43",
+  "titel": "Kein Alkohol für Hunde an Silvester",
   "format": "Problem-Lösung",
   "release": "2026-12-29T10:00:00+01:00",
   "plattformen": "YT 10:00 · TT 09:00 · IG 10:00 · FB 19:00",
   "tt_zeit": "09:00",
-  "rating": 7,
-  "begruendung": "Akutes Winterproblem, das fast jeder Halter beim Spaziergang hat. Risiko: 41 s, und die Aufmerksamkeit liegt bis zum 31.12. bei Silvester.",
-  "erwartung": "YT 30–80K in 24 h",
-  "bewertet_am": "2026-12-26"
+  "rating": 8,
+  "begruendung": "Gefahr plus Silvester, zwei Tage vorher, wie F25 und F29. Risiko: 42 s und das fünfte Silvester-Video in vier Tagen.",
+  "erwartung": "YT 50–130K in 24 h",
+  "bewertet_am": "2026-12-28"
  },
  {
   "folge": "F37",
@@ -226,5 +238,17 @@
   "begruendung": "Neuauflage von F07, Problem fast aller Halter. Risiko: kein Anlass mit Zeitdruck.",
   "erwartung": "YT 30–80K in 24 h",
   "bewertet_am": "2026-12-27"
+ },
+ {
+  "folge": "F36",
+  "titel": "Streusalz an den Pfoten",
+  "format": "Problem-Lösung",
+  "release": "2027-01-05T10:00:00+01:00",
+  "plattformen": "YT 10:00 · TT 09:00 · IG 10:00 · FB 19:00",
+  "tt_zeit": "09:00",
+  "rating": 7,
+  "begruendung": "Akutes Winterproblem, das fast jeder Halter beim Spaziergang hat. Seit 28.12. auf den 5.1. verschoben, damit F43 vor Silvester läuft. Risiko: 41 s, und ohne Frost ist das Thema weniger dringend.",
+  "erwartung": "YT 30–80K in 24 h",
+  "bewertet_am": "2026-12-26"
  }
 ]

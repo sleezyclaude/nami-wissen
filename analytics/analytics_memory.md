@@ -253,3 +253,12 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - WIDERLEGT: F33 zieht F24 mit. F24 nur +3.432 in 24 h (davor +12.376).
 - YPP: 997.930 aktive Aufrufe (56,4 % aller, eigene Summe), Studio 434.993 (Stand 22.12.). Zieltage unverändert gerechnet: 3 Mio. vorsichtig 16.2., realistisch 24.1., optimistisch 16.1.; 10 Mio. realistisch Anfang Mai; 20 Mio. realistisch Ende August 2027.
 - TikTok ganz_gesehen für neue Folgen nur mit dem vollen Satz an type_requests (inkl. video_traffic_source_percent_realtime), sonst 0. Prognosen F37-F42 ergänzt.
+
+### Update 2026-12-28 20:53 (Komplettabgleich)
+- 35 Folgen (F09 fehlt, neu F35 und F44), 134 Zeilen, 2.642.694 Aufrufe (+288.626). YT 2.021.045 (+251.632, erstmals über 2 Mio.). YT 2.977 Abos (+287), TT 522 (+21), IG 167 (+12), FB 4 (nicht neu gelesen).
+- F35 Braunes Rauschen: YT 93.033 in 10,9 h (zweitstärkster Start), 74,7 % bleiben, IG 9.268, TT 1.155.
+- F44 Katze: YT 8.238 in knapp 3 h, 3,07 % geteilt (höchster Anteil, noch früh), IG 4.640. Start abends 18 Uhr, zweites Video am Tag.
+- F34 bei 162.719 (35 h), Shares nur 0,08 %. F33-Welle ebbt ab: YT +48.982 (gestern +178.274), TT +18.937.
+- Tageswerte 27.12.: YT 234.189 Aufrufe, +320 Abos; TT 81.152. YT korrigierte den 24.12. von 125.500 auf 125.137. 28.12. bis 20:53 gerechnet ~182K.
+- YPP: 1.133.467 aktive Aufrufe (56,1 % aller, eigene Summe). 3 Mio. vorsichtig 14.2., realistisch 23.1., optimistisch 16.1.; 10 Mio. realistisch 5.5.; 20 Mio. realistisch 27.8.2027.
+- F01-Instagram nicht mehr in der 28-Tage-Liste von Meta, alter Wert bleibt stehen. F43 läuft 29.12., F36 jetzt 5.1.
