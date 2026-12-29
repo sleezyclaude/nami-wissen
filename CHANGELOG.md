@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 29.12.2026 · Kommentare: Hinweis auf Kleintier-Folge F48, zwei Ablauf-Lehren · Claude · regeln/12_kommentare.md
 - 28.12.2026 · YouTube-Herzen großzügig, bei fast jedem beantworteten netten Kommentar · Maurice · regeln/12_kommentare.md
 - 28.12.2026 · Katzen-Folge F44 online, in Antworten darauf hinweisen; YouTube-Filter „Neue Antworten auf deine Antwort“ für Nachfragen · Praxis · regeln/12_kommentare.md
 - 28.12.2026 · Katzen-Folge zu Silvester jetzt doch gewünscht, in Kommentaren erst darauf hinweisen, wenn sie online ist · Maurice · regeln/12_kommentare.md
