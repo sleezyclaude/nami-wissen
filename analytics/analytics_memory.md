@@ -262,3 +262,11 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - Tageswerte 27.12.: YT 234.189 Aufrufe, +320 Abos; TT 81.152. YT korrigierte den 24.12. von 125.500 auf 125.137. 28.12. bis 20:53 gerechnet ~182K.
 - YPP: 1.133.467 aktive Aufrufe (56,1 % aller, eigene Summe). 3 Mio. vorsichtig 14.2., realistisch 23.1., optimistisch 16.1.; 10 Mio. realistisch 5.5.; 20 Mio. realistisch 27.8.2027.
 - F01-Instagram nicht mehr in der 28-Tage-Liste von Meta, alter Wert bleibt stehen. F43 läuft 29.12., F36 jetzt 5.1.
+
+### Update 2026-12-30 00:18 (Komplettabgleich für den 29.12.)
+- 37 Folgen (neu F43, F45), 142 Zeilen, 3.535.889 Aufrufe (+893.195 seit 28.12. 20:53). YT 2.682.091, TT 630.786, IG 214.851, FB 8.161. YT 4.397 Abos, TT 961, IG 193.
+- 29.12. 0-24 Uhr: ca. 828K Aufrufe (YT 605K, TT 196K, IG 26K), YT +1.368 Abos, TT +432, IG +17 (jeweils gegen 28.12. 23:46). Bester Tag bisher.
+- F44 Katze: YT 337.760 in 30 h, +1.166 Abos, 2,89 % geteilt; TT 185.139 (Welle 9-14 Uhr am Folgetag), IG 21.712.
+- F45 Hund und Katze: YT 121.619 in 6,3 h, 0,10 % geteilt, TT 364. F43 Alkohol: YT 79.856 in 14,3 h, 0,22 % geteilt, TT 1.676.
+- YPP: 1.504.451 aktive Aufrufe (eigene Summe, 50 %). 3 Mio. vorsichtig 7.2., realistisch 13.1., optimistisch 8.1.; 20 Mio. realistisch Ende Juni 2027 (Median der letzten 10 Tage 172K/Tag, +20 %/Monat).
+- Tageswerte 28.12. (9 bis 9 Uhr): YT 319.244, +469 Abos; TT 21.108; IG 27.052; FB 590.

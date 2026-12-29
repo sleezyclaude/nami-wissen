@@ -43,3 +43,8 @@ Fehlt der Browser (Mac aus): nichts erfinden, kurz sagen; am nächsten Tag holen
 - YouTube-Tageswerte = 9 bis 9 Uhr Berliner Zeit. „Heute“ deshalb aus dem 48-Stunden-Diagramm der Kanalübersicht: Balkenhöhen aus den Pfaden (`95v-<Höhe>`, je +1), Anteil ab dem 0-Uhr-Balken (letzter Balken = laufende Stunde) mal 48-Stunden-Summe.
 - TikTok-Abos: jetzt minus letzter Wert aus follower_num_history. YouTube/Instagram-Abos ab Mitternacht gibt es nicht genau, gerundet angeben.
 - Bewertung auf YouTube, abgeleitet aus den eigenen Folgen. Geteilt: unter 0,2 % schwach, 0,2-0,5 % normal, 0,5-1 % gut, über 1 % Spitze. Likes: unter 1,7 % eher schwach, 1,7-2,5 % normal, 2,5-3,5 % gut, darüber Spitze.
+
+**Ergänzt 29.12.:**
+- Abo-Zuwachs 0-24 Uhr geht genau, wenn kurz vor oder nach Mitternacht der Live-Stand gelesen wird. 28.12. 23:46: YT 3.029, TT 529, IG 176. 30.12. 00:18: YT 4.397, TT 961, IG 193. Diese Stände jeden Abend hier oder in follower_verlauf.csv sichern.
+- Wechsel auf einen Tab mit anderer Seite: Der erste Aufruf wird abgelehnt, derselbe Aufruf direkt danach geht durch. Deshalb je Tab nacheinander arbeiten.
+- TikTok `realtime_video_view_history` liefert Aufrufe je Stunde (zählt mehr als die öffentliche Zahl, nur für den Verlauf nutzen). Reichweite von F33 und F44 war am 30.12. unplausibel und wurde weggelassen.
