@@ -11,6 +11,7 @@ Volltexte: `quellen/storytelling/nami_storytelling_standard.md` (12 Antworten + 
 - Eine Hauptfrage, Antwort bei 60-75 %. Alle 6-8 s ein sichtbarer Teil-Beweis. Jeder Satz hat Funktion + Beweisbild, sonst raus.
 - Lösung in max. 3 Schritten, jeder im Bild vorgemacht.
 - Pointe zum Weiterschicken für Frauen („Ich sag ja nur“, „Sag's deinem Partner. Der brüllt am lautesten.“, „Und er? Schnarcht.“). Ende als Loop zum ersten Bild (statt „denk dran“).
+- **29.12.2026 Maurice (F48): „ich sag ja nur fehlt am ende“.** Jede neue Folge endet mit dem gesprochenen Satz „Ich sag ja nur.“ (Lesart Claude: fester Schlusssatz). Fehlt er in der Aufnahme, passt der Ton aus F44 (videos/44-nami-katze-silvester/stimme/f44.mp3, 43,28 bis 44,4 s), ohne neue Credits.
 - Satz-Mix: 25-50 % Kurzsätze, kein Dauer-Stakkato.
 - Zahl im Bild = Zahl im Text (F16-Fehler: 40 statt 89).
 
