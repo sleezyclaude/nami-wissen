@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 29.12.2026 · „Ich sag ja nur“ ist fester Schlusssatz jeder Folge (fehlte in F48, Fassung 2 ergänzt) · Maurice · regeln/02
 - 29.12.2026 · F48 „Kleintiere an Silvester“ gebaut (Wunsch aus den Kommentaren), Texte und Cover-Log, freigegeben für 30.12., 18 Uhr · Maurice-Auftrag/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/48-kleintiere-silvester, regeln/09
 - 28.12.2026 · Tagesbericht: Key Facts zuerst (Aufrufe gesamt, neue Folge, Abos 0-24 Uhr, Teilen- und Like-Rate mit Bewertung), täglich andere motivierende Worte · Maurice · analytics/growth/sync/ANLEITUNG.md
 - 28.12.2026 · F45 bis F47 Fassung 2 nach Maurices Kritik (Blitz, Hände, Arm, Tasse, Katze lief rückwärts), Regeln für Laufen und Hände ergänzt · Maurice · regeln/05, regeln/09, folgen/FOLGEN_LOG.md
