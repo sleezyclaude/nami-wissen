@@ -1,7 +1,10 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 29.12.2026 · F48 „Kleintiere an Silvester“ gebaut (Wunsch aus den Kommentaren), Texte und Cover-Log, wartet auf Abnahme, nicht eingeplant · Maurice-Auftrag/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/48-kleintiere-silvester, regeln/09
 - 28.12.2026 · Tagesbericht: Key Facts zuerst (Aufrufe gesamt, neue Folge, Abos 0-24 Uhr, Teilen- und Like-Rate mit Bewertung), täglich andere motivierende Worte · Maurice · analytics/growth/sync/ANLEITUNG.md
+- 28.12.2026 · F45 bis F47 Fassung 2 nach Maurices Kritik (Blitz, Hände, Arm, Tasse, Katze lief rückwärts), Regeln für Laufen und Hände ergänzt · Maurice · regeln/05, regeln/09, folgen/FOLGEN_LOG.md
+- 28.12.2026 · Katzen-Folgen am Abend gewünscht („mega gut“ angekommen), immer von Nami erklärt; F45 bis F47 gebaut, warten auf Abnahme, nicht eingeplant · Maurice/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/45 bis 47, regeln/09
 - 28.12.2026 · F44 ist online (ca. 18 Uhr, alle vier Plattformen), Links im Log · Maurice · folgen/FOLGEN_LOG.md
 - 28.12.2026 · F44 „Katze an Silvester“ gebaut (doch eine Katzen-Folge), Cover gewählt, Regel für Hände, nicht gepostet · Maurice · folgen/FOLGEN_LOG.md, content-intelligence/folgen/44-katze-silvester, regeln/05, regeln/09
 - 28.12.2026 · F43 läuft Di 29.12. statt F36 Streusalz, F36 rückt hinter den 4.1. · Maurice · folgen/FOLGEN_LOG.md
