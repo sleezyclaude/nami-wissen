@@ -1,8 +1,8 @@
 # F49 Hund allein unterwegs: optimierte Metadaten
 
-- **Status:** fertig, wartet auf Maurices Abnahme (nicht eingeplant)
+- **Status:** von Maurice freigegeben 30.12., noch nicht eingeplant
 - **Datei:** `nami_49_hund_allein.mp4` (42,4 s) · **Cover:** `nami_49_cover.jpg` („NICHT HINTERHER!“), Alternative `thumbnails/nami_49_cover_alternative_1080x1920.jpg` („HUND ALLEIN?“)
-- **Terminvorschlag:** Fr 1.1.2027, 18 Uhr (Text sagt „letzte Nacht“, passt nur an Neujahr)
+- **Termin:** Fr 1.1.2027, 18 Uhr (Text sagt „letzte Nacht“, passt nur an Neujahr)
 - **Hauptsuchbegriff:** Hund entlaufen Silvester
 - **KI-Label:** auf allen Plattformen an
 
