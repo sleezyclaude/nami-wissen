@@ -79,6 +79,7 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 ## 7. Cover-Log (neueste oben; CTR erst ab ≥ 500 Impressionen)
 | Folge | Datum | Format | Text | Grund | Kontrast/Unruhe | CTR (Impr.) |
 |---|---|---|---|---|---|---|
+| F49 | 30.12. | Nami rennt erschrocken weg, Frau mit ausgestrecktem Arm hinterher | NICHT HINTERHER! (Alt.: HUND ALLEIN? mit Nami allein unter der Laterne) | Abendstraße mit Schnee, dunkelblau, warme Fenster | nicht gemessen | offen |
 | F48 | 29.12. | G Gesicht (riesiges erstarrtes Kaninchen, Feuerwerk in den Augen, Nami erschrocken dahinter) | DAS IST ANGST! (von Maurice gewählt 29.12.; Alt.: ER TANZT NICHT! mit klopfendem Kaninchen) | Garten bei Nacht, Zaun lila | nicht gemessen | offen |
 | F47 | 28.12. | G Gesicht (Minka schreit vor einer riesigen Uhr) | 4 UHR NACHTS! (Alt.: BLEIB LIEGEN!) | dunkelblau, gelbe Uhr | nicht gemessen | offen |
 | F46 | 28.12. | S Situation (Minkas Bauch im Fangeisen, Hand greift hin) | FINGER WEG! (Alt.: NUR GUCKEN! Minka als Museumsbild) | rosa Streifen | nicht gemessen | offen |
