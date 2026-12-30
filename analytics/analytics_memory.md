@@ -270,3 +270,11 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - F45 Hund und Katze: YT 121.619 in 6,3 h, 0,10 % geteilt, TT 364. F43 Alkohol: YT 79.856 in 14,3 h, 0,22 % geteilt, TT 1.676.
 - YPP: 1.504.451 aktive Aufrufe (eigene Summe, 50 %). 3 Mio. vorsichtig 7.2., realistisch 13.1., optimistisch 8.1.; 20 Mio. realistisch Ende Juni 2027 (Median der letzten 10 Tage 172K/Tag, +20 %/Monat).
 - Tageswerte 28.12. (9 bis 9 Uhr): YT 319.244, +469 Abos; TT 21.108; IG 27.052; FB 590.
+
+### Update 2026-12-30 23:50 (Komplettabgleich für den 30.12.)
+- 39 Folgen (neu F37, F48), 150 Zeilen, 4.222.414 Aufrufe (+686.525 seit 0:18 Uhr). YT 3.244.284, TT 733.338, IG 236.264, FB 8.528. YT 5.268 Abos, TT 1.208, IG 209.
+- 30.12. 0-24 Uhr: ca. 693K Aufrufe (YT 568K, TT 103K, IG 21K), YT +871, TT +247, IG +16 (seit 0:18 Uhr).
+- F37 Silvesternacht: YT 247.865 in knapp 14 h, 0,63 % geteilt, 64,0 % bleiben. F48 Kaninchen: YT 28.675 in knapp 6 h, 1,47 % geteilt, 3,29 % Likes. F44 gesamt 700.178.
+- YPP: 1.801.791 aktive Aufrufe (eigene Summe, 60 %). 3 Mio. vorsichtig 29.1., realistisch 12.1., optimistisch 7.1. Studio 635.717 (Stand 25.12.).
+- Die 2-Faktor-Anmeldung steht in Studio nicht mehr unter den Voraussetzungen (30.12.).
+- Tageswerte 29.12.: YT 568.507, +1.235 Abos; TT 258.361, +430; IG 21.634, +20; FB 447.

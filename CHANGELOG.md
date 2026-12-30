@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 30.12.2026 · Dashboard-Abgleich: F37 und F48 ergänzt, über 4 Mio. Aufrufe insgesamt, YouTube über 5.000 Abos · Daten · analytics/growth
 - 30.12.2026 · F49 „Hund allein? Renn ihm nicht hinterher!“ gebaut (Thema von Claude gewählt, für 1.1., 18 Uhr), Texte und Cover-Log, von Maurice freigegeben · Maurice-Auftrag/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/49-hund-allein, regeln/09
 - 29.12.2026 · Dashboard-Abgleich: F43 und F45 ergänzt, F44 (Katze) mit 545K Aufrufen auf allen Plattformen Durchbruch · Daten · analytics/growth
 - 29.12.2026 · „Ich sag ja nur“ ist fester Schlusssatz jeder Folge (fehlte in F48, Fassung 2 ergänzt) · Maurice · regeln/02

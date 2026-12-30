@@ -48,3 +48,10 @@ Fehlt der Browser (Mac aus): nichts erfinden, kurz sagen; am nächsten Tag holen
 - Abo-Zuwachs 0-24 Uhr geht genau, wenn kurz vor oder nach Mitternacht der Live-Stand gelesen wird. 28.12. 23:46: YT 3.029, TT 529, IG 176. 30.12. 00:18: YT 4.397, TT 961, IG 193. Diese Stände jeden Abend hier oder in follower_verlauf.csv sichern.
 - Wechsel auf einen Tab mit anderer Seite: Der erste Aufruf wird abgelehnt, derselbe Aufruf direkt danach geht durch. Deshalb je Tab nacheinander arbeiten.
 - TikTok `realtime_video_view_history` liefert Aufrufe je Stunde (zählt mehr als die öffentliche Zahl, nur für den Verlauf nutzen). Reichweite von F33 und F44 war am 30.12. unplausibel und wurde weggelassen.
+
+**Ergänzt 30.12.:**
+- Studio zeigt „Du bist nicht berechtigt“: In YouTube ist ein anderes Konto aktiv. Kontomenü > Konto wechseln > „Nami“ (schon angemeldet, kein Passwort). Danach alle Studio-Tabs neu laden.
+- Browser nicht in der Liste, Mac aber an: Chrome ist wohl geschlossen. Über die Gerätetools öffnen (Freigabe nötig) und 20 s warten.
+- YouTube je Tab wirklich nur 15 Videos, beim 18. fror der Tab ein. Nach dem Neuladen steht das Bisherige noch in sessionStorage.
+- 0-24-Uhr-Balken: Position (x-3,244)/6,4116 = Stunde 0-47, fehlende Balken zählen als 0. Stunde 24 = 0 Uhr heute. Gegenprobe: Gestern muss zum letzten Bericht passen (602K gegen 605K).
+- Stand 30.12. 23:50: YT 5.268, TT 1.208, IG 209.

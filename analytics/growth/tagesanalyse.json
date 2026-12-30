@@ -590,5 +590,69 @@
   "plattform": "YouTube",
   "punkt": "Bei Katzen-Folgen immer ein Problem mit konkreter Hilfe zeigen",
   "beleg": "F44 löst ein dringendes Problem und wird 30-mal so oft geteilt wie F45, das nur ein Verhalten erklärt (2,89 % gegen 0,10 %). Noch zwei Folgen abwarten, F45 ist erst 6 Stunden alt."
+ },
+ {
+  "id": "2026-12-30-01",
+  "datum": "2026-12-30",
+  "art": "Auffälligkeit",
+  "plattform": "Alle",
+  "punkt": "Zweitstärkster Tag bisher",
+  "beleg": "Rund 693.000 Aufrufe von 0 bis 23:55 Uhr (YouTube ca. 568.000 aus dem Stundendiagramm, TikTok ca. 103.000, Instagram ca. 21.400, Facebook ca. 400). Am 29.12. waren es rund 828.000."
+ },
+ {
+  "id": "2026-12-30-02",
+  "datum": "2026-12-30",
+  "art": "Auffälligkeit",
+  "plattform": "Alle",
+  "punkt": "Drei Marken geknackt",
+  "beleg": "YouTube 5.268 Abos, TikTok 1.208 Follower, 4.222.414 Aufrufe über alle Plattformen."
+ },
+ {
+  "id": "2026-12-30-03",
+  "datum": "2026-12-30",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F37 (Silvesternacht) startet stark",
+  "beleg": "247.865 Aufrufe in knapp 14 Stunden, F43 hatte nach etwa derselben Zeit 79.856. Geteilt 0,63 %, Likes 1,86 %, +258 Abos. Nur 64,0 % bleiben dran."
+ },
+ {
+  "id": "2026-12-30-04",
+  "datum": "2026-12-30",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F48 (Kaninchen) wird sehr oft geteilt",
+  "beleg": "28.675 Aufrufe in knapp 6 Stunden, 1,47 % geteilt, 3,29 % Likes, +75 Abos. F45 hatte nach gut 6 Stunden 121.619 Aufrufe, aber nur 0,10 % geteilt."
+ },
+ {
+  "id": "2026-12-30-05",
+  "datum": "2026-12-30",
+  "art": "Auffälligkeit",
+  "plattform": "TikTok",
+  "punkt": "F44 trägt TikTok weiter",
+  "beleg": "273.553 Aufrufe, davon 88.414 am 30.12., +797 Follower laut Videostatistik."
+ },
+ {
+  "id": "2026-12-30-06",
+  "datum": "2026-12-30",
+  "art": "Auffälligkeit",
+  "plattform": "TikTok",
+  "punkt": "F48 verliert auf TikTok viele am Ende",
+  "beleg": "1.043 Aufrufe, 11,2 % sehen ganz. Zwischen Sekunde 34 und 36 fällt die Kurve von 23 auf 11 %."
+ },
+ {
+  "id": "2026-12-30-07",
+  "datum": "2026-12-30",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "Partnerprogramm Stufe 1: 60 %",
+  "beleg": "1.801.791 aktive Aufrufe von 3 Mio. (eigene Summe), +297.340 seit dem 30.12. 0:18 Uhr. Studio zeigt offiziell 635.717 (Stand 25.12.)."
+ },
+ {
+  "id": "2026-12-30-08",
+  "datum": "2026-12-30",
+  "art": "Vorschlag",
+  "plattform": "YouTube",
+  "punkt": "Weitere Folgen für andere Tiere mit echtem Problem prüfen",
+  "beleg": "F44 (Katze, 2,87 %) und F48 (Kaninchen, 1,47 %) sind die beiden meistgeteilten Folgen über 3.000 Aufrufe. Beide lösen ein akutes Problem. Der Silvester-Anlass fällt bald weg, deshalb im Januar neu messen."
  }
 ]
