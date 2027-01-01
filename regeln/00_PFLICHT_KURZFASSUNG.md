@@ -36,7 +36,7 @@ Stand 16.12.2026. Details und Herkunft in den Themen-Dateien.
 22. Nur Fassung MIT Text liefern. **Keine Quellen-Einblendung im Video, Quellen nur in der Beschreibung (20.12.).**
 
 ## Ton
-23. Fester Hintergrund-Sound (A1/A4, Weihnachten: weihnacht_leicht_A/B) ~20 dB unter der Stimme, Schnitte auf 100-BPM-Raster. **Kein Woosh, keine Grillen/Dauer-Ambience.** Echte Pfotenschritte. Lautheit −15 LUFS, Peak ≤ −1 dB.
+23. Fester Hintergrund-Sound (A1/A4, Weihnachten: weihnacht_leicht_A/B) ~20 dB unter der Stimme, Schnitte auf 100-BPM-Raster. **Kein Woosh, keine Grillen/Dauer-Ambience.** Echte Pfotenschritte. **Ab 01.01.2027 Geräusche aus Earshot (regeln/07), begleitend, nie lauter als bisher.** Lautheit −15 LUFS, Peak ≤ −1 dB.
 
 ## Abgabe
 24. Mind. 3 QA-Runden mit 10-Punkte-Note (kein Punkt < 7), `studio_qa.py`, `identity_check.sh`, **`watch.sh` (Pflicht vor jeder Präsentation)**, IG-Skill-Check, Zonen-Overlay. Fehler selbst beheben, dann zeigen.
