@@ -278,3 +278,11 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - YPP: 1.801.791 aktive Aufrufe (eigene Summe, 60 %). 3 Mio. vorsichtig 29.1., realistisch 12.1., optimistisch 7.1. Studio 635.717 (Stand 25.12.).
 - Die 2-Faktor-Anmeldung steht in Studio nicht mehr unter den Voraussetzungen (30.12.).
 - Tageswerte 29.12.: YT 568.507, +1.235 Abos; TT 258.361, +430; IG 21.634, +20; FB 447.
+
+### Update 2027-01-01 02:05 (Komplettabgleich für den 31.12.)
+- 41 Folgen (neu F38, F46), 158 Zeilen, 4.763.112 Aufrufe (+540.698 seit 30.12. 23:50). YT 3.689.945, TT 812.454, IG 251.635, FB 9.078. YT 5.893 Abos, TT 1.420, IG 220.
+- 31.12. 0-24 Uhr (geschätzt): ca. 475K Aufrufe (YT 385K, TT 75K, IG 15K), ca. +740 Abos. Gemessen +848 in 26 h.
+- F46 Katzenbauch: YT 111.668 in 8 h, 0,41 % geteilt, 72,1 % bleiben. F38 Besuch: YT 77.225 in 16 h, 0,13 % geteilt, 76,0 % bleiben. F44 gesamt 839.549.
+- YPP: 2.050.767 aktive Aufrufe (eigene Summe, 68 %). 3 Mio. vorsichtig 25.1., realistisch 10.1., optimistisch 7.1. Studio 908.602 (Stand 26.12.).
+- Tageswerte 30.12.: YT 589.638, +864 Abos; TT 132.641, +254; IG 23.217, +19; FB 357.
+- Schon benutzter Vergleich: Metricool rund 16 s je Short (über shortimize.com). Motivation: fünf Wochen seit dem ersten Video.

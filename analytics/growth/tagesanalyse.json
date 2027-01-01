@@ -654,5 +654,61 @@
   "plattform": "YouTube",
   "punkt": "Weitere Folgen für andere Tiere mit echtem Problem prüfen",
   "beleg": "F44 (Katze, 2,87 %) und F48 (Kaninchen, 1,47 %) sind die beiden meistgeteilten Folgen über 3.000 Aufrufe. Beide lösen ein akutes Problem. Der Silvester-Anlass fällt bald weg, deshalb im Januar neu messen."
+ },
+ {
+  "id": "2026-12-31-01",
+  "datum": "2026-12-31",
+  "art": "Auffälligkeit",
+  "plattform": "Alle",
+  "punkt": "Ruhiger als der Vortag, weiter stark",
+  "beleg": "Rund 475.000 Aufrufe von 0 bis 24 Uhr (YouTube ca. 385.000 aus dem Stundendiagramm, TikTok ca. 75.000, Instagram ca. 15.000, geschätzt). Am 30.12. waren es rund 693.000."
+ },
+ {
+  "id": "2026-12-31-02",
+  "datum": "2026-12-31",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F46 (Katzenbauch) startet stark ohne Silvester-Thema",
+  "beleg": "111.668 Aufrufe in 8 Stunden, 72,1 % bleiben dran, 0,41 % geteilt, 2,09 % Likes, +142 Abos."
+ },
+ {
+  "id": "2026-12-31-03",
+  "datum": "2026-12-31",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F38 (Besuch anspringen) wird geschaut, aber kaum geteilt",
+  "beleg": "77.225 Aufrufe in 16 Stunden, 76,0 % bleiben dran, aber nur 0,13 % geteilt und 1,46 % Likes."
+ },
+ {
+  "id": "2026-12-31-04",
+  "datum": "2026-12-31",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "F48 (Kaninchen) bleibt eine der meistgeteilten Folgen",
+  "beleg": "41.682 Aufrufe, 1,61 % geteilt, 3,27 % Likes, +120 Abos."
+ },
+ {
+  "id": "2026-12-31-05",
+  "datum": "2026-12-31",
+  "art": "Auffälligkeit",
+  "plattform": "TikTok",
+  "punkt": "Beide neuen Folgen starten schwach",
+  "beleg": "F46 435 Aufrufe nach 8 Stunden, F38 995 nach 17 Stunden. F44 trägt mit 339.952 weiter fast alles."
+ },
+ {
+  "id": "2026-12-31-06",
+  "datum": "2026-12-31",
+  "art": "Auffälligkeit",
+  "plattform": "YouTube",
+  "punkt": "Partnerprogramm Stufe 1: 68 %",
+  "beleg": "2.050.767 aktive Aufrufe von 3 Mio. (eigene Summe), +248.976 seit dem 30.12. 23:50 Uhr. Studio zeigt offiziell 908.602 (Stand 26.12.)."
+ },
+ {
+  "id": "2026-12-31-07",
+  "datum": "2026-12-31",
+  "art": "Vorschlag",
+  "plattform": "YouTube",
+  "punkt": "F46 in F47 als „Ähnliches Video“ verlinken",
+  "beleg": "Beide Folgen gehören zur Katzenreihe. F46 hat bereits über 100.000 Aufrufe."
  }
 ]

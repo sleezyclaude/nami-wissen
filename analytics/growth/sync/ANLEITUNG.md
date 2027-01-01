@@ -55,3 +55,8 @@ Fehlt der Browser (Mac aus): nichts erfinden, kurz sagen; am nächsten Tag holen
 - YouTube je Tab wirklich nur 15 Videos, beim 18. fror der Tab ein. Nach dem Neuladen steht das Bisherige noch in sessionStorage.
 - 0-24-Uhr-Balken: Position (x-3,244)/6,4116 = Stunde 0-47, fehlende Balken zählen als 0. Stunde 24 = 0 Uhr heute. Gegenprobe: Gestern muss zum letzten Bericht passen (602K gegen 605K).
 - Stand 30.12. 23:50: YT 5.268, TT 1.208, IG 209.
+
+**Ergänzt 1.1.2027:**
+- Abgleich nach Mitternacht: Im 48-Stunden-Diagramm ist der letzte Balken die laufende Stunde. Balken der Reihe nach zählen (immer 48), nicht über die x-Position. Gestern = die 24 Balken vor 0 Uhr. Gegenprobe: gestern + heute muss zur Summe der Einzelvideos passen (443K gegen 446K).
+- Die Studio-Videoliste hinkt Stunden hinterher (F46 69.055 statt 111.668). Immer die Einzelseite nehmen.
+- Stand 1.1. 02:05: YT 5.893, TT 1.420, IG 220.
