@@ -286,3 +286,11 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - YPP: 2.050.767 aktive Aufrufe (eigene Summe, 68 %). 3 Mio. vorsichtig 25.1., realistisch 10.1., optimistisch 7.1. Studio 908.602 (Stand 26.12.).
 - Tageswerte 30.12.: YT 589.638, +864 Abos; TT 132.641, +254; IG 23.217, +19; FB 357.
 - Schon benutzter Vergleich: Metricool rund 16 s je Short (über shortimize.com). Motivation: fünf Wochen seit dem ersten Video.
+
+### Update 2027-01-02 00:05 (Komplettabgleich für den 1.1.)
+- 43 Folgen (neu F39, F49), 166 Zeilen, 5.208.046 Aufrufe (+444.934 seit 1.1. 2:05). YT 4.118.466, TT 819.091, IG 260.987, FB 9.502. YT 6.370 Abos, TT 1.425, IG 222.
+- 1.1. 0-24 Uhr (geschätzt): ca. 504K Aufrufe (YT 486K, TT 7K, IG 10K), ca. +540 Abos. Gemessen +484 in 22 h.
+- F46 Katzenbauch gesamt 349.988 (YT 343.870 in 30 h, 0,42 % geteilt, 73,6 % bleiben, +469 Abos). F39: YT 106.788 in 14 h, 0,15 % geteilt. F49: YT 7.465 in 6 h. TikTok-Welle von F44 vorbei.
+- YPP: 2.292.905 aktive Aufrufe (eigene Summe, 76 %). 3 Mio. vorsichtig 20.1., realistisch 9.1., optimistisch 6.1. Studio 1 Mio. (Stand 27.12.).
+- Tageswerte 31.12.: YT 427.306, +599 Abos; IG 11.525, +8; FB 498. TikTok 31.12. fehlte noch.
+- Schon benutzter Vergleich: 1of10, übliche Aufrufe je Short 1.500 bei 10K Abos (eigener Median 11.900). Motivation: was nach Silvester bleibt, 5 Mio.

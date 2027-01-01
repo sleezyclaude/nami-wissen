@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 02.01.2027 · Dashboard-Abgleich für den 1.1.: F39 und F49 ergänzt, über 5 Mio. Aufrufe insgesamt, Katzenbauch (F46) bei 350K · Daten · analytics/growth
 - 01.01.2027 · Earshot installiert und an F49 erprobt, Geräusche nach echten Aufnahmen statt synthetisch, Standard ab der nächsten Folge, Geräusche nie lauter als bisher, nur begleitend · Maurice · regeln/07, code/earshot_sfx.py
 - 01.01.2027 · Dashboard-Abgleich für den 31.12.: F38 und F46 ergänzt, 4,76 Mio. Aufrufe insgesamt, Katzenbauch (F46) ohne Silvester-Thema über 100.000 · Daten · analytics/growth
 - 30.12.2026 · Dashboard-Abgleich: F37 und F48 ergänzt, über 4 Mio. Aufrufe insgesamt, YouTube über 5.000 Abos · Daten · analytics/growth

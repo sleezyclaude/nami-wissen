@@ -60,3 +60,10 @@ Fehlt der Browser (Mac aus): nichts erfinden, kurz sagen; am nächsten Tag holen
 - Abgleich nach Mitternacht: Im 48-Stunden-Diagramm ist der letzte Balken die laufende Stunde. Balken der Reihe nach zählen (immer 48), nicht über die x-Position. Gestern = die 24 Balken vor 0 Uhr. Gegenprobe: gestern + heute muss zur Summe der Einzelvideos passen (443K gegen 446K).
 - Die Studio-Videoliste hinkt Stunden hinterher (F46 69.055 statt 111.668). Immer die Einzelseite nehmen.
 - Stand 1.1. 02:05: YT 5.893, TT 1.420, IG 220.
+
+**Ergänzt 2.1.2027:**
+- Meta zeigt Daten aus dem Vorjahr als „31.12.2026“ ohne Wochentag und Uhrzeit. Datums-Muster um `^\d\d\.\d\d\.\d{4}` erweitern, Zuordnung über den Titelanfang.
+- TikTok liefert einzelne Videos manchmal mit 0 Aufrufen (Abruffehler, F44 und F23). Solche IDs einzeln noch einmal abrufen, nie die 0 übernehmen.
+- TikTok-Tageswerte kommen teils erst 2 Tage später, deshalb immer days:4 abrufen.
+- Neue TikTok-IDs stehen auf /tiktokstudio/content. F40 7723728248252730646, F47 7724515276053646614, F41 7723728852878445846, F42 7723730224285846806, F36 7724129131801136406.
+- Stand 2.1. 00:05: YT 6.370, TT 1.425, IG 222.
