@@ -13,3 +13,9 @@
 - **Keine Grillen/Dauer-Ambience** (03.12.). Schneesturm-Wind leise.
 - Jede Handlung mit eigenem Geräusch. Laufgeräusche = echte Pfotenschritte (ElevenLabs SFX, `paw_pool`). Bellen nicht synthetisch, sondern ElevenLabs SFX (eleven_text_to_sound_v3).
 - Packende Sounds, aber nicht laut.
+
+## Earshot (seit 01.01.2027, Maurice: „ganz wichtig für die Sounds“)
+- Werkzeug `Leonxlnx/earshot` (MIT): 922 Geräusche, die realistischen nach gemeinfreien Aufnahmen. Einrichten, Aufruf und Grenzen: `/mnt/project-files/skills/earshot/NAMI.md`, Baustein `studio/sound/earshot_sfx.py` (Kopie in `code/`).
+- Für Schritte im Schnee, Türen, Auto, Knallen in der Ferne, Kamera, Keuchen und Kauen zuerst Earshot nehmen statt Rauschen und Sinustöne. Hundepfoten und Hundehecheln hat es nicht.
+- Hörprobe F49 (vorher/nachher) liegt in `studio/sound/hoerprobe-f49/`. **Standard erst nach Maurices OK.** Alte Folgen bleiben, wie sie sind.
+- Kein Woosh und keine Dauer-Ambience gelten weiter.
