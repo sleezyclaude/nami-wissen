@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 01.01.2027 · Kommentare: „KI slop“-Kommentar auf Maurices Wunsch gelöscht, weitere ihm nennen · Maurice · regeln/12_kommentare.md
 - 30.12.2026 · Kommentare: vor dem Löschen auch die Antworten darunter im Wortlaut sichern · Claude · regeln/12_kommentare.md
 - 30.12.2026 · Kommentare: Antwort auf die Frage nach dem Lied · Maurice · regeln/12_kommentare.md
 - 29.12.2026 · Kommentare: Hinweis auf Kleintier-Folge F48, zwei Ablauf-Lehren · Claude · regeln/12_kommentare.md
