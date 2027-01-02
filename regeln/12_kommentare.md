@@ -20,7 +20,7 @@ Auftrag Maurice 26.12.2026: „kommentare auf youtube und tiktok glaubwürdig ku
 
 ## Ehrlich bleiben
 - Keine erfundenen Erlebnisse („mein Hund macht das auch“) und kein Vorgeben, eine bestimmte Person zu sein.
-- Fragt jemand ehrlich, ob das KI ist oder ob ein Bot antwortet: nicht abstreiten, nicht antworten, Maurice melden.
+- Fragt jemand ehrlich, ob das KI ist oder ob ein Bot antwortet: nicht abstreiten, nicht antworten, Maurice melden. Freigegebene Antwort vom 2.1.2027 (Maurice: „schreib 50/50“, nett, galt für einen YouTube-Kommentar) als Vorschlag: „Das ist 50/50, ein Teil entsteht mit KI und ein Teil ist eigene Arbeit. Schade, wenn das Projekt dann nichts für dich ist, aber das darf natürlich jeder selbst entscheiden.“
 - **Frage nach dem Lied (Maurice 30.12.: „sag das es eigen erstellte musik ist, aber nicht elevenlabs oder ki inhalt“):** Die Musik ist extra für Namis Videos erstellt, hat keinen Titel und ist nirgends einzeln zu finden. Womit sie gemacht ist, von uns aus nicht erwähnen, aber nie behaupten, sie sei ohne KI entstanden. Gilt für Folgen ab F20, bei älteren vorher nachsehen, welcher Trend-Sound lief.
 - Nur Fakten aus den Folgen (`content-intelligence/folgen/`) oder sicher Bekanntes. Keine Diagnosen, Dosierungen oder Medikamentennamen. Akuter Notfall (Gift, Krämpfe): „Ruf bitte sofort beim Tierarzt an“. Sonst Tierarzt nur, wenn wirklich nötig.
 
