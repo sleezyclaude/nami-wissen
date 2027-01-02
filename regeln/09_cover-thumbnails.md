@@ -79,6 +79,9 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 ## 7. Cover-Log (neueste oben; CTR erst ab ≥ 500 Impressionen)
 | Folge | Datum | Format | Text | Grund | Kontrast/Unruhe | CTR (Impr.) |
 |---|---|---|---|---|---|---|
+| F52 | 02.01. | G Gesicht (Minka bis zum Hals im Futterberg) | NAPF IST VOLL! (Alt.: SCHON WIEDER? Hook-Szene) | violett | 0,23 / 0,22 | offen |
+| F51 | 02.01. | G Gesicht (Minka sauer, Schwanz peitscht) | SIE IST SAUER! (Alt.: WAS HEISST DAS? Buckel und Flaschenbürste) | grüne Strahlen | 0,24 / 0,20 | offen |
+| F50 | 02.01. | S Situation (unschuldige Minka auf dem Bett, Teufelsschatten) | KEINE RACHE! (Alt.: AUF DEIN BETT? Hook-Szene) | rot | 0,28 / 0,17 | offen |
 | F49 | 30.12. | Nami rennt erschrocken weg, Frau mit ausgestrecktem Arm hinterher | NICHT HINTERHER! (von Maurice gewählt 30.12.; Alt.: HUND ALLEIN? mit Nami allein unter der Laterne) | Abendstraße mit Schnee, dunkelblau, warme Fenster | nicht gemessen | offen |
 | F48 | 29.12. | G Gesicht (riesiges erstarrtes Kaninchen, Feuerwerk in den Augen, Nami erschrocken dahinter) | DAS IST ANGST! (von Maurice gewählt 29.12.; Alt.: ER TANZT NICHT! mit klopfendem Kaninchen) | Garten bei Nacht, Zaun lila | nicht gemessen | offen |
 | F47 | 28.12. | G Gesicht (Minka schreit vor einer riesigen Uhr) | 4 UHR NACHTS! (Alt.: BLEIB LIEGEN!) | dunkelblau, gelbe Uhr | nicht gemessen | offen |

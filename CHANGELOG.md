@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 02.01.2027 · F50 bis F52 (Katze pinkelt aufs Bett, Katzenschwanz, voller Napf) gebaut für So 3.1. bis Di 5.1., je 18 Uhr, warten auf Freigabe; Katzen-Geräusche aus echten Aufnahmen · Maurice-Auftrag/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/50 bis 52, regeln/09
 - 02.01.2027 · Langvideos 16:9: Kurzfilm-Aufbau mit durchgehender Storyline, flüssige Übergänge (Pfeiler-Wischer, Motion Blur, Schwenks), 70 % Motion Graphics mit Nami, harter Schnitt nur auf Pointen · Maurice · regeln/05_bild-animation-kamera.md
 - 02.01.2027 · Dashboard-Abgleich abends: F40 (178.760) und F47 (25.114) ergänzt, 5,47 Mio. Aufrufe insgesamt, TikTok-Tageswerte 31.12. nachgetragen · Daten · analytics/growth
 - 02.01.2027 · Dashboard-Abgleich für den 1.1.: F39 und F49 ergänzt, über 5 Mio. Aufrufe insgesamt, Katzenbauch (F46) bei 350K · Daten · analytics/growth
