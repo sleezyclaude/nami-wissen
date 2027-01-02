@@ -67,3 +67,9 @@ Fehlt der Browser (Mac aus): nichts erfinden, kurz sagen; am nächsten Tag holen
 - TikTok-Tageswerte kommen teils erst 2 Tage später, deshalb immer days:4 abrufen.
 - Neue TikTok-IDs stehen auf /tiktokstudio/content. F40 7723728248252730646, F47 7724515276053646614, F41 7723728852878445846, F42 7723730224285846806, F36 7724129131801136406.
 - Stand 2.1. 00:05: YT 6.370, TT 1.425, IG 222.
+
+**Ergänzt 2.1. abends:**
+- Neue Follower YouTube je Tag: Gesamtzahl der 28-Tage-Tabelle minus Summe der schon gespeicherten Tage (die Kurven dort gelten je Video).
+- TikTok: nur mit video_traffic_source_percent_realtime in der Anfrage stimmt die Quote „ganz gesehen“, sonst kommt 0.
+- meta.txt: Facebook-Zeilen ändern sich nach dem ersten Tag kaum, IG fällt nach 28 Tagen heraus (jetzt F01-F08). Neue Folgen legt das Skript nur an, wenn die Zeilen vorher in videos.csv stehen.
+- Stand 2.1. 21:00: YT 6.623, TT 1.426, IG 227.

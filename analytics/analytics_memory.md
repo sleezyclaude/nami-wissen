@@ -294,3 +294,11 @@ Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang 
 - YPP: 2.292.905 aktive Aufrufe (eigene Summe, 76 %). 3 Mio. vorsichtig 20.1., realistisch 9.1., optimistisch 6.1. Studio 1 Mio. (Stand 27.12.).
 - Tageswerte 31.12.: YT 427.306, +599 Abos; IG 11.525, +8; FB 498. TikTok 31.12. fehlte noch.
 - Schon benutzter Vergleich: 1of10, übliche Aufrufe je Short 1.500 bei 10K Abos (eigener Median 11.900). Motivation: was nach Silvester bleibt, 5 Mio.
+
+### Update 2027-01-02 21:00 (Abend-Check)
+- 45 Folgen (neu F40, F47), 174 Zeilen, 5.465.539 Aufrufe (+257.493 seit 0:05). YT 4.366.778, TT 821.939, IG 267.051, FB 9.771. YT 6.623 Abos (+253), TT 1.426, IG 227.
+- F40: YT 174.991 in 11 h, 76,8 % bleiben, 0,10 % geteilt, +165 Abos. F47: YT 22.901 in knapp 3 h, 68,6 % bleiben. F46 nur noch +19.030.
+- Heute YT: 0,13 % geteilt, 1,67 % Likes. Eigener Schnitt 0,64 % / 1,97 %.
+- YPP: 2.428.399 aktive Aufrufe (eigene Summe, 81 %). 3 Mio. vorsichtig 18.1., realistisch 9.1., offiziell etwa 5 Tage später. Studio 1,2 Mio. (Stand 28.12.).
+- Tageswerte 1.1.: YT 389.668, +447; TT 10.024, +10; IG 8.701, +1; FB 428. TikTok 31.12. nachgetragen: 87.880, +198.
+- Schon benutzt: vidIQ-Studie (20,9 % der Shorts neuer Kanäle über 10.000 in 30 Tagen; eigene 24 von 24). Motivation: 15 von 24 über 100.000, normales Hundeproblem zieht. Tipp: Themen ab 6.1. aussuchen.
