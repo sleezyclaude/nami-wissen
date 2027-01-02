@@ -3,6 +3,8 @@
 ## Untertitel (aktueller Stil seit 12.12., Maurice „ja sehr gut“)
 - **Ohne Kasten**, max. 2 Wörter / ≤ 14 Zeichen, Inter ExtraBold 116, weiß mit dunkler Kontur #261724 + weicher Schatten, aktives Wort gelb #FFD23F.
 - Band **y 1000-1250**, pro Einstellung per `SHOTY` platziert. **Wenn Nami spricht, steht sie mittig und ganz im Bild; Untertitel weichen über ihren Kopf aus (y 650-900).** Nie Nami nach unten schieben, um das Band freizuhalten (15.12.).
+- **20.12.2026 (Maurice, F31): Auch beim Erklären (Kopf-Welt, Grafiken) sitzt/steht Nami mittig und ganz im Bild, nie unten in der Ecke angeschnitten** (das „Hereinspähen“ von unten rechts per peekN in F31 war ihm zu weit unten). Grafiken über bzw. neben ihr anordnen, Untertitel per SHOTY in die freie Fläche darüber. Vorlage: `midN()` in F31 `source/p31.ts`.
+- **20.12.2026 (Maurice): Keine Quellen-Zeile im Video** (blockiert die Plattform-Beschreibung unten), Quellen nur in der Beschreibung.
 - Nie über Nami (auch nicht Körper/Brust/Mund), Menschen oder Grafiken; nie über einen Schnitt (`CUTS`), enden max. 0,2 s nach dem Wort. Gesprochene Zahlen, die groß im Bild stehen, per `SKIPW` (mit „;“ trennen) aus dem Untertitel nehmen.
 - Code: `code/vorlage-f28/captions.py` (Aufruf siehe README dort).
 - Historie: gelbe Wort-Untertitel (27.11.) → weißer Kasten mit pinkem Wort (10.12., „B Kasten“) → ohne Kasten (12.12.).

@@ -43,10 +43,12 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
    - **Z Zahl**: Zahl riesig + 1 Wort („89 MIO. RIECHZELLEN“, „23× WACH“).
    - **V Vergleich**: zwei Hälften (Mensch vs. Hund, falsch vs. richtig) mit 2 Zahlen/Wörtern.
    - **S Situation**: Nami tut die Problem-Sache in ihrer Welt (bellt an der Tür, zieht an der Leine), Auslöser sichtbar.
-   - **G Gesicht**: Riesen-Gesicht mit Schreck/Angst/Traurig + Auslöser + roter Ring (bisheriger Clickbait-Stil, höchstens jedes 3. Cover).
+   - **G Gesicht**: Riesen-Gesicht mit Schreck/Angst/Traurig + Auslöser, ohne roten Ring (seit 26.12.2026; höchstens jedes 3. Cover).
    - **N Nah/Innen**: extreme Nähe (Nase, Pfote, Auge) oder Blick in Namis Kopf (Kopf-Welt aus dem Upgrade-Stil).
 4. **Text**: max. 3 Wörter, Fredoka 700 gelb `#ffd23f` mit dunkler Kontur `#261724` (Marke). Lieber Frage/Ansprache („WER RIECHT MEHR?“, „DEIN FEHLER!“) oder Zahl statt Thema-Beschreibung. Nie den Videotitel wiederholen.
-5. **Grund**: hell bis mittelhell, kühl (blau/türkis/lila) hinter warmer Nami. Dunkles Kopfband nur, wenn der Hintergrund dort unruhig ist. Pro Folge andere Grundfarbe als die 2 Cover davor.
+5. **Umgebung statt Farbfläche (Maurice 22.12.2026, F35):** Hintergrund ist die Umgebung aus der Folge (Zimmer, Straße), kein leerer Farbverlauf. Requisiten in glaubwürdiger Größe zu Nami, sie müssen am Kopf anliegen.
+   **Grund**: hell bis mittelhell, kühl (blau/türkis/lila) hinter warmer Nami. Dunkles Kopfband nur, wenn der Hintergrund dort unruhig ist. Pro Folge andere Grundfarbe als die 2 Cover davor.
+   - **Keine roten Kreise als Dauerlösung, jede Folge eine eigene Bildidee (Maurice 26.12.2026: „wirkt repetativ und das thumbnail soll nicht jede folge gleich sein“):** Perspektive, Namis Größe/Haltung und Farbwelt müssen sich von den Covern davor klar unterscheiden. Vor Abgabe die letzten 5 Cover nebeneinander prüfen.
 6. **Marke**: Nami (immer aus dog.ts, nie KI-Bild), Blume am Ohr sichtbar, gleiche Schrift. **Keine Logo-Blume unten links (Maurice 17.12.: „muss nicht sein“).** Knick-Ohr im Standbild fold 0.
 7. **Emotion**: nur Freude/Staunen/Schreck/Angst/Traurig (bei 108 px lesbar). Bei Angst/Schreck kein lächelnder Mund.
 8. **Zonen**: Text und Hauptmotiv in y 285-1635 (IG 3:4 / 4:5), Text bevorzugt oben (y 330-600), darf aber tiefer stehen, wenn oben das Motiv ist; Text-Box x 150-930, nichts Wichtiges unter y 1700 (YT-Leiste). 2160×3840 + 1080×1920 JPG.
@@ -77,6 +79,29 @@ Gut: groß, kontrastreich, 1-2 Wörter, Emotion. **Problem: alle 6 sind gleich g
 ## 7. Cover-Log (neueste oben; CTR erst ab ≥ 500 Impressionen)
 | Folge | Datum | Format | Text | Grund | Kontrast/Unruhe | CTR (Impr.) |
 |---|---|---|---|---|---|---|
+| F49 | 30.12. | Nami rennt erschrocken weg, Frau mit ausgestrecktem Arm hinterher | NICHT HINTERHER! (von Maurice gewählt 30.12.; Alt.: HUND ALLEIN? mit Nami allein unter der Laterne) | Abendstraße mit Schnee, dunkelblau, warme Fenster | nicht gemessen | offen |
+| F48 | 29.12. | G Gesicht (riesiges erstarrtes Kaninchen, Feuerwerk in den Augen, Nami erschrocken dahinter) | DAS IST ANGST! (von Maurice gewählt 29.12.; Alt.: ER TANZT NICHT! mit klopfendem Kaninchen) | Garten bei Nacht, Zaun lila | nicht gemessen | offen |
+| F47 | 28.12. | G Gesicht (Minka schreit vor einer riesigen Uhr) | 4 UHR NACHTS! (Alt.: BLEIB LIEGEN!) | dunkelblau, gelbe Uhr | nicht gemessen | offen |
+| F46 | 28.12. | S Situation (Minkas Bauch im Fangeisen, Hand greift hin) | FINGER WEG! (Alt.: NUR GUCKEN! Minka als Museumsbild) | rosa Streifen | nicht gemessen | offen |
+| F45 | 28.12. | G Gesichter (Nami und Minka erschrocken, kleiner Comic-Blitz im Stern zwischen den Köpfen; der erste lange Blitz war Maurice 28.12. „komisch“) | WIR HASSEN UNS? (Alt.: AUA! mit Pfotenhieb) | geteilt orange/lila | nicht gemessen | offen |
+| F44 | 28.12. | S Situation (Hand greift unters Bett nach der Katze, Nami erschrocken im Fenster) | NICHT RAUSHOLEN! (von Maurice gewählt 28.12., Hand auf seinen Hinweis neu gezeichnet; Alt.: KATZE AN SILVESTER? mit Nami als Böller) | Katzenzimmer türkis | nicht gemessen | offen |
+| F43 | 28.12. | S Situation (Riesenflasche gießt in Namis Napf) | NUR EIN SCHLUCK? (von Maurice gewählt 28.12.; Alt.: NIE GEBEN! mit schwindliger Nami neben der Flasche) | Wohnzimmer warmrot | nicht gemessen | offen |
+| F42 | 26.12. (Fassung 3) | S Situation (Frauchen fliegt waagerecht an der Leine hinterher) | DU BIST SCHULD! (Alt.: WER ZIEHT?) | Winterpark | 0,26 / 0,21 (über 0,18, weil Umgebung gewünscht) | offen |
+| F41 | 26.12. (Fassung 3) | S Situation (zwischen Frauchens Beinen, Schlüssel in der Hand) | MORGEN ALLEIN? (Alt.: HEUTE / MORGEN) | Wohnzimmer Nacht | 0,24 / 0,21 (über 0,18, weil Umgebung gewünscht) | offen |
+| F40 | 26.12. (Fassung 3) | S Situation (Blick des Menschen an der Leine entlang) | ZIEH MICH NICHT! (Alt.: ICH WILL NICHT!) | Flur, offene Tür | 0,26 / 0,26 (über 0,18, weil Umgebung gewünscht) | offen |
+| F39 | 26.12. (Fassung 3) | S Situation (Riesenböller mit brennender Lunte vorn) | HEUTE GEFÄHRLICH! (Alt.: SPUCK AUS!) | Winterstraße | 0,26 / 0,24 (über 0,18, weil Umgebung gewünscht) | offen |
+| F38 | 26.12. (Fassung 3) | S Situation (zwei Hände drücken Nami weg, sie findet es lustig) | NICHT SCHUBSEN! (Alt.: RUNTER!) | Flur | 0,27 / 0,27 (über 0,18, weil Umgebung gewünscht) | offen |
+| F37 | 26.12. (Fassung 3) | S Situation (Nami lugt mit Pfoten hinter dem Sofa hervor, Feuerwerk explodiert) | MORGEN KNALLT’S! (Alt.: 23:59 UHR!) | Silvesterhimmel | 0,29 / 0,27 (über 0,18, weil Umgebung gewünscht) | offen |
+| F42 (Fassung 1, ersetzt) | 26.12. | S Situation mit Pfeilen | WER ZIEHT? (Alt.: WERD ZUM BAUM! S Situation (Baum)) | Winterlandschaft | 0,25 / 0,26 (über 0,18, weil Umgebung gewünscht) | offen |
+| F35 | 26.12. | Z Aufforderung | MACH DAS AN! (Alt.: SCHNARCHT ER? S Situation) | Silvester-Wohnzimmer | nicht gemessen | offen |
+| F41 (Fassung 1, ersetzt) | 26.12. | V Vergleich | HEUTE / MORGEN (Alt.: MORGEN ALLEIN? S Situation) | Flur, geteilt heute/morgen | 0,28 / 0,23 (über 0,18, weil Umgebung gewünscht) | offen |
+| F40 (Fassung 1, ersetzt) | 26.12. | S Situation | ICH WILL NICHT! (Alt.: NOCH ANGST? S Situation (Mülltonne)) | Flur mit offener Tür | 0,27 / 0,24 (über 0,18, weil Umgebung gewünscht) | offen |
+| F39 (Fassung 1, ersetzt) | 26.12. | N Nah (Objekt im Maul) | SPUCK AUS! (Alt.: NICHT ANFASSEN! O Objekt) | Winterstraße bei Tag | 0,25 / 0,23 (über 0,18, weil Umgebung gewünscht) | offen |
+| F38 (Fassung 1, ersetzt) | 26.12. | S Situation | RUNTER! (Alt.: NEIN = SPIEL? N Kopf-Welt) | Flur mit Haustür | 0,25 / 0,24 (über 0,18, weil Umgebung gewünscht) | offen |
+| F37 (Fassung 1, ersetzt) | 26.12. | Z Zahl | 23:59 UHR! (Alt.: LEINE DRAN! S Situation) | Silvester-Wohnzimmer Nacht | 0,27 / 0,19 (über 0,18, weil Umgebung gewünscht) | offen |
+| F36 | 23.12. | N Nah (wunde Pfote groß vor Nami) | NUR SALZ? (Alt.: DAS BRENNT! S Situation) | blaue Winterstraße mit Salz | 0,26 / 0,26 (über 0,18, weil Umgebung gewünscht) | offen |
+| F35 alt (Ohrenschützer, ersetzt) | 22.12. | S Situation (Fassung 2) | HILFT DAS? (Alt.: NICHT SO!) | Silvester-Wohnzimmer mit Feuerwerk, lila | 0,24 / 0,20 (über 0,18, weil Umgebung gewünscht) | offen |
+| F34 | 22.12. | S Situation | KOMM ZURÜCK! (Alt.: BIST DU DAS? N Auge) | lila-rosa Schnee | 0,23 / 0,19 (knapp über 0,18) | offen |
 | F28 | 17.12. | Z Zahl + N Nah | 89 MIO. RIECHZELLEN (Alt.: WER RIECHT MEHR? Nasen-Vergleich) | hell-lila Schnee | 0,26 / 0,18 | offen |
 | F29 | 18.12. | S Situation | GIFT AM BAUM? (Alt.: KEIN KEKS! N Nah) | blau Nacht-Wohnzimmer | 0,22 / 0,15 | offen |
 | F30 | 19.12. | O Objekt | NIE DEN KNOCHEN! (Alt.: OMA, NEIN! S Situation) | Tisch-Makro rot-weiß + blauer Grund | 0,21 / 0,17 | offen |

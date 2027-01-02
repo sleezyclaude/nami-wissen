@@ -1,6 +1,7 @@
 # Offene Punkte (Stand 16.12.2026)
 
 ## Wartet auf Maurice
+- „Was wäre wenn“ Folge 1 „Silvester weglaufen“ (22.12.): Skript + Musik freigeben, danach Video; Takt der Reihe offen, siehe quellen/storytelling/was_waere_wenn_format.md.
 - Feedback zu F26 Knurren, F28 Schnüffeln; F24 v4/F25 v4 im Upgrade-Stil geliefert.
 - Alte Folgen nacheinander in den Upgrade-Schnitt bringen (als Nächstes F26).
 

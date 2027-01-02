@@ -1,92 +1,175 @@
 id,folge,titel,format,plattform,datum,aufrufe,reichweite,neue_abos,likes,kommentare,shares,saves,bleiben_pct,avg_wiedergabe_s,wiedergabe_h,ctr_pct,ganz_gesehen_pct,dauer_s,im_schnitt,stand,notiz
-F01-YouTube,F01,Kaugummi,Fakt,YouTube,2026-11-29,1090,,1,27,2,0,,57.0,42,7.7,5.7,,82,ja,2026-12-17 02:10,
-F01-TikTok,F01,Kaugummi,Fakt,TikTok,2026-11-28,287,,0,8,8,,,,10.52,,,3.7,82,ja,2026-12-17 02:10,
-F01-Instagram,F01,Kaugummi,Fakt,Instagram,2026-12-03,167,151,0,3,0,0,2,,9,,,,82,ja,2026-12-17 02:10,
-F02-YouTube,F02,Shiba fast ausgestorben,Geschichte,YouTube,2026-11-30,1458,,4,34,1,1,,47.7,27,6.0,1.1,,46,ja,2026-12-17 02:10,
-F02-TikTok,F02,Shiba fast ausgestorben,Geschichte,TikTok,2026-11-28,3984,,1,140,2,,,,1.67,,,0.9,46,nein,2026-12-17 02:10,"beworben (5 €), nicht im Schnitt"
-F02-Instagram,F02,Shiba fast ausgestorben,Geschichte,Instagram,2026-12-03,492,366,0,11,0,2,3,,18,,,,46,ja,2026-12-17 02:10,
-F03-YouTube,F03,Kopf schief,Fakt,YouTube,2026-11-30,1986,,8,46,0,2,,58.4,30,10.9,0.8,,44,ja,2026-12-17 02:10,
-F03-TikTok,F03,Kopf schief,Fakt,TikTok,2026-11-28,296,,1,18,1,,,,9.33,,,4.9,44,ja,2026-12-17 02:10,
-F03-Instagram,F03,Kopf schief,Fakt,Instagram,2026-12-03,1382,1143,1,53,2,5,7,,19,,,,44,ja,2026-12-17 02:10,
-F04-YouTube,F04,Bobbie,Geschichte,YouTube,2026-11-30,1466,,6,53,1,1,,59.6,26,7.1,2.1,,60,ja,2026-12-17 02:10,
-F04-TikTok,F04,Bobbie,Geschichte,TikTok,2026-11-30,253,,1,9,1,,,,6.65,,,3.8,60,ja,2026-12-17 02:10,
-F04-Instagram,F04,Bobbie,Geschichte,Instagram,2026-12-04,158,134,0,3,0,0,1,,9,,,,60,ja,2026-12-17 02:10,
-F05-YouTube,F05,Freudentränen,Gefühl,YouTube,2026-12-01,1487,,6,36,0,2,,59.8,26,7.4,0.8,,56,ja,2026-12-17 02:10,
-F05-TikTok,F05,Freudentränen,Gefühl,TikTok,2026-12-01,233,,0,5,1,,,,8.77,,,2.1,56,ja,2026-12-17 02:10,
-F05-Instagram,F05,Freudentränen,Gefühl,Instagram,2026-12-04,473,414,1,14,0,0,3,,14,,,,56,ja,2026-12-17 02:10,
-F06-YouTube,F06,5 Dinge,Fakten-Liste,YouTube,2026-12-01,1762,,11,64,8,3,,49.2,36,10.3,2.0,,51,ja,2026-12-17 02:10,
-F06-TikTok,F06,5 Dinge,Fakten-Liste,TikTok,2026-12-01,257,,1,4,1,,,,9.42,,,2.7,51,ja,2026-12-17 02:10,
-F06-Instagram,F06,5 Dinge,Fakten-Liste,Instagram,2026-12-04,161,143,0,3,0,1,2,,12,,,,51,ja,2026-12-17 02:10,
-F07-YouTube,F07,Leine ziehen,Problem-Lösung,YouTube,2026-12-02,7742,,48,229,0,45,,66.4,31,44.6,3.9,,42,ja,2026-12-17 02:10,
-F07-TikTok,F07,Leine ziehen,Problem-Lösung,TikTok,2026-12-02,265,,0,9,0,,,,7.07,,,1.9,42,ja,2026-12-17 02:10,
-F07-Instagram,F07,Leine ziehen,Problem-Lösung,Instagram,2026-12-05,160,134,0,4,0,0,2,,10,,,,42,ja,2026-12-17 02:10,
-F07-Facebook,F07,Leine ziehen,Problem-Lösung,Facebook,2026-12-09,252,,,2,0,0,0,,7,,,,42,ja,2026-12-17 02:10,
-F08-YouTube,F08,Besuch anspringen,Problem-Lösung,YouTube,2026-12-03,10942,,41,234,2,51,,64.0,32,65.0,2.6,,45,ja,2026-12-17 02:10,
-F08-TikTok,F08,Besuch anspringen,Problem-Lösung,TikTok,2026-12-03,327,,2,11,0,,,,7.45,,,2.4,45,ja,2026-12-17 02:10,
-F08-Instagram,F08,Besuch anspringen,Problem-Lösung,Instagram,2026-12-05,2120,1825,12,116,0,32,20,,18,,,,45,ja,2026-12-17 02:10,
-F08-Facebook,F08,Besuch anspringen,Problem-Lösung,Facebook,2026-12-10,366,,,3,0,0,0,,7,,,,45,ja,2026-12-17 02:10,
-F10-YouTube,F10,Reaktiv,Problem-Lösung,YouTube,2026-12-03,5763,,20,139,1,17,,66.5,45,51.5,3.6,,54,ja,2026-12-17 02:10,
-F10-TikTok,F10,Reaktiv,Problem-Lösung,TikTok,2026-12-03,1823,,7,59,0,,,,12.53,,,2.8,54,ja,2026-12-17 02:10,
-F10-Instagram,F10,Reaktiv,Problem-Lösung,Instagram,2026-12-05,1966,1725,2,53,0,23,16,,16,,,,54,ja,2026-12-17 02:10,
-F10-Facebook,F10,Reaktiv,Problem-Lösung,Facebook,2026-12-12,210,,,2,0,0,0,,3,,,,54,ja,2026-12-17 02:10,
-F11-YouTube,F11,Schlaf,Fakt,YouTube,2026-12-04,4957,,21,137,2,9,,69.6,33,31.4,3.5,,49,ja,2026-12-17 02:10,
-F11-TikTok,F11,Schlaf,Fakt,TikTok,2026-12-04,430,,1,52,0,,,,17.74,,,7.9,49,ja,2026-12-17 02:10,
-F11-Instagram,F11,Schlaf,Fakt,Instagram,2026-12-06,32195,29182,35,1216,5,371,121,,20,,,,49,ja,2026-12-17 02:10,"122 Sends, 67 Saves"
-F11-Facebook,F11,Schlaf,Fakt,Facebook,2026-12-11,1310,,,5,0,0,0,,3,,,,49,ja,2026-12-17 02:10,
-F12-YouTube,F12,Handy weg,Gefühl,YouTube,2026-12-05,6124,,25,153,2,9,,47.1,30,40.0,2.8,,54,ja,2026-12-17 02:10,
-F12-TikTok,F12,Handy weg,Gefühl,TikTok,2026-12-04,897,,0,40,8,,,,10.43,,,3.1,54,ja,2026-12-17 02:10,
-F12-Instagram,F12,Handy weg,Gefühl,Instagram,2026-12-06,1490,1301,0,64,2,2,4,,14,,,,54,ja,2026-12-17 02:10,
-F12-Facebook,F12,Handy weg,Gefühl,Facebook,2026-12-16,204,,,1,0,0,0,,2,,,,54,ja,2026-12-17 02:10,
-F13-YouTube,F13,Jagd,Problem-Lösung,YouTube,2026-12-06,1377,,8,33,0,2,,42.8,25,5.5,1.7,,54,ja,2026-12-17 02:10,
-F13-TikTok,F13,Jagd,Problem-Lösung,TikTok,2026-12-06,644,,0,11,0,,,,7.91,,,1.2,54,ja,2026-12-17 02:10,
-F13-Instagram,F13,Jagd,Problem-Lösung,Instagram,2026-12-06,1062,958,0,22,0,0,1,,10,,,,54,ja,2026-12-17 02:10,
-F14-YouTube,F14,Verziehen,Problem-Lösung,YouTube,2026-12-07,4876,,37,155,1,11,,65.2,33,30.3,2.7,,46,ja,2026-12-17 02:10,
-F14-TikTok,F14,Verziehen,Problem-Lösung,TikTok,2026-12-07,1572,,0,35,0,,,,9.17,,,2.9,46,ja,2026-12-17 02:10,
-F14-Instagram,F14,Verziehen,Problem-Lösung,Instagram,2026-12-07,1853,1643,3,75,0,4,5,,15,,,,46,ja,2026-12-17 02:10,
-F14-Facebook,F14,Verziehen,Problem-Lösung,Facebook,2026-12-15,194,,,0,0,0,0,,3,,,,46,ja,2026-12-17 02:10,
-F15-YouTube,F15,Alleinbleiben,Problem-Lösung,YouTube,2026-12-08,7925,,140,359,4,21,,67.0,31,47.7,3.6,,49,ja,2026-12-17 02:10,
-F15-TikTok,F15,Alleinbleiben,Problem-Lösung,TikTok,2026-12-08,684,,0,12,0,,,,14.6,,,3.0,49,ja,2026-12-17 02:10,
-F15-Instagram,F15,Alleinbleiben,Problem-Lösung,Instagram,2026-12-08,1260,1127,5,69,0,3,6,,14,,,,49,ja,2026-12-17 02:10,
-F15-Facebook,F15,Alleinbleiben,Problem-Lösung,Facebook,2026-12-13,567,,,2,0,0,0,,3,,,,49,ja,2026-12-17 02:10,"2× gepostet (13.12. + 14.12. morgens), Summe"
-F16-YouTube,F16,89 Wörter,Fakt,YouTube,2026-12-09,3865,,20,130,2,8,,55.7,33,22.3,5.2,,47,ja,2026-12-17 02:10,
-F16-TikTok,F16,89 Wörter,Fakt,TikTok,2026-12-09,713,,0,35,0,,,,8.51,,,3.3,47,ja,2026-12-17 02:10,
-F16-Instagram,F16,89 Wörter,Fakt,Instagram,2026-12-09,222,187,0,7,2,1,3,,11,,,,47,ja,2026-12-17 02:10,
-F16-Facebook,F16,89 Wörter,Fakt,Facebook,2026-12-09,210,,,0,0,0,0,,2,,,,47,ja,2026-12-17 02:10,
-F17-YouTube,F17,Gemein,Fakt,YouTube,2026-12-10,3470,,11,90,0,3,,,28,17.3,3.1,,55,ja,2026-12-17 02:10,
-F17-TikTok,F17,Gemein,Fakt,TikTok,2026-12-10,698,,,26,0,,,,,,,,55,ja,2026-12-17 02:10,
-F17-Instagram,F17,Gemein,Fakt,Instagram,2026-12-10,1340,1247,1,47,0,5,11,,11,,,,55,ja,2026-12-17 02:10,
-F17-Facebook,F17,Gemein,Fakt,Facebook,2026-12-10,199,,,1,0,0,0,,4,,,,55,ja,2026-12-17 02:10,
-F18-YouTube,F18,Ältester Hund,Geschichte,YouTube,2026-12-11,2058,,3,29,2,0,,58.9,23,8.7,3.9,,42,ja,2026-12-17 02:10,
-F18-TikTok,F18,Ältester Hund,Geschichte,TikTok,2026-12-11,689,,,19,2,,,,,,,,42,ja,2026-12-17 02:10,
-F18-Instagram,F18,Ältester Hund,Geschichte,Instagram,2026-12-11,152,131,0,2,0,0,1,,5,,,,42,ja,2026-12-17 02:10,
-F18-Facebook,F18,Ältester Hund,Geschichte,Facebook,2026-12-11,196,,,0,0,0,0,,2,,,,42,ja,2026-12-17 02:10,
-F19-YouTube,F19,Strecken,Fakt,YouTube,2026-12-12,1434,,4,37,1,0,,53.1,27,6.2,7.9,,58,ja,2026-12-17 02:10,
-F19-TikTok,F19,Strecken,Fakt,TikTok,2026-12-12,667,,,27,1,,,,,,,,58,ja,2026-12-17 02:10,
-F19-Instagram,F19,Strecken,Fakt,Instagram,2026-12-12,1414,1254,3,28,1,7,9,,12,,,,58,ja,2026-12-17 02:10,
-F19-Facebook,F19,Strecken,Fakt,Facebook,2026-12-12,204,,,1,0,0,0,,4,,,,58,ja,2026-12-17 02:10,
-F20-YouTube,F20,Eifersucht,Fakt,YouTube,2026-12-13,2898,,5,63,3,4,,58.7,23,11.5,4.0,,45,ja,2026-12-17 02:10,
-F20-TikTok,F20,Eifersucht,Fakt,TikTok,2026-12-13,705,,,28,0,,,,,,,,45,ja,2026-12-17 02:10,
-F20-Instagram,F20,Eifersucht,Fakt,Instagram,2026-12-13,1362,1247,2,36,2,4,6,,11,,,,45,ja,2026-12-17 02:10,
-F20-Facebook,F20,Eifersucht,Fakt,Facebook,2026-12-13,205,,,2,0,0,0,,3,,,,45,ja,2026-12-17 02:10,
-F21-YouTube,F21,Mann mit Hund,Fakt,YouTube,2026-12-14,3027,,3,68,1,0,,74.1,29,13.6,5.4,,40,ja,2026-12-17 02:10,
-F21-TikTok,F21,Mann mit Hund,Fakt,TikTok,2026-12-14,1100,,,105,0,,,,,,,,40,ja,2026-12-17 02:10,
-F21-Instagram,F21,Mann mit Hund,Fakt,Instagram,2026-12-14,4857,4173,2,56,1,34,10,,19,,,,40,ja,2026-12-17 02:10,
-F21-Facebook,F21,Mann mit Hund,Fakt,Facebook,2026-12-14,206,,,1,0,0,0,,3,,,,40,ja,2026-12-17 02:10,
-F22-YouTube,F22,Fußende,Fakt,YouTube,2026-12-15,3764,,5,96,1,5,,66.0,26,14.3,5.1,,35,ja,2026-12-17 02:10,
-F22-TikTok,F22,Fußende,Fakt,TikTok,2026-12-15,260,,,33,2,,,,,,,,35,ja,2026-12-17 02:10,
-F22-Instagram,F22,Fußende,Fakt,Instagram,2026-12-15,1310,1173,1,44,1,13,4,,12,,,,35,ja,2026-12-17 02:10,
-F22-Facebook,F22,Fußende,Fakt,Facebook,2026-12-15,238,,,1,0,0,0,,4,,,,35,ja,2026-12-17 02:10,
-F23-YouTube,F23,Klingel-Bellen,Problem-Lösung,YouTube,2026-12-16,21120,,25,239,3,,,68.1,,,,,38,ja,2026-12-19 11:05,von F24/F25 mitgezogen
-F23-TikTok,F23,Klingel-Bellen,Problem-Lösung,TikTok,2026-12-16,30000,,,1577,5,,,,,,,,38,ja,2026-12-19 11:05,von F24 mitgezogen (239 → 13K)
-F23-Instagram,F23,Klingel-Bellen,Problem-Lösung,Instagram,2026-12-16,25086,19505,13,882,3,300,186,,21,,,,38,ja,2026-12-18 14:10,
-F23-Facebook,F23,Klingel-Bellen,Problem-Lösung,Facebook,2026-12-16,203,,,1,0,0,1,,4,,,,38,ja,2026-12-17 02:10,
-F24-YouTube,F24,Silvester-Angst,Problem-Lösung,YouTube,2026-12-17,134625,,48,1124,0,,,77.9,,227.1,,,40,ja,2026-12-19 11:05,35 h; bestes YT-Video aller Zeiten
-F24-TikTok,F24,Silvester-Angst,Problem-Lösung,TikTok,2026-12-17,84000,,64,4783,52,347,614,,20.5,307.2,,35.3,40,ja,2026-12-19 11:05,"gepostet 09:00; Wellen: 22-24 Uhr ~5K/h, 7-8 Uhr ~7K/h, ab 13 Uhr wieder steigend; 53K gerundet"
-F24-Instagram,F24,Silvester-Angst,Problem-Lösung,Instagram,2026-12-17,18030,12278,5,392,0,133,63,,20,,,,40,ja,2026-12-19 11:05,gepostet 12:01
-F24-Facebook,F24,Silvester-Angst,Problem-Lösung,Facebook,2026-12-17,210,,,2,0,0,0,,4,,,,40,ja,2026-12-18 20:55,gepostet 19:00
-F25-YouTube,F25,Giftige Plätzchen,Problem-Lösung,YouTube,2026-12-18,78765,,,1083,3,,,,,,,,,ja,2026-12-19 11:05,"10,8 h; Ø 79 %"
-F25-TikTok,F25,Giftige Plätzchen,Problem-Lösung,TikTok,2026-12-18,1235,,,59,5,,,,,,,,,ja,2026-12-19 11:05,"gepostet 12:00 (Zeittest), TikTok-Fassung; 2 h"
-F25-Instagram,F25,Giftige Plätzchen,Problem-Lösung,Instagram,2026-12-18,5980,4340,4,181,,53,44,,22,,,,,ja,2026-12-19 11:05,gepostet 12:01; 2 h
-F25-Facebook,F25,Giftige Plätzchen,Problem-Lösung,Facebook,2026-12-18,177,,,,,,,,3,,,,,ja,2026-12-19 11:05,gepostet 19:00
-F26-YouTube,F26,Knurren nicht bestrafen,Problem-Lösung,YouTube,2026-12-19,1877,,,,,,,,,,,,,ja,2026-12-19 11:05,59 Min. nach 10:00
-F26-TikTok,F26,Knurren nicht bestrafen,Problem-Lösung,TikTok,2026-12-19,1465,,,142,3,,,,,,,,,ja,2026-12-19 11:05,gepostet 07:00 (Zeittest); 4 h
+F01-YouTube,F01,Kaugummi,Fakt,YouTube,2026-11-29,1948,1077,1,52,5,2,,64.8,43,15.2,17.4,,82,ja,2027-01-02 21:00,
+F02-YouTube,F02,Shiba fast ausgestorben,Geschichte,YouTube,2026-11-30,2358,1046,5,56,2,1,,53.1,30,10.5,3.6,,46,ja,2027-01-02 21:00,
+F03-YouTube,F03,Kopf schief,Fakt,YouTube,2026-11-30,2806,1471,8,66,3,2,,59.6,31,15.1,1.5,,44,ja,2027-01-02 21:00,
+F04-YouTube,F04,Bobbie,Geschichte,YouTube,2026-11-30,2474,1229,10,87,2,3,,63.6,33,13.8,4.0,,60,ja,2027-01-02 21:00,
+F05-YouTube,F05,Freudentränen,Gefühl,YouTube,2026-12-01,2361,1423,9,70,3,3,,66.0,30,13.8,1.7,,56,ja,2027-01-02 21:00,
+F06-YouTube,F06,5 Dinge,Fakten-Liste,YouTube,2026-12-01,2732,1377,13,100,14,5,,56.1,39,17.8,3.2,,51,ja,2027-01-02 21:00,
+F07-YouTube,F07,Leine ziehen,Problem-Lösung,YouTube,2026-12-02,8831,4894,52,263,1,55,,67.4,32,51.4,4.5,,42,ja,2027-01-02 21:00,
+F08-YouTube,F08,Besuch anspringen,Problem-Lösung,YouTube,2026-12-03,11954,6736,45,285,6,59,,62.3,34,73.8,3.9,,45,ja,2027-01-02 21:00,
+F10-YouTube,F10,Reaktiv,Problem-Lösung,YouTube,2026-12-03,6898,4009,21,188,6,29,,67.2,45,61.9,4.9,,54,ja,2027-01-02 21:00,
+F11-YouTube,F11,Schlaf,Fakt,YouTube,2026-12-04,6202,3579,25,193,4,12,,70.7,33,39.9,4.1,,49,ja,2027-01-02 21:00,
+F12-YouTube,F12,Handy weg,Gefühl,YouTube,2026-12-05,7414,4691,27,219,10,12,,52.1,33,51.6,3.4,,54,ja,2027-01-02 21:00,
+F13-YouTube,F13,Jagd,Problem-Lösung,YouTube,2026-12-06,2471,1320,11,79,5,5,,54.7,32,13.6,2.6,,54,ja,2027-01-02 21:00,
+F14-YouTube,F14,Verziehen,Problem-Lösung,YouTube,2026-12-07,6090,3566,48,198,4,13,,69.8,34,39.4,1.6,,46,ja,2027-01-02 21:00,
+F15-YouTube,F15,Alleinbleiben,Problem-Lösung,YouTube,2026-12-08,9773,6032,175,450,7,32,,75.4,32,61.8,4.5,,49,ja,2027-01-02 21:00,
+F16-YouTube,F16,89 Wörter,Fakt,YouTube,2026-12-09,5656,3148,25,195,6,16,,68.9,34,33.6,3.6,,47,ja,2027-01-02 21:00,
+F17-YouTube,F17,Gemein,Fakt,YouTube,2026-12-10,5040,2913,16,160,5,13,,51.0,31,29.2,3.4,,55,ja,2027-01-02 21:00,
+F18-YouTube,F18,Ältester Hund,Geschichte,YouTube,2026-12-11,3893,2150,7,91,18,4,,68.5,27,18.9,2.5,,42,ja,2027-01-02 21:00,
+F19-YouTube,F19,Strecken,Fakt,YouTube,2026-12-12,3148,1802,9,119,8,10,,64.3,33,19.7,2.8,,58,ja,2027-01-02 21:00,
+F20-YouTube,F20,Eifersucht,Fakt,YouTube,2026-12-13,5053,2916,28,147,9,8,,66.2,27,25.1,1.9,,45,ja,2027-01-02 21:00,
+F21-YouTube,F21,Mann mit Hund,Fakt,YouTube,2026-12-14,8288,5028,9,178,3,6,,76.3,30,47.3,1.4,,40,ja,2027-01-02 21:00,
+F22-YouTube,F22,Fußende,Fakt,YouTube,2026-12-15,8716,5127,12,266,6,32,,72.0,27,42.8,3.1,,35,ja,2027-01-02 21:00,
+F23-YouTube,F23,Klingel-Bellen,Problem-Lösung,YouTube,2026-12-16,118554,63006,192,2331,9,606,,71.3,32,618.9,2.1,,38,ja,2027-01-02 21:00,von F24-F26 mitgezogen
+F24-YouTube,F24,Silvester-Angst,Problem-Lösung,YouTube,2026-12-17,325172,171426,338,6407,47,1210,,70.8,30,1557,2.5,,40,ja,2027-01-02 21:00,zweite Welle zu Silvester: +52K in 48 h; bestes YT-Video aller Zeiten
+F25-YouTube,F25,Giftige Plätzchen,Problem-Lösung,YouTube,2026-12-18,103455,58597,168,1769,15,323,,75.2,32,569.6,2.2,,40,ja,2027-01-02 21:00,"10,8 h; Ø 79 %"
+F26-YouTube,F26,Knurren nicht bestrafen,Problem-Lösung,YouTube,2026-12-19,120872,64204,235,2260,14,394,,71.3,30,584.2,2.8,,36,ja,2027-01-02 21:00,"nach Tag 1 fast Stillstand (69,7K→74K)"
+F27-YouTube,F27,Betteln am Tisch,Problem-Lösung,YouTube,2026-12-20,99268,52567,115,1539,10,198,,74.6,30,476.0,2.3,,35,ja,2027-01-02 21:00,13 h; Ø 85 %
+F28-YouTube,F28,Lass mich schnüffeln,Problem-Lösung,YouTube,2026-12-21,87485,48233,165,1876,12,293,,78.1,26,385.3,1.7,,34,ja,2027-01-02 21:00,"gepostet 13:00; Nachschub an Tag 2 (27,6K nach 12 h → 51K nach 33 h); Ø 75 %"
+F29-YouTube,F29,Weihnachtsbaum: 3 Gefahren,Problem-Lösung,YouTube,2026-12-22,204137,111396,363,3407,29,546,,70.8,33,1145,2.0,,40,ja,2027-01-02 21:00,gepostet 10:00; 164K nach 34 h; Ø 86 %; Abo-Rekord +329/24 h
+F30-YouTube,F30,Gänsebraten: 3 Gefahren,Problem-Lösung,YouTube,2026-12-23,44283,23739,85,1065,8,167,,69.1,31,229.4,2.6,,39,ja,2027-01-02 21:00,"gepostet 10:00; 10,8 h; Ø 78 %"
+F31-YouTube,F31,Weihnachtsbesuch,Problem-Lösung,YouTube,2026-12-24,78358,40523,100,1409,11,70,,75.6,28,348.7,2.3,,34,ja,2027-01-02 21:00,"gepostet 10:00; 13,8 h"
+F32-YouTube,F32,Karton gegen Überdrehen,Problem-Lösung,YouTube,2026-12-25,14704,7606,13,323,7,37,,73.1,27,66.3,3.0,,36,ja,2027-01-02 21:00,"gepostet 10:00; 10,9 h"
+F33-YouTube,F33,Silvester-Plan,Problem-Lösung,YouTube,2026-12-26,559084,309468,760,12213,168,4255,,70.7,28,2630,4.8,,36,ja,2027-01-02 21:00,"gepostet 10:00; 11,3 h"
+F34-YouTube,F34,Weggelaufen an Silvester,Was wäre wenn,YouTube,2026-12-27,207731,104179,272,2991,45,168,,71.3,39,1275,3.7,,48,ja,2027-01-02 21:00,"gepostet 10:00; 10,9 h"
+F35-YouTube,F35,Braunes Rauschen,Problem-Lösung,YouTube,2026-12-28,185455,95639,139,2840,46,853,,73.3,31,925.8,5.2,,42,ja,2027-01-02 21:00,"gepostet 10:00; ~10,9 h"
+F37-YouTube,F37,"Silvesternacht, Stunde für Stunde",Problem-Lösung,YouTube,2026-12-30,328698,160362,365,6142,125,1966,,64.4,31,1553,6.3,,39,ja,2027-01-02 21:00,"gepostet 10:00; ~13,8 h"
+F38-YouTube,F38,Hund springt Besuch an,Problem-Lösung,YouTube,2026-12-31,91703,48072,60,1336,7,122,,75.6,32,490.7,11.3,,39,ja,2027-01-02 21:00,gepostet 10:00
+F39-YouTube,F39,Neujahrsspaziergang: 3 Gefahren,Problem-Lösung,YouTube,2027-01-01,109460,56549,75,1735,20,164,,67.6,34,578.8,11.7,,40,ja,2027-01-02 21:00,gepostet 10:00
+F40-YouTube,F40,Hund will nach Silvester nicht raus,Problem-Lösung,YouTube,2027-01-02,174991,,165,2888,25,175,,76.8,32,919.2,,,38,ja,2027-01-02 21:00,gepostet 10:00
+F43-YouTube,F43,Kein Alkohol für Hunde an Silvester,Problem-Lösung,YouTube,2026-12-29,156197,87484,195,2715,79,314,,74.2,33,896.6,7.7,,42,ja,2027-01-02 21:00,"gepostet 10:00; ~14,3 h"
+F44-YouTube,F44,Katze an Silvester,Problem-Lösung,YouTube,2026-12-28,510628,280641,1878,15045,417,13155,,69.3,32,2797,4.6,,43,ja,2027-01-02 21:00,"gepostet ca. 18:00; ~2,9 h"
+F45-YouTube,F45,Warum Hund und Katze sich nicht verstehen,Verhalten erklärt,YouTube,2026-12-29,289506,140017,263,3945,32,284,,72.8,37,1653,6.4,,41,ja,2027-01-02 21:00,"gepostet 18:00; ~6,3 h"
+F46-YouTube,F46,Katze zeigt den Bauch,Verhalten erklärt,YouTube,2026-12-31,362900,196121,503,6109,70,1512,,73.6,32,1975,7.1,,40,ja,2027-01-02 21:00,gepostet 18:00
+F47-YouTube,F47,Katze weckt dich nachts,Problem-Lösung,YouTube,2027-01-02,22901,,17,383,4,16,,68.6,35,125.4,,,42,ja,2027-01-02 21:00,gepostet 18:00
+F48-YouTube,F48,Kleintiere an Silvester (Kaninchen),Problem-Lösung,YouTube,2026-12-30,44896,25458,128,1426,176,684,,68.7,30,244.8,9.0,,44,ja,2027-01-02 21:00,"gepostet 18:00; ~5,8 h"
+F49-YouTube,F49,Hund allein unterwegs an Neujahr,Problem-Lösung,YouTube,2027-01-01,12234,5309,20,389,7,19,,77.2,30,69.8,13.4,,43,ja,2027-01-02 21:00,gepostet 18:00
+F01-TikTok,F01,Kaugummi,Fakt,TikTok,2026-11-28,326,304,0,12,8,2,1,,12.17,1.2,,4.9,82,ja,2027-01-02 21:00,
+F02-TikTok,F02,Shiba fast ausgestorben,Geschichte,TikTok,2026-11-28,4061,3924,1,145,2,10,10,,2.03,2.5,,1.4,46,nein,2027-01-02 21:00,"beworben (5 €), nicht im Schnitt"
+F03-TikTok,F03,Kopf schief,Fakt,TikTok,2026-11-28,337,316,1,24,1,3,2,,9.55,1.0,,6.4,44,ja,2027-01-02 21:00,
+F04-TikTok,F04,Bobbie,Geschichte,TikTok,2026-11-30,290,283,1,15,1,2,1,,7.96,0.7,,6.9,60,ja,2027-01-02 21:00,
+F05-TikTok,F05,Freudentränen,Gefühl,TikTok,2026-12-01,274,253,0,11,1,0,1,,11.4,0.9,,3.5,56,ja,2027-01-02 21:00,
+F06-TikTok,F06,5 Dinge,Fakten-Liste,TikTok,2026-12-01,306,289,1,11,1,0,4,,11.05,1.0,,3.8,51,ja,2027-01-02 21:00,
+F07-TikTok,F07,Leine ziehen,Problem-Lösung,TikTok,2026-12-02,314,285,1,17,0,0,2,,8.83,0.8,,3.1,42,ja,2027-01-02 21:00,
+F08-TikTok,F08,Besuch anspringen,Problem-Lösung,TikTok,2026-12-03,382,354,2,22,0,1,3,,8.84,1.0,,3.5,45,ja,2027-01-02 21:00,
+F10-TikTok,F10,Reaktiv,Problem-Lösung,TikTok,2026-12-03,2401,2287,9,87,1,14,14,,12.38,8.5,,2.6,54,ja,2027-01-02 21:00,
+F11-TikTok,F11,Schlaf,Fakt,TikTok,2026-12-04,501,474,1,60,0,8,5,,17.13,2.5,,8.2,49,ja,2027-01-02 21:00,
+F12-TikTok,F12,Handy weg,Gefühl,TikTok,2026-12-04,972,943,0,47,8,4,2,,10.73,3.1,,3.1,54,ja,2027-01-02 21:00,
+F13-TikTok,F13,Jagd,Problem-Lösung,TikTok,2026-12-06,718,712,0,18,0,0,2,,8.55,1.8,,1.3,54,ja,2027-01-02 21:00,
+F14-TikTok,F14,Verziehen,Problem-Lösung,TikTok,2026-12-07,1663,1221,0,47,0,3,5,,8.38,3.2,,2.6,46,ja,2027-01-02 21:00,
+F15-TikTok,F15,Alleinbleiben,Problem-Lösung,TikTok,2026-12-08,780,750,4,22,0,0,2,,15.02,3.4,,4.2,49,ja,2027-01-02 21:00,
+F16-TikTok,F16,89 Wörter,Fakt,TikTok,2026-12-09,836,793,0,48,0,8,7,,10.18,2.5,,6.0,47,ja,2027-01-02 21:00,
+F17-TikTok,F17,Gemein,Fakt,TikTok,2026-12-10,831,784,1,38,0,1,3,,10.37,2.5,,2.9,55,ja,2027-01-02 21:00,
+F18-TikTok,F18,Ältester Hund,Geschichte,TikTok,2026-12-11,844,789,1,30,5,0,1,,7.82,1.9,,4.5,42,ja,2027-01-02 21:00,
+F19-TikTok,F19,Strecken,Fakt,TikTok,2026-12-12,848,774,2,43,2,3,6,,9.36,2.3,,1.4,58,ja,2027-01-02 21:00,
+F20-TikTok,F20,Eifersucht,Fakt,TikTok,2026-12-13,906,846,2,43,0,2,2,,9.95,2.6,,3.7,45,ja,2027-01-02 21:00,
+F21-TikTok,F21,Mann mit Hund,Fakt,TikTok,2026-12-14,1477,1406,2,136,0,5,9,,16.54,7.2,,14.7,40,ja,2027-01-02 21:00,
+F22-TikTok,F22,Fußende,Fakt,TikTok,2026-12-15,784,715,6,69,2,3,10,,13.4,3.0,,12.7,35,ja,2027-01-02 21:00,
+F23-TikTok,F23,Klingel-Bellen,Problem-Lösung,TikTok,2026-12-16,32169,30593,74,1739,6,318,512,,18.93,175.3,,27.1,38,ja,2027-01-02 21:00,von F24 mitgezogen (239 → 13K)
+F24-TikTok,F24,Silvester-Angst,Problem-Lösung,TikTok,2026-12-17,94451,89357,114,5444,72,554,1144,,19.2,521.3,,33.8,40,ja,2027-01-02 21:00,"gepostet 09:00; Wellen: 22-24 Uhr ~5K/h, 7-8 Uhr ~7K/h, ab 13 Uhr wieder steigend; 53K gerundet"
+F25-TikTok,F25,Giftige Plätzchen,Problem-Lösung,TikTok,2026-12-18,1594,1472,4,76,5,5,19,,18.27,8.3,,7.9,53,ja,2027-01-02 21:00,"gepostet 12:00 (Zeittest), TikTok-Fassung; 2 h"
+F26-TikTok,F26,Knurren nicht bestrafen,Problem-Lösung,TikTok,2026-12-19,2743,2510,17,257,4,35,71,,20.3,16.1,,23.7,52,ja,2027-01-02 21:00,gepostet 07:00 (Zeittest); 18 h
+F27-TikTok,F27,Betteln am Tisch,Problem-Lösung,TikTok,2026-12-20,1009,955,0,46,6,2,3,,16.81,4.8,,31.4,35,ja,2027-01-02 21:00,"gepostet 11:00 (Zeittest), normale Fassung; 11 h"
+F28-TikTok,F28,Lass mich schnüffeln,Problem-Lösung,TikTok,2026-12-21,1812,1735,4,156,3,24,25,,14.94,8.0,,30.2,34,ja,2027-01-02 21:00,"gepostet 13:00 (Zeittest); 9,7 h"
+F29-TikTok,F29,Weihnachtsbaum: 3 Gefahren,Problem-Lösung,TikTok,2026-12-22,1273,1227,2,74,2,4,6,,16.53,6.2,,23.0,40,ja,2027-01-02 21:00,gepostet 08:00 (Zeittest); 14 h
+F30-TikTok,F30,Gänsebraten: 3 Gefahren,Problem-Lösung,TikTok,2026-12-23,5669,5512,28,482,10,67,98,,16.97,29.1,,27.0,39,ja,2027-01-02 21:00,"gepostet 10:00 (Zeittest); ~10,9 h; bester TT-Start seit F24"
+F31-TikTok,F31,Weihnachtsbesuch,Problem-Lösung,TikTok,2026-12-24,2709,2645,24,390,2,7,46,,16.53,13.4,,36.1,34,ja,2027-01-02 21:00,"gepostet 10:00 (Zeittest); ~13,8 h"
+F32-TikTok,F32,Karton gegen Überdrehen,Problem-Lösung,TikTok,2026-12-25,4220,4212,20,394,7,37,70,,15.52,20.2,,27.2,36,ja,2027-01-02 21:00,"gepostet 09:00 (Zeittest); ~11,9 h"
+F33-TikTok,F33,Silvester-Plan,Problem-Lösung,TikTok,2026-12-26,279207,209917,308,16237,260,4043,3339,,15.16,1445.9,,19.2,36,ja,2027-01-02 21:00,"gepostet 09:00 (Zeittest); ~12,5 h"
+F34-TikTok,F34,Weggelaufen an Silvester,Was wäre wenn,TikTok,2026-12-27,2231,2049,3,130,5,15,23,,22.61,15.1,,34.8,48,ja,2027-01-02 21:00,gepostet 9:00; ~12 h
+F35-TikTok,F35,Braunes Rauschen,Problem-Lösung,TikTok,2026-12-28,9928,8353,14,409,10,121,191,,14.22,43.0,,19.2,42,ja,2027-01-02 21:00,"gepostet 9:00; ~11,9 h"
+F37-TikTok,F37,"Silvesternacht, Stunde für Stunde",Problem-Lösung,TikTok,2026-12-30,7463,7859,19,473,13,195,157,,17.9,45.9,,30.0,39,ja,2027-01-02 21:00,"gepostet 9:00; ~14,8 h"
+F38-TikTok,F38,Hund springt Besuch an,Problem-Lösung,TikTok,2026-12-31,1128,989,6,92,2,14,22,,21.59,7.6,,35.3,39,ja,2027-01-02 21:00,gepostet 9:00
+F39-TikTok,F39,Neujahrsspaziergang: 3 Gefahren,Problem-Lösung,TikTok,2027-01-01,988,,5,84,2,11,16,,21.94,6.9,,33.8,40,ja,2027-01-02 21:00,gepostet 9:00
+F40-TikTok,F40,Hund will nach Silvester nicht raus,Problem-Lösung,TikTok,2027-01-02,703,,5,61,1,1,13,,21.13,4.5,,36.6,38,ja,2027-01-02 21:00,gepostet 09:00
+F43-TikTok,F43,Kein Alkohol für Hunde an Silvester,Problem-Lösung,TikTok,2026-12-29,2779,2589,6,140,6,27,26,,19.93,17.1,,26.3,42,ja,2027-01-02 21:00,"gepostet 9:00; ~15,3 h"
+F44-TikTok,F44,Katze an Silvester,Problem-Lösung,TikTok,2026-12-28,344655,319945,1026,18002,600,9422,4008,,18.63,2299.8,,17.3,43,ja,2027-01-02 21:00,"gepostet 18:01; ~2,9 h"
+F45-TikTok,F45,Warum Hund und Katze sich nicht verstehen,Verhalten erklärt,TikTok,2026-12-29,1136,998,1,81,2,5,18,,19.14,6.6,,33.8,41,ja,2027-01-02 21:00,"gepostet 18:00; ~6,3 h"
+F46-TikTok,F46,Katze zeigt den Bauch,Verhalten erklärt,TikTok,2026-12-31,657,413,3,34,2,8,4,,19.06,4.0,,25.9,40,ja,2027-01-02 21:00,gepostet 18:00
+F47-TikTok,F47,Katze weckt dich nachts,Problem-Lösung,TikTok,2027-01-02,390,,1,21,1,1,1,,17.85,2.1,,26.6,42,ja,2027-01-02 21:00,gepostet 18:00
+F48-TikTok,F48,Kleintiere an Silvester (Kaninchen),Problem-Lösung,TikTok,2026-12-30,2605,2414,8,190,20,49,46,,17.26,14.4,,12.5,44,ja,2027-01-02 21:00,"gepostet 18:00; ~5,8 h"
+F49-TikTok,F49,Hund allein unterwegs an Neujahr,Problem-Lösung,TikTok,2027-01-01,569,,5,53,2,2,6,,20.38,3.6,,18.8,43,ja,2027-01-02 21:00,gepostet 18:00
+F01-Instagram,F01,Kaugummi,Fakt,Instagram,2026-12-03,175,155,0,4,1,0,2,,10,0.48,,,82,ja,2026-12-30 23:50,
+F02-Instagram,F02,Shiba fast ausgestorben,Geschichte,Instagram,2026-12-03,500,369,0,11,1,2,3,,18,1.97,,,46,ja,2027-01-01 02:05,
+F03-Instagram,F03,Kopf schief,Fakt,Instagram,2026-12-03,1393,1150,1,54,3,5,7,,19,6.13,,,44,ja,2027-01-01 02:05,
+F04-Instagram,F04,Bobbie,Geschichte,Instagram,2026-12-04,163,139,0,4,1,0,1,,9,0.38,,,60,ja,2027-01-01 02:05,
+F05-Instagram,F05,Freudentränen,Gefühl,Instagram,2026-12-04,481,424,1,15,1,0,3,,14,1.75,,,56,ja,2027-01-01 02:05,
+F06-Instagram,F06,5 Dinge,Fakten-Liste,Instagram,2026-12-04,168,150,0,4,1,1,2,,13,0.56,,,51,ja,2027-01-02 00:05,
+F07-Instagram,F07,Leine ziehen,Problem-Lösung,Instagram,2026-12-05,173,144,0,6,1,0,2,,11,0.46,,,42,ja,2027-01-02 00:05,
+F08-Instagram,F08,Besuch anspringen,Problem-Lösung,Instagram,2026-12-05,2136,1830,13,118,1,32,20,,18,9.57,,,45,ja,2027-01-02 00:05,
+F10-Instagram,F10,Reaktiv,Problem-Lösung,Instagram,2026-12-05,1986,1742,2,55,1,23,15,,16,8.08,,,54,ja,2027-01-02 21:00,
+F11-Instagram,F11,Schlaf,Fakt,Instagram,2026-12-06,39215,35633,42,1349,6,432,138,,20,194.0,,,49,ja,2027-01-02 21:00,"122 Sends, 67 Saves"
+F12-Instagram,F12,Handy weg,Gefühl,Instagram,2026-12-06,1510,1311,0,67,3,2,4,,14,5.52,,,54,ja,2027-01-02 21:00,
+F13-Instagram,F13,Jagd,Problem-Lösung,Instagram,2026-12-06,1080,972,0,23,1,0,1,,10,2.7,,,54,ja,2027-01-02 21:00,
+F14-Instagram,F14,Verziehen,Problem-Lösung,Instagram,2026-12-07,1896,1679,4,80,1,4,6,,15,7.25,,,46,ja,2027-01-02 21:00,
+F15-Instagram,F15,Alleinbleiben,Problem-Lösung,Instagram,2026-12-08,1295,1147,6,72,1,3,5,,14,4.48,,,49,ja,2027-01-02 21:00,
+F16-Instagram,F16,89 Wörter,Fakt,Instagram,2026-12-09,247,203,0,9,3,1,3,,11,0.67,,,47,ja,2027-01-02 21:00,
+F17-Instagram,F17,Gemein,Fakt,Instagram,2026-12-10,1390,1294,1,51,1,5,11,,11,4.08,,,55,ja,2027-01-02 21:00,
+F18-Instagram,F18,Ältester Hund,Geschichte,Instagram,2026-12-11,192,158,0,8,1,0,1,,7,0.35,,,42,ja,2027-01-02 21:00,
+F19-Instagram,F19,Strecken,Fakt,Instagram,2026-12-12,1465,1290,3,34,2,7,10,,13,4.73,,,58,ja,2027-01-02 21:00,
+F20-Instagram,F20,Eifersucht,Fakt,Instagram,2026-12-13,1421,1290,2,42,2,4,8,,11,4.05,,,45,ja,2027-01-02 21:00,
+F21-Instagram,F21,Mann mit Hund,Fakt,Instagram,2026-12-14,6429,5660,2,69,1,37,13,,19,29.0,,,40,ja,2027-01-02 21:00,
+F22-Instagram,F22,Fußende,Fakt,Instagram,2026-12-15,1385,1216,1,51,1,14,7,,12,4.2,,,35,ja,2027-01-02 21:00,
+F23-Instagram,F23,Klingel-Bellen,Problem-Lösung,Instagram,2026-12-16,28600,21623,16,1020,4,393,221,,21,128.0,,,38,ja,2027-01-02 21:00,
+F24-Instagram,F24,Silvester-Angst,Problem-Lösung,Instagram,2026-12-17,22363,15906,5,459,1,168,81,,20,90.0,,,40,ja,2027-01-02 21:00,gepostet 12:01
+F25-Instagram,F25,Giftige Plätzchen,Problem-Lösung,Instagram,2026-12-18,6644,4859,4,208,4,60,47,,22,30.0,,,40,ja,2027-01-02 21:00,gepostet 12:01; 2 h
+F26-Instagram,F26,Knurren nicht bestrafen,Problem-Lösung,Instagram,2026-12-19,8581,6467,4,216,2,59,33,,19,34.0,,,36,ja,2027-01-02 21:00,gepostet 12:01
+F27-Instagram,F27,Betteln am Tisch,Problem-Lösung,Instagram,2026-12-20,2810,1963,3,68,1,30,7,,20,10.65,,,35,ja,2027-01-02 21:00,gepostet 12:00; 11 h
+F28-Instagram,F28,Lass mich schnüffeln,Problem-Lösung,Instagram,2026-12-21,5851,4267,5,121,2,33,20,,16,20.05,,,34,ja,2027-01-02 21:00,"gepostet 12:00; 10,7 h"
+F29-Instagram,F29,Weihnachtsbaum: 3 Gefahren,Problem-Lösung,Instagram,2026-12-22,6463,4837,6,130,4,56,31,,22,29.0,,,40,ja,2027-01-02 21:00,gepostet 12:00; 10 h
+F30-Instagram,F30,Gänsebraten: 3 Gefahren,Problem-Lösung,Instagram,2026-12-23,2778,2099,2,58,1,19,15,,17,10.5,,,39,ja,2027-01-02 21:00,"gepostet 12:00; 8,9 h"
+F31-Instagram,F31,Weihnachtsbesuch,Problem-Lösung,Instagram,2026-12-24,2174,1637,0,56,1,4,12,,15,6.72,,,34,ja,2027-01-02 21:00,"gepostet 12:01; ~11,8 h"
+F32-Instagram,F32,Karton gegen Überdrehen,Problem-Lösung,Instagram,2026-12-25,2167,1672,2,79,1,8,15,,16,7.52,,,36,ja,2027-01-02 21:00,"gepostet 12:00; ~8,9 h"
+F33-Instagram,F33,Silvester-Plan,Problem-Lösung,Instagram,2026-12-26,15684,12255,16,472,7,292,87,,18,62.0,,,36,ja,2027-01-02 21:00,"gepostet 12:00; ~9,2 h"
+F34-Instagram,F34,Weggelaufen an Silvester,Was wäre wenn,Instagram,2026-12-27,3890,2798,5,100,3,14,19,,23,17.53,,,48,ja,2027-01-02 21:00,gepostet 10:00; ~11 h
+F35-Instagram,F35,Braunes Rauschen,Problem-Lösung,Instagram,2026-12-28,14150,10560,7,295,1,193,125,,15,45.0,,,42,ja,2027-01-02 21:00,"gepostet 10:01; ~10,9 h"
+F37-Instagram,F37,"Silvesternacht, Stunde für Stunde",Problem-Lösung,Instagram,2026-12-30,17065,12559,7,386,6,166,81,,18,63.0,,,39,ja,2027-01-02 21:00,"gepostet 10:00; ~13,8 h"
+F38-Instagram,F38,Hund springt Besuch an,Problem-Lösung,Instagram,2026-12-31,4945,3471,3,134,0,8,29,,21,20.9,,,39,ja,2027-01-02 21:00,gepostet 10:00
+F39-Instagram,F39,Neujahrsspaziergang: 3 Gefahren,Problem-Lösung,Instagram,2027-01-01,2796,2100,2,71,0,8,21,,20,11.82,,,40,ja,2027-01-02 21:00,gepostet 10:00
+F40-Instagram,F40,Hund will nach Silvester nicht raus,Problem-Lösung,Instagram,2027-01-02,3025,2215,2,82,0,6,17,,19,11.57,,,38,ja,2027-01-02 21:00,gepostet 10:00
+F43-Instagram,F43,Kein Alkohol für Hunde an Silvester,Problem-Lösung,Instagram,2026-12-29,7926,6071,2,182,7,16,27,,20,34.0,,,42,ja,2027-01-02 21:00,"gepostet 10:00; ~14,3 h"
+F44-Instagram,F44,Katze an Silvester,Problem-Lösung,Instagram,2026-12-28,25699,20901,32,806,8,537,201,,19,112.0,,,43,ja,2027-01-02 21:00,gepostet 17:55; ~3 h
+F45-Instagram,F45,Warum Hund und Katze sich nicht verstehen,Verhalten erklärt,Instagram,2026-12-29,7963,5627,5,178,3,14,30,,23,35.0,,,41,ja,2027-01-02 21:00,"gepostet 18:01; ~6,3 h"
+F46-Instagram,F46,Katze zeigt den Bauch,Verhalten erklärt,Instagram,2026-12-31,5468,4196,3,196,0,46,50,,24,27.0,,,40,ja,2027-01-02 21:00,gepostet 18:00
+F47-Instagram,F47,Katze weckt dich nachts,Problem-Lösung,Instagram,2027-01-02,1606,1140,1,44,1,5,7,,18,5.68,,,42,ja,2027-01-02 21:00,gepostet 18:00
+F48-Instagram,F48,Kleintiere an Silvester (Kaninchen),Problem-Lösung,Instagram,2026-12-30,1831,1489,6,86,9,18,24,,19,7.65,,,44,ja,2027-01-02 21:00,"gepostet 18:00; ~5,8 h"
+F49-Instagram,F49,Hund allein unterwegs an Neujahr,Problem-Lösung,Instagram,2027-01-01,1872,1563,1,62,0,15,19,,18,7.83,,,43,ja,2027-01-02 21:00,gepostet 18:00
+F03-Facebook,F03,Kopf schief,Fakt,Facebook,2026-12-17,163,158,0,1,1,0,0,,2,0.11,,,44,ja,2027-01-02 21:00,
+F07-Facebook,F07,Leine ziehen,Problem-Lösung,Facebook,2026-12-09,256,203,0,2,1,0,0,,7,0.4,,,42,ja,2027-01-02 21:00,
+F08-Facebook,F08,Besuch anspringen,Problem-Lösung,Facebook,2026-12-10,373,336,0,3,1,0,0,,7,0.71,,,45,ja,2027-01-02 21:00,
+F10-Facebook,F10,Reaktiv,Problem-Lösung,Facebook,2026-12-12,214,198,0,2,1,0,0,,3,0.19,,,54,ja,2027-01-02 21:00,
+F11-Facebook,F11,Schlaf,Fakt,Facebook,2026-12-11,1316,1225,0,5,1,0,0,,3,0.97,,,49,ja,2027-01-02 21:00,
+F12-Facebook,F12,Handy weg,Gefühl,Facebook,2026-12-16,230,223,0,1,1,0,0,,2,0.15,,,54,ja,2027-01-02 21:00,
+F14-Facebook,F14,Verziehen,Problem-Lösung,Facebook,2026-12-15,196,184,0,0,1,0,0,,3,0.15,,,46,ja,2027-01-02 21:00,
+F15-Facebook,F15,Alleinbleiben,Problem-Lösung,Facebook,2026-12-13,574,544,0,2,2,0,0,,3,0.41,,,49,ja,2027-01-02 21:00,"2× gepostet (13.12. + 14.12. morgens), Summe"
+F16-Facebook,F16,89 Wörter,Fakt,Facebook,2026-12-09,214,202,0,0,1,0,0,,3,0.15,,,47,ja,2027-01-02 21:00,
+F17-Facebook,F17,Gemein,Fakt,Facebook,2026-12-10,201,193,0,1,1,0,0,,4,0.21,,,55,ja,2027-01-02 21:00,
+F18-Facebook,F18,Ältester Hund,Geschichte,Facebook,2026-12-11,198,189,0,0,1,0,0,,2,0.09,,,42,ja,2027-01-02 21:00,
+F19-Facebook,F19,Strecken,Fakt,Facebook,2026-12-12,206,197,0,1,1,0,0,,4,0.2,,,58,ja,2027-01-02 21:00,
+F20-Facebook,F20,Eifersucht,Fakt,Facebook,2026-12-13,208,196,0,2,1,0,0,,3,0.18,,,45,ja,2027-01-02 21:00,
+F21-Facebook,F21,Mann mit Hund,Fakt,Facebook,2026-12-14,208,198,0,1,1,0,0,,4,0.2,,,40,ja,2027-01-02 21:00,
+F22-Facebook,F22,Fußende,Fakt,Facebook,2026-12-15,242,228,0,1,1,0,0,,4,0.27,,,35,ja,2027-01-02 21:00,
+F23-Facebook,F23,Klingel-Bellen,Problem-Lösung,Facebook,2026-12-16,212,199,0,1,1,0,1,,4,0.25,,,38,ja,2027-01-02 21:00,
+F24-Facebook,F24,Silvester-Angst,Problem-Lösung,Facebook,2026-12-17,230,209,0,2,1,0,0,,4,0.22,,,40,ja,2027-01-02 21:00,gepostet 19:00
+F25-Facebook,F25,Giftige Plätzchen,Problem-Lösung,Facebook,2026-12-18,183,171,0,0,1,0,0,,3,0.13,,,40,ja,2027-01-02 21:00,gepostet 19:00
+F26-Facebook,F26,Knurren nicht bestrafen,Problem-Lösung,Facebook,2026-12-19,201,191,0,1,1,0,0,,3,0.15,,,36,ja,2027-01-02 21:00,gepostet 19:00
+F27-Facebook,F27,Betteln am Tisch,Problem-Lösung,Facebook,2026-12-20,217,203,0,0,1,0,0,,3,0.18,,,35,ja,2027-01-02 21:00,gepostet 19:00
+F28-Facebook,F28,Lass mich schnüffeln,Problem-Lösung,Facebook,2026-12-21,220,205,0,1,1,0,0,,4,0.22,,,34,ja,2027-01-02 21:00,"gepostet 19:00; 3,7 h"
+F29-Facebook,F29,Weihnachtsbaum: 3 Gefahren,Problem-Lösung,Facebook,2026-12-22,109,97,0,1,1,0,0,,5,0.14,,,40,ja,2027-01-02 21:00,gepostet 19:00; 3 h
+F30-Facebook,F30,Gänsebraten: 3 Gefahren,Problem-Lösung,Facebook,2026-12-23,238,226,0,1,1,0,0,,5,0.32,,,39,ja,2027-01-02 21:00,gepostet 19:00; <2 h
+F31-Facebook,F31,Weihnachtsbesuch,Problem-Lösung,Facebook,2026-12-24,218,204,0,0,1,0,0,,2,0.13,,,34,ja,2027-01-02 21:00,"gepostet 10:01; ~13,8 h"
+F32-Facebook,F32,Karton gegen Überdrehen,Problem-Lösung,Facebook,2026-12-25,221,215,0,0,1,0,0,,2,0.12,,,36,ja,2027-01-02 21:00,"gepostet 19:00; ~1,9 h, noch keine Daten"
+F33-Facebook,F33,Silvester-Plan,Problem-Lösung,Facebook,2026-12-26,218,202,0,1,1,0,0,,2,0.13,,,36,ja,2027-01-02 21:00,gepostet 19:00; ~2 h
+F34-Facebook,F34,Weggelaufen an Silvester,Was wäre wenn,Facebook,2026-12-27,225,204,0,1,1,0,0,,10,0.58,,,48,ja,2027-01-02 21:00,gepostet 19:00; ~2 h
+F35-Facebook,F35,Braunes Rauschen,Problem-Lösung,Facebook,2026-12-28,281,258,0,0,1,0,0,,2,0.12,,,42,ja,2027-01-02 21:00,"gepostet 19:00; ~1,9 h"
+F37-Facebook,F37,"Silvesternacht, Stunde für Stunde",Problem-Lösung,Facebook,2026-12-30,308,278,0,0,1,0,0,,6,0.48,,,39,ja,2027-01-02 21:00,"gepostet 19:00; ~4,8 h"
+F38-Facebook,F38,Hund springt Besuch an,Problem-Lösung,Facebook,2026-12-31,210,197,0,2,0,0,0,,2,0.13,,,39,ja,2027-01-02 21:00,gepostet 19:01
+F39-Facebook,F39,Neujahrsspaziergang: 3 Gefahren,Problem-Lösung,Facebook,2027-01-01,212,198,0,0,0,0,0,,3,0.17,,,40,ja,2027-01-02 21:00,gepostet 19:00
+F40-Facebook,F40,Hund will nach Silvester nicht raus,Problem-Lösung,Facebook,2027-01-02,41,17,0,0,0,0,0,,2,0.02,,,38,ja,2027-01-02 21:00,gepostet 19:00
+F43-Facebook,F43,Kein Alkohol für Hunde an Silvester,Problem-Lösung,Facebook,2026-12-29,226,198,0,1,1,0,0,,4,0.23,,,42,ja,2027-01-02 21:00,"gepostet 19:00; ~5,3 h"
+F44-Facebook,F44,Katze an Silvester,Problem-Lösung,Facebook,2026-12-28,257,233,0,2,1,0,0,,5,0.34,,,43,ja,2027-01-02 21:00,"gepostet 17:59; ~2,9 h"
+F45-Facebook,F45,Warum Hund und Katze sich nicht verstehen,Verhalten erklärt,Facebook,2026-12-29,212,201,0,0,1,0,0,,3,0.15,,,41,ja,2027-01-02 21:00,"gepostet 18:00; ~6,3 h"
+F46-Facebook,F46,Katze zeigt den Bauch,Verhalten erklärt,Facebook,2026-12-31,205,196,0,0,0,0,0,,4,0.23,,,40,ja,2027-01-02 21:00,gepostet 18:00
+F47-Facebook,F47,Katze weckt dich nachts,Problem-Lösung,Facebook,2027-01-02,217,87,0,0,0,0,0,,3,0.16,,,42,ja,2027-01-02 21:00,gepostet 18:00
+F48-Facebook,F48,Kleintiere an Silvester (Kaninchen),Problem-Lösung,Facebook,2026-12-30,101,97,0,0,1,0,0,,3,0.09,,,44,ja,2027-01-02 21:00,"gepostet 18:00; ~5,8 h"
+F49-Facebook,F49,Hund allein unterwegs an Neujahr,Problem-Lösung,Facebook,2027-01-01,210,200,0,0,0,0,0,,3,0.16,,,43,ja,2027-01-02 21:00,gepostet 18:00

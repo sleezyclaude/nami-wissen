@@ -11,7 +11,7 @@ Stand 16.12.2026. Details und Herkunft in den Themen-Dateien.
 7. Posten nur mit Maurices OK im Chat.
 
 ## Nami
-8. Shiba-Inu-**Hündin**, immer „sie/ihr“. Design nie ändern (Identity Lock, `studio/lib/dog.ts`, `identity_check.sh` = OK). Keine Haare auf dem Kopf, Knick-Ohr rechts, Blume am Ohr (Front: Blume links im Bild), türkises Halstuch. Kopf nie vom Körper getrennt. **Nie `flip` bei Front-/Liegeposen** (Kamera spiegeln).
+8. Shiba-Inu-**Hündin**, immer „sie/ihr“. Von der Seite nur die neue Ansicht seit 22.12. (beide Augen sichtbar, kurze runde Beine, Po bündig, regeln/04). Design nie ändern (Identity Lock, `studio/lib/dog.ts`, `identity_check.sh` = OK). Keine Haare auf dem Kopf, Knick-Ohr rechts, Blume am Ohr (Front: Blume links im Bild), türkises Halstuch. Kopf nie vom Körper getrennt. **Nie `flip` bei Front-/Liegeposen** (Kamera spiegeln).
 9. Nami ist Host und erzählt jede Folge selbst, spricht sichtbar mit Lippensync. Stimme ElevenLabs `XtxuRNfvtd45OyWcp5jr`, Eleven v4, Zahlen ausschreiben.
 
 ## Inhalt
@@ -26,17 +26,17 @@ Stand 16.12.2026. Details und Herkunft in den Themen-Dateien.
 ## Bild
 15. Bild 0 = Handlung mit dem Auslöser des Themas, Nami groß, Emotion. „Das Bild erklärt, nicht nur die Stimme.“
 16. Upgrade-Stil ab F27 ist Standard: 3 Ebenen + Parallax + Tiefenunschärfe + Kontaktschatten, Drift-Kamera, gestaltete Übergänge (Morph/Match/Rute-Wisch), Erklär-Welt „in Namis Kopf“, saubere Kanten + Linienhierarchie. Kein KI-Slop-Look.
-17. **Kein Kamerakreisen/keine Bögen.** Ruhiger Push oder Drift; Nami fährt beim Zoom mit dem Raum mit (nie Standbild). Close-ups auf Namis Gesicht beim Reden.
+17. **Kein Kamerakreisen/keine Bögen.** Ruhiger Push oder Drift; Nami fährt beim Zoom mit dem Raum mit (nie Standbild). Close-ups auf Namis Gesicht beim Reden. **Beim Erklären Nami mittig und ganz im Bild, nie unten in der Ecke (20.12.).**
 18. Jede Einstellung: gefüllte Kulisse + bewegter Blickfang oben. 3-5 Orte. Nami ≤ 40 % im Bild. Kühler Hintergrund, warme Nami.
 19. Keine Pose-Sprünge (Regler `down`), Pfoten am Boden, Beine in Laufrichtung, Leine/Hand hinter Nami zeichnen.
 
 ## Text
 20. **Oben kein Text, keine Emojis.** Untertitel ohne Kasten, max. 2 Wörter, Inter ExtraBold 116, weiß + Kontur #261724, aktives Wort gelb #FFD23F, Band y 1000-1250 – nie über Nami/Menschen/Grafiken, nie über einen Schnitt. Spricht Nami mittig, weichen Untertitel über ihren Kopf aus (y 650-900).
 21. Safe-Zones: Text max. 780 px breit, nichts Wichtiges y < 285, rechts x > 930 (y 1000-1700) frei.
-22. Nur Fassung MIT Text liefern.
+22. Nur Fassung MIT Text liefern. **Keine Quellen-Einblendung im Video, Quellen nur in der Beschreibung (20.12.).**
 
 ## Ton
-23. Fester Hintergrund-Sound (A1/A4, Weihnachten: weihnacht_leicht_A/B) ~20 dB unter der Stimme, Schnitte auf 100-BPM-Raster. **Kein Woosh, keine Grillen/Dauer-Ambience.** Echte Pfotenschritte. Lautheit −15 LUFS, Peak ≤ −1 dB.
+23. Fester Hintergrund-Sound (A1/A4, Weihnachten: weihnacht_leicht_A/B) ~20 dB unter der Stimme, Schnitte auf 100-BPM-Raster. **Kein Woosh, keine Grillen/Dauer-Ambience.** Echte Pfotenschritte. **Ab 01.01.2027 Geräusche aus Earshot (regeln/07), begleitend, nie lauter als bisher.** Lautheit −15 LUFS, Peak ≤ −1 dB.
 
 ## Abgabe
 24. Mind. 3 QA-Runden mit 10-Punkte-Note (kein Punkt < 7), `studio_qa.py`, `identity_check.sh`, **`watch.sh` (Pflicht vor jeder Präsentation)**, IG-Skill-Check, Zonen-Overlay. Fehler selbst beheben, dann zeigen.

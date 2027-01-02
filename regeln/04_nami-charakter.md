@@ -5,6 +5,14 @@ Volltexte: `quellen/studio/IDENTITY_LOCK.md`, `quellen/charakter/NAMI_CHARACTER.
 - Shiba Inu, **weiblich** (immer „sie/ihr“, auch im Cover: „SIE drängelt“, nicht „ER“). Host des Kanals, erzählt jede Folge selbst, kommt immer wieder ins Bild, ist das USP (Mimik, Emotion).
 - Farben: Fell #f59a45, Creme #fff4e2, pinke Blume am Ohr, türkises Halstuch #1fb0a0.
 
+## Seitenansicht (Standard seit 22.12.2026, von Maurice abgenommen)
+- Auslöser: „komische Augen“ von der Seite; reines Profil war „nicht süß und nicht wie ein Shiba“; danach „der Hintern darf nicht so weit rausragen und die Pfoten sehen aus wie ein Pferd“. Ergebnis: „das ist super, speicher die neuen Ansichten für die Zukunft“.
+- Kopf = Gesicht der Frontansicht, leicht zur Seite gedreht: beide großen runden Augen, kurze Schnauze, kleine Nase, breite helle Backen. Kein reines Profil mit spitzer Schnauze.
+- Erschrocken: Weiß rundum, aber braune Augen mit Glanz, keine Punkte.
+- Kompakter Körper, Po bündig mit den Hinterbeinen, dicke Ringelrute auf dem Rücken, kurze runde Plüschbeine ohne Knick, runde Pfötchen.
+- Leine immer hinter Nami, nie über Gesicht oder Rücken. Auch Cover nur noch mit dieser Ansicht.
+- Quelle: `studio/lib/dog.ts`, Bilder `studio/identity/seitenansicht/`, Details `studio/IDENTITY_LOCK.md` Abschnitt 1b. Alte Folgen nicht ungefragt ändern.
+
 ## Design-Regeln (nie ändern, nur Animation verbessern – Master-Direktive 13.12.)
 - Look v3 (30.11.): **keine Haare/Haarbüschel auf dem Kopf**, kein Strich übers Ohr. Knick-Ohr rechts, spitzes Ohr links mit Rosa, große Augen mit Brauen (Maro), Nami-Tilt, darf Zunge leicht raushängen (`tongueOut`).
 - **Kopf nie vom Körper getrennt** (13.12., Halsstück hinter dem Körper in dog.ts). Halstuch ist kein Ersatz.

@@ -28,3 +28,31 @@
 - Titel/Beschreibungen/Hashtags nach `content-intelligence/MASTER_CONTENT_RULES.md` (Mac: `Desktop/Nami/CONTENT_INTELLIGENCE/`). Optimierte Texte je Folge in `Folgen/NN-thema/TEXTE_OPTIMIERT.md`, TEXTE.md nie überschreiben.
 - Kurz: Suchbegriff zuerst + Konter (T1), YT-Titel 35–60 (max. 65) Zeichen, TikTok ohne #fyp (3–4 Hashtags, mit #hundemama), IG 3–4 Hashtags ohne #hundetraining + Caption < 200 Zeichen (17.12. 01:40, TikTok/IG eingeloggt gemessen), YT 3–4 Hashtags inkl. #shorts zuletzt, #namihilft für die Serie.
 - Upload-Agent (START UPLOAD) nutzt zuerst TEXTE_OPTIMIERT.md. Titel bereits veröffentlichter Videos nur mit Maurices Freigabe ändern.
+
+## Eine Fassung für alle Plattformen (20.12.2026, Maurice)
+- Keine eigenen (langen) TikTok-Fassungen mehr. Jede Folge geht mit derselben Datei auf YouTube, TikTok, Instagram und Facebook.
+- Beleg: F24 normale 40-s-Fassung auf TikTok 89.000 Aufrufe; lange TikTok-Fassungen F25 1.305 und F26 2.151 (je ~1 Tag). Die Regeln T1-T11 (17.12.) sind damit aufgehoben.
+
+- **Angepinnter Kommentar (20.12.2026, Maurice):** Auf sein Kommando setzt der Upload-Agent den angepinnten Kommentar selbst auf allen Plattformen. Text aus Folgen/NN/TEXTE_OPTIMIERT.md, Abschnitt „Angepinnter Kommentar“. TikTok kann im Web nur kommentieren, anpinnen geht dort nur in der App.
+
+## Uploadzeiten ab 21.12.2026 (Maurice, nach Aktivitätsanalyse 20.12.)
+- YouTube: Mo-Fr 13:00, Sa/So 10:00 (Heatmap: wochentags aktiv erst ab 13 Uhr, Wochenende ab 9 Uhr).
+- Instagram: 12:00. TikTok: Test läuft weiter (als Nächstes 09:00 und 19:00), dann festlegen. Facebook: unverändert.
+
+### YouTube zurück auf 10:00 (21.12.2026, Maurice)
+Nach dem ersten 13:00-Start (F28) will Maurice YouTube wieder um 10:00: "das lief deutlich besser". Gilt ab F29 (22.12.) für alle Folgen, täglich 10:00 (Nachtrag Maurice 23:38).
+
+## Verknüpfen, weiterschicken, speichern (25.12.2026, Maurice: Vorschläge umsetzen)
+- **YouTube „Ähnliches Video“:** Bei jedem neuen Short die stärkste thematisch passende Folge eintragen (Studio, Videodetails, rechts). Silvester-Folgen: F24 Silvester-Angst. Gesetzt in F33, F34, F35.
+- **Beschreibung:** Höchstens ein Aufruf. Bei Hilfe-Themen „Schick das jemandem, der/dessen …“ mit konkreter Person, die Zuschauerfrage kommt in den angepinnten Kommentar.
+- **Instagram:** Bei Plänen und Schritt-Listen ums Speichern bitten („Speicher dir das“).
+- **TikTok:** Uhrzeit-Test 09:00 ab F32 (F32 bis F35 so geplant, 24.12. geprüft). Text vor dem Planen fertig haben: Geplante TikToks lassen sich im Studio nicht bearbeiten, nur löschen.
+- **vidIQ-Erweiterung im Studio:** Knöpfe „Upgraden Sie jetzt“ öffnen ein Bezahlfenster, nicht anklicken.
+
+## Berichte und Partner-Stand (27.12.2026, Maurice)
+- Jeder Bericht enthält ab jetzt immer: Pros und Cons, motivierende Worte, was der Kanal besser macht als andere, positive Aussichten und den Stand bis zum Geldverdienen.
+- YouTube zählt für das Partnerprogramm nur aktive Shorts-Aufrufe (rund 58 % der angezeigten). Amtlicher Stand: Studio, Einnahmen. Stufe 1: 500 Abos + 3 Mio. in 90 Tagen. Werbegeld: 1.000 Abos + 10 Mio., für Bewerbungen ab 1.2.2027 20 Mio.
+
+## Partnerfirmen im Video (27.12.2026, Maurice)
+- Bezahlte Kooperationen direkt im Video sind jetzt gewollt („nur reine Firmen, die ich im Video einbauen kann“). Keine Affiliate-Links. Ersetzt für Kooperationen die Regel „kein Verkauf im Video“ vom 12.12.
+- Klar als Werbung kennzeichnen, keine erfundenen Produkttests. Media-Kit: /mnt/project-files/monetarisierung/media-kit/, Firmenliste + Mail: https://claude.ai/artifact/CYqBcUdJbnHjpRHd82reKT

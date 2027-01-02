@@ -1,6 +1,21 @@
 # Lehren aus den Zahlen
 Rohdaten: `messungen.csv`, `kanaele.csv`, `STATISTIK.md` (Kopie vom 16.12.; aktuell im Projektordner `analytics/`). Dashboard https://claude.ai/artifact/QfF8gpfX5sB27CBSVk1eLL, Cockpit https://claude.ai/artifact/AtSYfGYins9L2DvpRu8vpt.
 
+## Stand 26.12. 19:15: was bisher funktioniert (Auswertung F01-F33, für die Vorproduktion Januar)
+F33 Silvester-Plan nach 9 h: YouTube 217.375, TikTok 152.000 (nach 10 h, bestes TikTok), Instagram 5.655 (nach 7 h), +267 YT-Abos, +165 TT-Follower. Kanal YT 2.170 Abos.
+1. **Neuer Schnitt ab F23:** Median 92.131 YT-Aufrufe je Folge, F01-F22 Median 4.031. Länge Median 36 statt 49 s, am Ende noch 46-67 % dabei statt höchstens 32 %. (Der Kanal ist gleichzeitig gewachsen, nicht alles liegt am Schnitt.)
+2. **Weiterschicken macht den Durchbruch:** F33 hat auf allen drei Plattformen die höchste Quote aller Folgen (je 1.000 Aufrufe: YT 8,5, TT 15,7, IG 18,0; F24 YT 3,6). Bleiben-Quote liegt bei allen neuen Folgen bei 70-78 % und trennt Hits nicht von Flops; auf TikTok hält F33 sogar schlechter als F31.
+3. **Akutes Thema + Frist + Plan:** F24 + F33 (Silvester) = 41 % aller YT-Aufrufe seit F23. Hook nennt Zeitdruck und Folge für den Hund („In fünf Tagen knallt es. Wenn du erst an Silvester anfängst, ist es zu spät.“).
+4. **Verhalten bringt Abos:** je 1.000 YT-Aufrufe F26 2,0, F28 2,0, F30 1,9, F29 1,9; F24 1,1, F33 1,2. Also mischen: Anlass für Reichweite, Alltagsproblem für Abos.
+5. **Schwach:** nettes Thema ohne Problem (F32 Karton ~6.900 nach 33 h), dritter Gefahren-Countdown kurz nach dem zweiten (F30 37K nach F29 184K).
+6. **Neuauflage lohnt:** alte Folgen mit den meisten Abos je Aufruf im neuen Schnitt neu machen: F15 Alleinbleiben (156 Abos bei 8.744 Aufrufen), F14 Verziehen (40), F07 Leine (50), F08 Besuch anspringen (44).
+Grenzen: 11 neue Folgen, Weihnachten/Silvester als Sondereffekt; ab Januar fällt der Anlass weg.
+
+### Woran die alten Abo-Bringer verloren haben (YouTube-Kurven, 26.12., Deutung, kein Beweis)
+- F15 Alleinbleiben: „Schreib's in die Kommentare“ bei s 9, von 87 auf 69 % in 3 s.
+- F07 Leine: „Folgst du mir jetzt auch?“ bei s 37, von 58 auf 38 %. F08 Besuch: „folgst du mir eigentlich schon?“ + „denk dran“, von 54 auf 21 % am Ende. Beide zudem 42-45 s lang.
+- F30 und F31: Körper-/Stress-Erklärung um s 9-13 kostet rund 10-14 Punkte. Bei Neuauflagen und neuen Folgen spätestens bei s 10 der erste konkrete Tipp.
+
 ## Stand 17.12. 00:35 (Live-Abruf)
 YouTube 433 Abos, TikTok 71, IG 95, FB 4. Neues Dashboard „Nami: Analytics & Growth“ https://claude.ai/artifact/Ku4EBpRru55zKM7Z7hU8Gc mit Performance-Faktor (Aufrufe ÷ Plattform-Median), Status Winner/Solide/Underperformer, Cross-Platform-Radar, Agent Brain. Gesamtes Gedächtnis inkl. Video-Datenbank und Learning Log: `analytics_memory.md`, Rohdaten `growth/`. YT-Abos pro Video laut Studio: F15 140 (größte Abo-Quelle), F07 48, F08 41, F14 37. Neue Cover: Thumbnail-CTR F19 7,9 %, F21 5,4 %, F22 5,1 % (alte 0,8-2,8 %).
 

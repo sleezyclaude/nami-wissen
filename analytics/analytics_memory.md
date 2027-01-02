@@ -22,7 +22,10 @@ Spalten: Abos = neue Abos (YT) bzw. neue Follower (IG). Ø Sek. = durchschnittli
 
 | Folge | Titel | Format | Plattform | Datum | Aufrufe | Faktor | Status | Abos | Likes | Komm. | Shares | Saves | Ø Sek. | Watch h | bleiben % | CTR % | Stand |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-19 11:05 | Morgen: YT 664 Abos, 235K/48 h, F24 134,6K, F25 78,8K, F23 21K; F26 YT 1.877 in 59 Min.; TT F24 84K, F23 30K, F26 (07:00) 1.465/4 h, F25 1.235; TT 231 Follower | Claude in Chrome |
+| F01 | Kaugummi | Fakt | YouTube | 2026-11-29 | 1090 | 0,34 | Underperformer | 1 | 27 | 2 | 0 | – | 42 | 7.7 | 57.0 | 5.7 | 2026-12-20 23:10 | YT 980 Abos, F27 54K/13 h (85 %); TT F27 759/11 h, IG F27 2.303/11 h (schwach); IG 115 Follower. Aktivste Zeiten gelesen (s. Abschnitt 7) | Claude in Chrome |
+| 2026-12-20 16:30 | YT 929 Abos, 449K/28 T; F27 Betteln YT 22K/6 h (85 %); F26 nach Tag 1 Plateau 74K, F25 82K, F24 161,7K, F23 56,7K; TT F24 steht bei 89K, F27 (11:00, normale Fassung) 752/4 h; IG F26 7.514, F27 1.985/4 h; Next Moves neu (5) | Claude in Chrome |
+| 2026-12-20 01:50 | YT 857 Abos, 343K/48 h; F26 Knurren YT 69.747 in 15,7 h (83 %) = bester Start; F24 144K, F25 82K; TT F24 89K, F26 nur 2.151, F25 1.305; TT 243 Follower; IG 105 Follower, F26 5.833; Widget aktualisiert | Claude in Chrome |
+| 2026-12-19 11:05 | Morgen: YT 664 Abos, 235K/48 h, F24 134,6K, F25 78,8K, F23 21K; F26 YT 1.877 in 59 Min.; TT F24 84K, F23 30K, F26 (07:00) 1.465/4 h, F25 1.235; TT 231 Follower | Claude in Chrome |
 | 2026-12-18 20:55 | YT-Explosion: F24 112K, F25 62K in 10,8 h (79 %), 184K Aufrufe/48 h, Abos 629 (+189 seit 17.12. abends); TT F24 69K, F23 26K, F25 nur 1.023/8 h, TT-Follower 186; IG F24 17.586, F25 3.877 | Claude in Chrome |
 | 2026-12-18 14:10 | F24 viral: TT 53K (+64 Follower, 614 Saves, 347 Shares), YT 47.423 (+48 Abos, 77,9 %), IG 16.282; F23 TT von F24 mitgezogen 239→13K; YT 492 Abos; F25 Start YT 3.380/4 h, IG 1.975/2 h, TT 466/2 h | Claude in Chrome |
 | 2026-12-17 22:50 | Abend-Abruf: F24 TikTok 15K/952 Likes/99 Shares/197 Saves/+23 Follower (bestes TikTok aller Zeiten, 3. Welle ab ~16 Uhr), YT 5.509/73,9 %/+5, IG 7.976/72 Shares; F23 IG 24.802, TT 1.527. Follower YT 440, TT 92, IG 96 | Claude in Chrome |
@@ -172,9 +175,130 @@ Bisher fast alles um 18:00 (Median F13-F20: 680 Aufrufe). Jetzt wechselnde Zeite
 |---|---|---|---|---|---|
 | F24 | Do 17.12. | 09:00 | 24 h ≈ 40-45K (29 h: 53K) | 20,5 | ~60× |
 | F25 | Fr 18.12. | 12:00 | ~1.150 (23 h: 1.235) | | 1,7× |
-| F26 | Sa 19.12. | 07:00 | (4 h: 1.465) | | |
-| F27 | So 20.12. | 11:00 | | | |
-| F28 | Mo 21.12. | 13:00 | | | |
+| F26 | Sa 19.12. | 07:00 | ~2.100 (18 h: 2.151) | | ~3× |
+| F27 | So 20.12. | 11:00 | (11 h: 759) | | ~1,1× |
+| F28 | Mo 21.12. | 13:00 | (10 h: 1.107; 23.12.: 1.271) | 16,0 | ~1,9× (Stand 23.12.) |
+| F29 | Di 22.12. | 08:00 | (Stand 23.12. 21:20 siehe videos.csv) | | |
+| F30 | Mi 23.12. | 10:00 | 11 h: 4.572; 38 h: 5.046 | 18,9 | ~7× |
+| F31 | Do 24.12. | 10:00 | (14 h: 2.056) | 18,7 | ~3× (nach 14 h) |
 Zwischenstand F24 17.12. 15:40 (TikTok Studio): 1.596 Aufrufe, 165 Likes, 4 Komm., 7 Shares, 20 Saves, Ø 19,53 s (Rekord, alt F11 17,7), 33 % ganz gesehen (alt max 7,9 %), 85 % bei 0:01, 71 % bei 0:03, 38 % bei 0:20, 1 Follower, 99,6 % For You. Verlauf: Std. 1 ~430, Std. 2-5 ~120-170/h (Delle), Std. 6-7 ~330/h = 2. Welle. Bremse: Shares 0,4 %, Einstieg. 24-h-Wert am 18.12. 09:00 nachtragen.
 Update 22:50: F24 TikTok 15K, 952 Likes, 13 Komm., 99 Shares (0,66 %), 197 Saves, 23 neue Follower, Ø 18,4 s, 31 % ganz; nach der Delle kam ab Std. 7 eine 3. große Welle. Lehre: nicht nach 6 h urteilen; Saison-Problem-Lösung + Saves trägt. Ein Datenpunkt, Zeit allein nicht beweisbar.
 Danach weiter wechselnd. Auswertung: Aufrufe nach 24 h je Uhrzeit, Gewinner erst nach mind. 2 Folgen pro Zeitfenster benennen (Thema verzerrt einzelne Werte).
+
+## 7. Aktivste Zeiten (gelesen 20.12.2026, Ortszeit Berlin)
+- **YouTube** (Studio Zielgruppe, 28 Tage): Mo-Fr bis ~12 Uhr fast nichts, aktiv 13-22 Uhr, Spitze ~16-20 Uhr. Sa/So schon ab ~9 Uhr aktiv, Spitze 10-13 + 17-20 Uhr. Starts bestätigen: Wochenend-Folgen um 10:00 (F26 Sa, F27 So) je ~22K in 6 h; Wochentags-10:00 (F24 Do 5,5K/12 h, F25 Fr 7,6K/5 h) zäher. 98,9 % Nicht-Abonnenten, 70 % Handy, 15 % TV.
+- **TikTok** (Follower-Aktivität, 244 Follower, 99,6 % For You → wenig aussagekräftig): Do/Fr kleiner Morgen-Peak 7 Uhr, Anstieg ab 12, Plateau 14-21, Spitze 19-21 Uhr. Sa Spitze 12 Uhr, hoch bis 21 Uhr. Test-Ergebnisse 24 h: 09:00 F24 ~44K (Ausreißer/Thema), 12:00 F25 ~1,15K, 07:00 F26 ~2,1K, 11:00 F27 ~0,76K, alt 18:00 Median 680.
+- **Instagram**: keine Aktivitätsgrafik; empirisch 12:00 (F23 25K, F24 18,7K, F25 6,4K, F26 7,7K) ≫ 19:00 früher ~1,3K.
+- Empfehlung 20.12.: YT Mo-Fr 13:00, Sa/So 10:00; IG 12:00 bleibt; TikTok noch offen (Test 09:00 + 19:00 wiederholen), FB egal.
+
+### Update 2026-12-21 22:45
+- YT 1.084 Abos (+104, 1.000 geknackt), 164,5K Aufrufe/48 h. F28 Schnüffeln (erster 13:00-Start): 25,7K in 9,7 h, Ø 75 %, 713 Likes (F27 10:00-Start: 54K in 13 h). F24 zweite Welle zu Silvester: 199K (+52K/48 h).
+- TT 245 Follower; F28 1.107 in 9,7 h (13:00) = besser als F27 11:00 (779). F24 90K Stillstand. F29 auf TikTok für 08:00 geplant (nicht 09:00).
+- IG 116 Follower; F28 3.783 in 10,7 h, 24 Shares. F26 7.839, F27 2.550. FB je ~150-215.
+
+### Prognose 3 Monate YouTube (22.12. 16:10, Maurice gefragt)
+Basis: 28 T 611,6K Aufrufe, +1.105 Abos (1,8/1.000), 48 h 149,5K, gesamt 1.156. F29 15,3K/6 h, 86 %.
+Konservativ ~3 Mio. Aufrufe bis 22.03., ~3.500 Abos · Basis ~5 Mio., ~7.500 Abos (Ende Jan ~3.500, Ende Feb ~5.500) · Optimistisch ~9 Mio., ~15.000 Abos.
+Stufe 1 (3 Mio./90 T, Start ~0,65 Mio.): optimistisch ~Mitte Jan, Basis ~Anfang Feb, konservativ ~Ende Feb (KORRIGIERT, erst falsch "alle Jan"); voll-YPP (20 Mio./90 T ab 01.02.) in keinem.
+
+### Update 2026-12-22 22:15
+- YT 1.292 Abos (+208 in 24 h, Rekord), 185K/48 h. F29 Weihnachtsbaum (10:00): 69K in 12,2 h, Ø 86 %, 1.283 Likes = bester Start seit F24. F28 (13:00) holte an Tag 2 nach: 51K. F24 211K.
+- 10:00 vs 13:00: F29 69K/12 h vs F28 27,6K/12 h, aber Thema F29 stärker → Hinweis, kein Beweis.
+- TT 247, F29 851/14 h (08:00) < F28 1.224 (13:00). IG F29 3.657/10 h, F28 4.995. FB unter 220.
+- Prognosen F30-F33 angehoben (prognosen.json erwartung).
+
+### Update 2026-12-23 20:55
+- YT 1.621 Abos (+329 in 22 h, neuer Rekord), 337K/48 h. F29 164K nach 34 h (Ø 86 %) = 2. Hit nach F24. F30 Gänsebraten 30,6K/10,8 h, Ø 78 % (unter F29 69K/12 h, Erwartung 50-90K/24 h wackelt; F28 hat an Tag 2 verdoppelt).
+- TT 262 (+15); F30 4.534/~11 h um 10:00 = bester TT-Start seit F24. TT-Zeittest: 10-13 Uhr > 8 Uhr.
+- IG 125 (+9); F29 5.850, F30 2.131/9 h. FB F30 0 nach <2 h.
+
+### Update 2026-12-23 21:20 (Komplettabgleich)
+- Alle Detailwerte aller 110 Einträge gelesen: YT 29, TT 29, IG 29, FB 23 (F03 auf Facebook vom 17.12. fehlte und ist ergänzt). Neu: verlauf.csv, tageswerte.csv, bindung.csv, follower_verlauf.csv, tagesanalyse.json; Ablauf in growth/sync/ANLEITUNG.md.
+- YT F29 165.279 (+96.300 seit 22.12.), F24 247.518 (+36.805), F23 76.231. TT F30 4.572 in 11 h. YT 1.625 Abos.
+- Mittige „Schreib's mir“-Aufrufe: F15, F17, F18, F20 verlieren dort 27-43 Punkte auf YT. Endwert YT: F23-F28 51-66 %, davor höchstens 32 %.
+- F34 (8) und F35 (7) bewertet.
+
+### Update 2026-12-24 23:50 (Komplettabgleich)
+- 30 Folgen, 114 Zeilen, 1.377.088 Aufrufe. YT 1.785 Abos (+160), TT 283 (+21), IG 131 (+6), FB 4.
+- YT F31 52.265 in 13,8 h (Heiligabend, Prognose 30-60K/24 h), F24 282.965 (+35.447), F29 179.638 (nur noch +14.359), F30 35.697 unter Erwartung 50-90K. 23.12.: 186.383 Aufrufe, +294 Abos (Rekord).
+- TT F31 (10:00): 2.056 in 13,8 h, aber Bestwerte: 73 % nach 3 s, 38,6 % ganz gesehen, 16,6 % Likes. IG-Starts fallend: F28/F29 ~3,7K, F30 2,1K, F31 1,7K.
+- FB F31 lief um 10:01 statt 19:00. TikTok meldete für F30 0 neue Follower und Reichweite 1 = Fehlwerte, nicht übernommen (gestern 17).
+- NEU: IG „Neue Follower“ je Tag steht in Meta Ergebnisse (ab 03.12. nachgetragen).
+
+### Update 2026-12-25 20:55 (Komplettabgleich)
+- 31 Folgen, 118 Zeilen, 1.429.175 Aufrufe. YT 1.836 Abos (+51), TT 295 (+12), IG 134 (+3), FB 4 (nicht neu gelesen).
+- YT F32 Karton nur 3.853 in 10,9 h (Prognose 25-50K/24 h), Bleiben 73,2 % und Ø 76 % aber normal. Ganzer Kanal am 1. Feiertag ruhig: +45.691 in 21 h, F24 +11.707 (davor +35.447). 24.12.: 125.500 Aufrufe, +138 Abos. F31 62.557 nach 35 h.
+- TT F32 (09:00): 2.794 in 11,9 h, 69 % nach 3 s, 13 Follower. F31 22 Follower bei 2.169 Aufrufen (10 je 1.000). IG F32 1.744 in 8,9 h.
+- Seit 25.12. 00 Uhr: F33-F35 auf YT mit F24 verknüpft + Weiterschick-Satz. Wirkung ab 27.12. prüfen. F33-Erwartung gesenkt auf 40-100K/24 h.
+- F01-Instagram fehlte in der Meta-Liste (28-Tage-Fenster), Wert vom 24.12. bleibt. TikTok-Kurven nur für F23/F24/F27-F32 neu gelesen und übernommen, ältere vom 24.12.; YT-Kurven F22-F31 neu.
+
+### Update 2026-12-26 21:20 (Komplettabgleich)
+- 32 Folgen (F09 fehlt), 122 Zeilen, 1.964.171 Aufrufe (+534.996, davon F33 485.983). YT 2.296 Abos (+460), TT 437 (+142), IG 142 (+8), FB 4 (nicht neu gelesen).
+- F33 Silvester-Plan = größtes Video: YT 307.660 in 11,3 h (F24 307.048), Shares 0,80 %, +388 Abos. TT 171.799 in 12,5 h, Shares 1,52 %, 182 Follower. IG 6.483. Bindung normal (70,5 % bleiben), das Weiterschicken macht den Unterschied.
+- F32 Karton bleibt schwach: YT 7.225 nach 35 h. 25.12.: 51.509 YT-Aufrufe, +73 Abos. Verknüpfung F33 zu F24 noch ohne klare Wirkung, am 27.12. erneut prüfen.
+- F35 seit 21:14 = Braunes Rauschen (vorher Ohrenschützer). F34 und F35 waren auf YT/TT geplant (gegen 21 Uhr), F36 nirgends, Instagram F34-F36 offen. Prognosen F34/F35 angehoben, F36 ergänzt.
+- YT-Tageswert 22.12. von YouTube leicht korrigiert (160.124 auf 159.445).
+
+### Nachtstand 2026-12-27 00:30 + Partner-Stand (Maurice: ab jetzt in jedem Bericht)
+- YT 2.415 Abos, F33 394.764 nach 14,5 h (Ø 75 %, 8.468 Likes), 48 h 496.479; 26.12. gerechnet ~445K = bester Tag. TT 451, F33 189.036. IG 149, F33 8.687. F34-F42 auf YT + TT bis 4.1. geplant (F35 = Braunes Rauschen).
+- KORREKTUR: Für YPP zählen nur aktive Aufrufe (engaged/qualified), ~57-58 % der Aufrufe. Studio „Einnahmen“ (Stand 21.12.): 345.328 von 3 Mio.; eigene Summe jetzt ~888.000. Studio-Inhaltsliste zeigt beide Werte je Short. Frühere Schätzungen mit rohen Aufrufen waren zu optimistisch.
+- Stufe 1 (500 Abos, 3 Uploads/90 T, 3 Mio. aktive Shorts-Aufrufe/90 T) bei Tempo 18.-26.12. (158K/Tag) ~19.1., 118K/Tag ~26.1., 60K/Tag ~Ende Feb. Stufe 2: 1.000 Abos + 10 Mio. (Bewerbung bis 31.1.), ab 1.2.2027 20 Mio.; Shorts-Geld nur bei laufend 10 Mio./90 T. Aktuell ~92K aktive/Tag, nötig für 20 Mio. 222K/Tag.
+- 2-Faktor-Anmeldung fehlt noch. YT-Regel: eigene Figur + eigene Geschichte mit KI erlaubt, Schablonen/Massenware und wiederholte leidende Tiere nicht. Beispiel Verdienst: 9 Mio. aktive Aufrufe = ca. 2.600 $ (ein Reddit-Creator, Cartoon Brew).
+- F34-F42 laut Upload-Thread auf allen vier Plattformen geplant (auch IG). Feste Zeiten ab F34: TT 9:00, YT + IG 10:00, FB 19:00. TikTok-Zeittest beendet (Maurice). Keine Upload-Erinnerungen für diese Folgen mehr geben.
+
+### Update 2026-12-27 20:55 (Komplettabgleich)
+- 33 Folgen (F09 fehlt), 126 Zeilen, 2.354.068 Aufrufe (+389.897, davon F33 262.703, F34 85.301). YT 2.690 Abos (+394), TT 501 (+64), IG 155 (+13), FB 4 (nicht neu gelesen).
+- 26.12. = Rekordtag YT: 473.193 Aufrufe, +586 Abos. 27.12. bis 20:55 gerechnet ~164K. YT-Tageswert 23.12. von YouTube korrigiert (186.383 auf 185.517).
+- F34 „Was wäre wenn“: YT 80.824 in 10,9 h (zweitstärkster Start), Ø 38 von 48 s, 71,8 % bleiben, aber nur 0,10 % Shares. Der Schub kam erst nachmittags (14:08: 8.785). TT nur 930 in 12 h, IG 3.460 in 11 h.
+- WIDERLEGT: F33 zieht F24 mit. F24 nur +3.432 in 24 h (davor +12.376).
+- YPP: 997.930 aktive Aufrufe (56,4 % aller, eigene Summe), Studio 434.993 (Stand 22.12.). Zieltage unverändert gerechnet: 3 Mio. vorsichtig 16.2., realistisch 24.1., optimistisch 16.1.; 10 Mio. realistisch Anfang Mai; 20 Mio. realistisch Ende August 2027.
+- TikTok ganz_gesehen für neue Folgen nur mit dem vollen Satz an type_requests (inkl. video_traffic_source_percent_realtime), sonst 0. Prognosen F37-F42 ergänzt.
+
+### Update 2026-12-28 20:53 (Komplettabgleich)
+- 35 Folgen (F09 fehlt, neu F35 und F44), 134 Zeilen, 2.642.694 Aufrufe (+288.626). YT 2.021.045 (+251.632, erstmals über 2 Mio.). YT 2.977 Abos (+287), TT 522 (+21), IG 167 (+12), FB 4 (nicht neu gelesen).
+- F35 Braunes Rauschen: YT 93.033 in 10,9 h (zweitstärkster Start), 74,7 % bleiben, IG 9.268, TT 1.155.
+- F44 Katze: YT 8.238 in knapp 3 h, 3,07 % geteilt (höchster Anteil, noch früh), IG 4.640. Start abends 18 Uhr, zweites Video am Tag.
+- F34 bei 162.719 (35 h), Shares nur 0,08 %. F33-Welle ebbt ab: YT +48.982 (gestern +178.274), TT +18.937.
+- Tageswerte 27.12.: YT 234.189 Aufrufe, +320 Abos; TT 81.152. YT korrigierte den 24.12. von 125.500 auf 125.137. 28.12. bis 20:53 gerechnet ~182K.
+- YPP: 1.133.467 aktive Aufrufe (56,1 % aller, eigene Summe). 3 Mio. vorsichtig 14.2., realistisch 23.1., optimistisch 16.1.; 10 Mio. realistisch 5.5.; 20 Mio. realistisch 27.8.2027.
+- F01-Instagram nicht mehr in der 28-Tage-Liste von Meta, alter Wert bleibt stehen. F43 läuft 29.12., F36 jetzt 5.1.
+
+### Update 2026-12-30 00:18 (Komplettabgleich für den 29.12.)
+- 37 Folgen (neu F43, F45), 142 Zeilen, 3.535.889 Aufrufe (+893.195 seit 28.12. 20:53). YT 2.682.091, TT 630.786, IG 214.851, FB 8.161. YT 4.397 Abos, TT 961, IG 193.
+- 29.12. 0-24 Uhr: ca. 828K Aufrufe (YT 605K, TT 196K, IG 26K), YT +1.368 Abos, TT +432, IG +17 (jeweils gegen 28.12. 23:46). Bester Tag bisher.
+- F44 Katze: YT 337.760 in 30 h, +1.166 Abos, 2,89 % geteilt; TT 185.139 (Welle 9-14 Uhr am Folgetag), IG 21.712.
+- F45 Hund und Katze: YT 121.619 in 6,3 h, 0,10 % geteilt, TT 364. F43 Alkohol: YT 79.856 in 14,3 h, 0,22 % geteilt, TT 1.676.
+- YPP: 1.504.451 aktive Aufrufe (eigene Summe, 50 %). 3 Mio. vorsichtig 7.2., realistisch 13.1., optimistisch 8.1.; 20 Mio. realistisch Ende Juni 2027 (Median der letzten 10 Tage 172K/Tag, +20 %/Monat).
+- Tageswerte 28.12. (9 bis 9 Uhr): YT 319.244, +469 Abos; TT 21.108; IG 27.052; FB 590.
+
+### Update 2026-12-30 23:50 (Komplettabgleich für den 30.12.)
+- 39 Folgen (neu F37, F48), 150 Zeilen, 4.222.414 Aufrufe (+686.525 seit 0:18 Uhr). YT 3.244.284, TT 733.338, IG 236.264, FB 8.528. YT 5.268 Abos, TT 1.208, IG 209.
+- 30.12. 0-24 Uhr: ca. 693K Aufrufe (YT 568K, TT 103K, IG 21K), YT +871, TT +247, IG +16 (seit 0:18 Uhr).
+- F37 Silvesternacht: YT 247.865 in knapp 14 h, 0,63 % geteilt, 64,0 % bleiben. F48 Kaninchen: YT 28.675 in knapp 6 h, 1,47 % geteilt, 3,29 % Likes. F44 gesamt 700.178.
+- YPP: 1.801.791 aktive Aufrufe (eigene Summe, 60 %). 3 Mio. vorsichtig 29.1., realistisch 12.1., optimistisch 7.1. Studio 635.717 (Stand 25.12.).
+- Die 2-Faktor-Anmeldung steht in Studio nicht mehr unter den Voraussetzungen (30.12.).
+- Tageswerte 29.12.: YT 568.507, +1.235 Abos; TT 258.361, +430; IG 21.634, +20; FB 447.
+
+### Update 2027-01-01 02:05 (Komplettabgleich für den 31.12.)
+- 41 Folgen (neu F38, F46), 158 Zeilen, 4.763.112 Aufrufe (+540.698 seit 30.12. 23:50). YT 3.689.945, TT 812.454, IG 251.635, FB 9.078. YT 5.893 Abos, TT 1.420, IG 220.
+- 31.12. 0-24 Uhr (geschätzt): ca. 475K Aufrufe (YT 385K, TT 75K, IG 15K), ca. +740 Abos. Gemessen +848 in 26 h.
+- F46 Katzenbauch: YT 111.668 in 8 h, 0,41 % geteilt, 72,1 % bleiben. F38 Besuch: YT 77.225 in 16 h, 0,13 % geteilt, 76,0 % bleiben. F44 gesamt 839.549.
+- YPP: 2.050.767 aktive Aufrufe (eigene Summe, 68 %). 3 Mio. vorsichtig 25.1., realistisch 10.1., optimistisch 7.1. Studio 908.602 (Stand 26.12.).
+- Tageswerte 30.12.: YT 589.638, +864 Abos; TT 132.641, +254; IG 23.217, +19; FB 357.
+- Schon benutzter Vergleich: Metricool rund 16 s je Short (über shortimize.com). Motivation: fünf Wochen seit dem ersten Video.
+
+### Update 2027-01-02 00:05 (Komplettabgleich für den 1.1.)
+- 43 Folgen (neu F39, F49), 166 Zeilen, 5.208.046 Aufrufe (+444.934 seit 1.1. 2:05). YT 4.118.466, TT 819.091, IG 260.987, FB 9.502. YT 6.370 Abos, TT 1.425, IG 222.
+- 1.1. 0-24 Uhr (geschätzt): ca. 504K Aufrufe (YT 486K, TT 7K, IG 10K), ca. +540 Abos. Gemessen +484 in 22 h.
+- F46 Katzenbauch gesamt 349.988 (YT 343.870 in 30 h, 0,42 % geteilt, 73,6 % bleiben, +469 Abos). F39: YT 106.788 in 14 h, 0,15 % geteilt. F49: YT 7.465 in 6 h. TikTok-Welle von F44 vorbei.
+- YPP: 2.292.905 aktive Aufrufe (eigene Summe, 76 %). 3 Mio. vorsichtig 20.1., realistisch 9.1., optimistisch 6.1. Studio 1 Mio. (Stand 27.12.).
+- Tageswerte 31.12.: YT 427.306, +599 Abos; IG 11.525, +8; FB 498. TikTok 31.12. fehlte noch.
+- Schon benutzter Vergleich: 1of10, übliche Aufrufe je Short 1.500 bei 10K Abos (eigener Median 11.900). Motivation: was nach Silvester bleibt, 5 Mio.
+
+### Update 2027-01-02 21:00 (Abend-Check)
+- 45 Folgen (neu F40, F47), 174 Zeilen, 5.465.539 Aufrufe (+257.493 seit 0:05). YT 4.366.778, TT 821.939, IG 267.051, FB 9.771. YT 6.623 Abos (+253), TT 1.426, IG 227.
+- F40: YT 174.991 in 11 h, 76,8 % bleiben, 0,10 % geteilt, +165 Abos. F47: YT 22.901 in knapp 3 h, 68,6 % bleiben. F46 nur noch +19.030.
+- Heute YT: 0,13 % geteilt, 1,67 % Likes. Eigener Schnitt 0,64 % / 1,97 %.
+- YPP: 2.428.399 aktive Aufrufe (eigene Summe, 81 %). 3 Mio. vorsichtig 18.1., realistisch 9.1., offiziell etwa 5 Tage später. Studio 1,2 Mio. (Stand 28.12.).
+- Tageswerte 1.1.: YT 389.668, +447; TT 10.024, +10; IG 8.701, +1; FB 428. TikTok 31.12. nachgetragen: 87.880, +198.
+- Schon benutzt: vidIQ-Studie (20,9 % der Shorts neuer Kanäle über 10.000 in 30 Tagen; eigene 24 von 24). Motivation: 15 von 24 über 100.000, normales Hundeproblem zieht. Tipp: Themen ab 6.1. aussuchen.

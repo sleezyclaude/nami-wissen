@@ -1,6 +1,54 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 02.01.2027 · Langvideos 16:9: Kurzfilm-Aufbau mit durchgehender Storyline, flüssige Übergänge (Pfeiler-Wischer, Motion Blur, Schwenks), 70 % Motion Graphics mit Nami, harter Schnitt nur auf Pointen · Maurice · regeln/05_bild-animation-kamera.md
+- 02.01.2027 · Dashboard-Abgleich abends: F40 (178.760) und F47 (25.114) ergänzt, 5,47 Mio. Aufrufe insgesamt, TikTok-Tageswerte 31.12. nachgetragen · Daten · analytics/growth
+- 02.01.2027 · Dashboard-Abgleich für den 1.1.: F39 und F49 ergänzt, über 5 Mio. Aufrufe insgesamt, Katzenbauch (F46) bei 350K · Daten · analytics/growth
+- 01.01.2027 · Earshot installiert und an F49 erprobt, Geräusche nach echten Aufnahmen statt synthetisch, Standard ab der nächsten Folge, Geräusche nie lauter als bisher, nur begleitend · Maurice · regeln/07, code/earshot_sfx.py
+- 01.01.2027 · Dashboard-Abgleich für den 31.12.: F38 und F46 ergänzt, 4,76 Mio. Aufrufe insgesamt, Katzenbauch (F46) ohne Silvester-Thema über 100.000 · Daten · analytics/growth
+- 30.12.2026 · Dashboard-Abgleich: F37 und F48 ergänzt, über 4 Mio. Aufrufe insgesamt, YouTube über 5.000 Abos · Daten · analytics/growth
+- 30.12.2026 · F49 „Hund allein? Renn ihm nicht hinterher!“ gebaut (Thema von Claude gewählt, für 1.1., 18 Uhr), Texte und Cover-Log, von Maurice freigegeben · Maurice-Auftrag/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/49-hund-allein, regeln/09
+- 29.12.2026 · Dashboard-Abgleich: F43 und F45 ergänzt, F44 (Katze) mit 545K Aufrufen auf allen Plattformen Durchbruch · Daten · analytics/growth
+- 29.12.2026 · „Ich sag ja nur“ ist fester Schlusssatz jeder Folge (fehlte in F48, Fassung 2 ergänzt) · Maurice · regeln/02
+- 29.12.2026 · F48 „Kleintiere an Silvester“ gebaut (Wunsch aus den Kommentaren), Texte und Cover-Log, freigegeben für 30.12., 18 Uhr · Maurice-Auftrag/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/48-kleintiere-silvester, regeln/09
+- 28.12.2026 · Tagesbericht: Key Facts zuerst (Aufrufe gesamt, neue Folge, Abos 0-24 Uhr, Teilen- und Like-Rate mit Bewertung), täglich andere motivierende Worte · Maurice · analytics/growth/sync/ANLEITUNG.md
+- 28.12.2026 · F45 bis F47 Fassung 2 nach Maurices Kritik (Blitz, Hände, Arm, Tasse, Katze lief rückwärts), Regeln für Laufen und Hände ergänzt · Maurice · regeln/05, regeln/09, folgen/FOLGEN_LOG.md
+- 28.12.2026 · Katzen-Folgen am Abend gewünscht („mega gut“ angekommen), immer von Nami erklärt; F45 bis F47 gebaut, warten auf Abnahme, nicht eingeplant · Maurice/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/45 bis 47, regeln/09
+- 28.12.2026 · F44 ist online (ca. 18 Uhr, alle vier Plattformen), Links im Log · Maurice · folgen/FOLGEN_LOG.md
+- 28.12.2026 · F44 „Katze an Silvester“ gebaut (doch eine Katzen-Folge), Cover gewählt, Regel für Hände, nicht gepostet · Maurice · folgen/FOLGEN_LOG.md, content-intelligence/folgen/44-katze-silvester, regeln/05, regeln/09
+- 28.12.2026 · F43 läuft Di 29.12. statt F36 Streusalz, F36 rückt hinter den 4.1. · Maurice · folgen/FOLGEN_LOG.md
+- 28.12.2026 · F43 „Kein Alkohol für Hunde“ gebaut (Idee am 27.12. angenommen), Texte und Cover-Log, nicht eingeplant; Übergang „zoomin“ zeigt Doppelfiguren, nicht mehr benutzen · Maurice-Auftrag/Claude · folgen/FOLGEN_LOG.md, content-intelligence/folgen/43-kein-alkohol, regeln/05, regeln/09
+- 26.12.2026 · Cover: keine roten Kreise als Dauerlösung, jede Folge eigene Bildidee; F37 bis F42 neu gebaut, Cover abgenommen („top“) · Maurice · regeln/09
+- 26.12.2026 · „Braunes Rauschen“ ist jetzt F35 (Mo 28.12.), Ohrenschützer-Folge ersetzt (nicht hochladen, nichts gelöscht), Nummer 43 wieder frei · Maurice · folgen/FOLGEN_LOG.md, regeln/09, content-intelligence/folgen
+- 26.12.2026 · Neue Cover für F37 bis F42 nach Muster F33 (riesiges Gesicht, ein Gegenstand im roten Ring), bisherige Hauptcover sind die Alternativen · Maurice („soll wieder zum clicken verleiten so wie folge 33“) · regeln/09
+- 26.12.2026 · Braunes Rauschen gebaut (Ersatzthema für die Ohrenschützer-Folge am 28.12.), wartet auf Abnahme · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/35-braunes-rauschen, regeln/09
+- 26.12.2026 · Größe Nami zu Mensch fest (0,55 × Körperhöhe), nie dritter Arm, nie auf der Stelle laufen; F37 bis F42 Fassung 2 · Maurice · regeln/05, folgen/FOLGEN_LOG.md
+- 26.12.2026 · F37 bis F42 für Maurices Urlaub gebaut (Themen, Skripte und je eine Aufnahme freigegeben), Texte und Cover-Log, warten auf Abnahme · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/37 bis 42, regeln/09
+- 26.12.2026 · Neuauflagen alter guter Folgen nach dem Muster der besten Folgen; Themenplan F37-F42 vorgeschlagen; Absprungstellen F07/F08/F15 · Maurice/Daten · regeln/01, analytics/LEHREN.md
+- 26.12.2026 · Kommentare dürfen auch lustig sein, aber nicht cringe · Maurice · regeln/12_kommentare.md
+- 26.12.2026 · Kommentar-Agent: YouTube + TikTok, etwa 2/3 der ernsthaften Kommentare, kurz und menschlich, ohne Einzelfreigabe · Maurice · regeln/12_kommentare.md, technik/kommentar_skript.js
+- 25.12.2026 · F33 bis F35 auf YouTube mit F24 verknüpft und mit Weiterschick-Satz; Regeln: Einstieg wie F31, konkreter Grund zum Weiterschicken, Speichern-Bitte, „Ähnliches Video“ · Maurice/Daten · regeln/02, regeln/10, content-intelligence/folgen/33 bis 35
+- 23.12.2026 · F36 Streusalz gebaut (Skript freigegeben: „starte auch damit“), Texte und Cover-Log · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/36-streusalz/, regeln/09
+- 23.12.2026 · F36 „Namis Traum“ verworfen, neues Thema Streusalz an Pfoten; erst nur das Skript, Bau nach Freigabe · Maurice · folgen/FOLGEN_LOG.md
+- 23.12.2026 · Dashboard täglich lückenlos abgleichen (YouTube, TikTok, Instagram, Facebook), nie Werte überschreiben, mit Tagesanalyse und Absprungpunkten · Maurice · analytics/growth/sync/ANLEITUNG.md
+- 22.12.2026 · Ton darf nie haken: Stimme an der leisesten Stelle schneiden, Pflichtmessung; F35 Fassung 3 · Maurice · regeln/03, folgen/FOLGEN_LOG.md
+- 22.12.2026 · Cover: Hintergrund immer die Umgebung der Folge statt Farbfläche, Requisiten in passender Größe; F35-Cover neu · Maurice · regeln/09
+- 22.12.2026 · F35 Ohrenschützer an Silvester gebaut (Problem-Lösung, Vorschlag Mo 28.12.), Texte und Cover-Log · Maurice-Auftrag · folgen/FOLGEN_LOG.md, content-intelligence/folgen/35-ohrenschuetzer/, regeln/09
+- 22.12.2026 · F32 Karton, F33 und F34 optimierte Texte (TEXTE_OPTIMIERT.md), F34 Release So 27.12. von Maurice freigegeben · Maurice/Claude · content-intelligence/folgen/
+- 22.12.2026 · Neue Seitenansicht von Nami (stehen, laufen, rennen, liegen) als Standard für alle neuen Folgen; Loop-Schluss braucht einen echten Übergang, kein abgebrochener Satz; F34 Fassung 3 · Maurice · regeln/00, regeln/02, regeln/04, folgen/FOLGEN_LOG.md
+- 22.12.2026 · ElevenLabs sparsam: vor weiteren Erzeugungen erst fragen (F34: „nicht mit ElevenLabs, das kostet massiv Tokens“) · Maurice · regeln/03
+- 22.12.2026 · F34-Feedback: Anfang nie flüstern, keine doppelte Zahl bei Zeitsprüngen (24 Stunden statt 1 Tag), keine lebensfremden Tipps (zwei Leinen), Anschlussfehler selbst prüfen; F34 Fassung 2 gebaut · Maurice · regeln/02, regeln/03, regeln/08, folgen/FOLGEN_LOG.md
+- 22.12.2026 · „Was wäre wenn“ soll wirklich dramatisch sein: kurze Gefühlssätze („Kein Essen. Ich habe Hunger.“), eigene Renn-Szene, aufwendigste Animation; F34 als Video gebaut · Maurice · quellen/storytelling/was_waere_wenn_format.md, folgen/FOLGEN_LOG.md
+- 22.12.2026 · „Was wäre wenn“ Folge 1 = Hund läuft an Silvester weg (Stunde/Tag/Woche); Nami erzählt spannend statt zu erklären; Musik-Messung der Vorbilder · Maurice/Daten · quellen/storytelling/was_waere_wenn_format.md
+- 22.12.2026 · Neues Format „Was wäre wenn“ recherchiert (838 TikToks, 115 Skripte), Umsetzung noch offen · Maurice-Auftrag/Daten · quellen/storytelling/was_waere_wenn_format.md
+- 20.12.2026 · Uploadzeiten: YouTube Mo-Fr 13:00, Sa/So 10:00; IG 12:00; TikTok-Test weiter (9/19 Uhr) · Maurice nach Aktivitätsanalyse · regeln/10_posting-plattformen-monetarisierung.md
+- 20.12.2026 · Tierarzt nicht in jeder Folge erwähnen, nur wenn nötig und konkret; F33-Satz geändert, F32-Karton neu gezeichnet · Maurice · regeln/02
+- 20.12.2026 · Angepinnter Kommentar: Upload-Agent setzt ihn auf Kommando selbst auf allen Plattformen (TikTok anpinnen nur in der App) · Maurice · regeln/10
+- 20.12.2026 · F32 Knopfzellen verworfen, neue F32 Karton + F33 Silvester-Plan gebaut; ab F33 Silvester-Look statt Weihnachtsdeko; Hooks müssen Problem-Löser/Tipp sein · Maurice · regeln/01, regeln/02, folgen/FOLGEN_LOG.md
+- 20.12.2026 · Keine Quellen-Einblendung im Video (ab F29, F29-F32 nachgebessert); beim Erklären Nami mittig + ganz im Bild statt unten in der Ecke (F31 nachgebessert) · Maurice · regeln/02, regeln/06, regeln/00
+- 20.12.2026 · Keine eigenen TikTok-Fassungen mehr, eine Datei für alle Plattformen (lange Fassungen F25/F26 floppten, F24 normal viral) · Maurice · regeln/10_posting-plattformen-monetarisierung.md
+- 19.12.2026 · F31 Weihnachtsbesuch + F32 Gefahren unterm Baum gebaut (letzte Weihnachtsfolgen, Release 24./25.12.) · Maurice-Auftrag · folgen/FOLGEN_LOG.md
+- 19.12.2026 · Saison-Kalender: Release ab 28.12. Neujahr statt Weihnachten (Thema + Look + Musik); F31/F32 beauftragt · Maurice · regeln/01_kanal-zielgruppe-themen.md
 - 19.12.2026 · F29 v2: Lametta auf Platz 1 (Maurice). F30 Gänsebraten gebaut (Thema von Maurice aus 3 Vorschlägen gewählt) · Maurice · folgen/FOLGEN_LOG.md
 - 18.12.2026 · F29 Weihnachtsbaum gebaut nach Erfolgsrezept F24/F25 (saisonales Problem-Lösung, Countdown 3-2-1, Upgrade-Stil, Weihnachtslook, Partner-Pointe); keine eigene TikTok-Fassung, weil F24-Hauptdatei auf TikTok 69K holte, F25-TT-Fassung nur ~1K · Maurice-Auftrag/Daten · folgen/FOLGEN_LOG.md
 - 17.12.2026 · Neue Cover F24-F28 nach Cover-Master v2, ohne Logo-Blume unten links; alte Clickbait-Cover gesichert · Maurice · regeln/09_cover-thumbnails.md
@@ -10,4 +58,10 @@ Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) 
 - 17.12.2026 · Multi-Channel Analytics & Growth System: neues Dashboard, analytics_memory.md (Video-DB + Learning Log), Faktor = Aufrufe ÷ Plattform-Median, Status-Schwellen 1,5/0,7 · Maurice · analytics/
 - 16.12.2026 · Projektordner aufgeräumt (4,4 → 3,1 GB): 3D nach archiv/3d-projekt-b, alte Pipeline nach archiv/alte-pipeline, alte Fassungen F10-F22 gelöscht, F21/F22 Hauptvideo = gepostete Fassung · Maurice OK · –
 - 16.12.2026 · Repo angelegt aus Projekt-Gedächtnis (27 Notizen), Studio-Checkliste v1.2 + Upgrade-Standard, Storytelling-/Pausen-Standard, Thumbnail-Stil, IG-Audit, Statistik · Claude · alle
+<<<<<<< HEAD
 - 19.12.2026: technik/pipeline-2d.md: 16:9-Test (breite Bühne, Zeiten).
+=======
+- 2026-12-21: YouTube-Uploadzeit wieder 10:00 ab F29 (Maurice)
+- 2026-12-27: Berichte immer mit Pros/Cons, Motivation, Vergleich, Ausblick und Partner-Stand (Maurice); Zählweise Partnerprogramm korrigiert
+- 2026-12-27: Kooperationen im Video erlaubt, keine Affiliate-Links (Maurice); Media-Kit und Firmenliste erstellt
+>>>>>>> origin/main
