@@ -1,6 +1,7 @@
 # Änderungen am Wissen
 Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) · Datei.
 
+- 02.01.2027 · Langvideos 16:9: Kurzfilm-Aufbau mit durchgehender Storyline, flüssige Übergänge (Pfeiler-Wischer, Motion Blur, Schwenks), 70 % Motion Graphics mit Nami, harter Schnitt nur auf Pointen · Maurice · regeln/05_bild-animation-kamera.md
 - 02.01.2027 · Dashboard-Abgleich abends: F40 (178.760) und F47 (25.114) ergänzt, 5,47 Mio. Aufrufe insgesamt, TikTok-Tageswerte 31.12. nachgetragen · Daten · analytics/growth
 - 02.01.2027 · Dashboard-Abgleich für den 1.1.: F39 und F49 ergänzt, über 5 Mio. Aufrufe insgesamt, Katzenbauch (F46) bei 350K · Daten · analytics/growth
 - 01.01.2027 · Earshot installiert und an F49 erprobt, Geräusche nach echten Aufnahmen statt synthetisch, Standard ab der nächsten Folge, Geräusche nie lauter als bisher, nur begleitend · Maurice · regeln/07, code/earshot_sfx.py
@@ -57,6 +58,7 @@ Eine Zeile pro neuer Regel/Entscheidung: Datum · was · Quelle (Maurice/Daten) 
 - 17.12.2026 · Multi-Channel Analytics & Growth System: neues Dashboard, analytics_memory.md (Video-DB + Learning Log), Faktor = Aufrufe ÷ Plattform-Median, Status-Schwellen 1,5/0,7 · Maurice · analytics/
 - 16.12.2026 · Projektordner aufgeräumt (4,4 → 3,1 GB): 3D nach archiv/3d-projekt-b, alte Pipeline nach archiv/alte-pipeline, alte Fassungen F10-F22 gelöscht, F21/F22 Hauptvideo = gepostete Fassung · Maurice OK · –
 - 16.12.2026 · Repo angelegt aus Projekt-Gedächtnis (27 Notizen), Studio-Checkliste v1.2 + Upgrade-Standard, Storytelling-/Pausen-Standard, Thumbnail-Stil, IG-Audit, Statistik · Claude · alle
+- 19.12.2026: technik/pipeline-2d.md: 16:9-Test (breite Bühne, Zeiten).
 - 2026-12-21: YouTube-Uploadzeit wieder 10:00 ab F29 (Maurice)
 - 2026-12-27: Berichte immer mit Pros/Cons, Motivation, Vergleich, Ausblick und Partner-Stand (Maurice); Zählweise Partnerprogramm korrigiert
 - 2026-12-27: Kooperationen im Video erlaubt, keine Affiliate-Links (Maurice); Media-Kit und Firmenliste erstellt

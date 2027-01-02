@@ -52,3 +52,10 @@ Verbindlich: `quellen/studio/CHECKLISTE_2D.md` Abschnitte C, D, E + „Upgrade-S
 ## Grafiken/Karten
 - Kleine Schrift auf Karten: Fredoka 600 ohne dicke Kontur auf hellem Feld. Kein Symbol doppelt. Erklärbilder gegenüberstellen (leer vs. voll). Draufsicht-Karten erklären Wege.
 - Kommentare als echte kleine Kommentarkarten, nicht nur Sprechblasen.
+
+## Langvideos 16:9 (Maurice 2.1.2027)
+- **Aufbau wie ein Kurzfilm:** eine durchgehende Storyline (z. B. Namis Runde durch mehrere Orte, das Licht wandert vom Nachmittag in den Abend), Nami erklärt alles auf dem Weg. Bei Shorts zählt schneller Schnitt, beim Langvideo flüssiger Ablauf.
+- **Übergänge flüssig und satisfying statt harter Schnitte:** Pfeiler-Wischer (Baum, Pfeiler, Wand zieht vorne durchs Bild, dahinter die nächste Szene), Whip-Pan mit Motion Blur, Kameraschwenks, Durchflug, Match-Cut, Morph, Kran. Harter Schnitt nur auf eine Pointe (Ziel: max. 1-2 pro Video).
+- Motion Graphics (Wunsch 70 %) leben in der Welt (Schilder, Tafeln, Schaufenster, Karten wie Blätter), Nami ist in jeder Grafik sichtbar und erklärt. 30 % Animation mit Handlung.
+- Hook im Du-Stil mit Wiedererkennen, z. B. „Hörst du öfter, dass dein Hund aussieht wie du?“
+- Erstes Skript nach diesem Standard: „Was sagt deine Hunderasse über deinen Charakter?“ https://claude.ai/artifact/XDSWbNeUGca5NpdetCrTJW
